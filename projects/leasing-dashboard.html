@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="ru">
+<head><!-- /frame-runtime -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Личный кабинет лизингополучателя — Марина Ноготкова</title>
+<meta name="description" content="Спроектировала кабинет клиента лизинга: ближайший платёж, статус договора, график, историю оплаты, документы и досрочный выкуп">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Личный кабинет лизингополучателя — Марина Ноготкова">
+<meta property="og:description" content="Спроектировала кабинет клиента лизинга: ближайший платёж, статус договора, график, историю оплаты, документы и досрочный выкуп">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/img/marina-favicon-v2.png" type="image/png">
+<link rel="apple-touch-icon" href="../assets/img/marina-favicon-v2.png">
+<link rel="preload" href="../assets/fonts/manrope-var-cyr.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/manrope-var-lat.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+.cs-hero .kino-status { margin-top:20px; max-width:66ch; line-height:1.45; }
+.cs-hero .kino-status + .cs-fig { margin-top:clamp(44px, 5vw, 72px) !important; }
+#s2 .mx-loop { padding:0; background:transparent; }
+#s2 .mx-loop .cs-flow { margin-top:0 !important; }
+#s2 .mx-loop .cs-flow li { background:#1f1c26; }
+.kino-overview { max-width:1200px; margin:56px auto 40px; }
+.kino-overview h2 { font-size:clamp(28px, 4vw, 46px); letter-spacing:-.04em; }
+.kino-steps, .kino-shots {
+  display:grid;
+  grid-template-columns:repeat(3, minmax(0, 1fr));
+  gap:clamp(20px, 3vw, 36px);
+  margin-top:28px;
+}
+.kino-step { padding:clamp(22px, 3vw, 36px); border-radius:28px; background:var(--shell); }
+.kino-step h3 { margin:0 0 8px; font-size:20px; }
+.kino-step p { margin:0 0 28px; font-size:16px; line-height:1.4; }
+.kino-step img { display:block; width:100%; max-width:185px; height:auto; margin:0 auto; border-radius:20px; }
+.kino-step .mx-slot { min-height:130px; aspect-ratio:1; }
+.kino-shots .mx-slot { min-height:125px; aspect-ratio:4 / 5; }
+.kino-flow { grid-column:1 / -1; min-width:0; margin-top:32px; }
+#s7 .mx-dec { gap:clamp(26px, 4vw, 56px); padding:clamp(24px, 4vw, 44px); }
+#s7 .mx-dec + .mx-dec { margin-top:28px !important; }
+#s7 .mx-dec-s, #s8 .kino-shots { min-width:0; }
+#s8 .kino-shots { margin-block:28px 40px; }
+#s8 .mx-slots-3 { gap:clamp(20px, 3vw, 36px); margin-bottom:40px; }
+@media (max-width: 760px) {
+  .kino-overview { margin-top:36px; }
+  .kino-steps { grid-template-columns:1fr; }
+  .kino-shots { grid-template-columns:repeat(2, minmax(0, 1fr)); }
+  #s7 .mx-dec-s { width:100%; margin-inline:auto; }
+}
+.cs-body .kino-result-note { margin-top:24px; font-size:16px; font-weight:500; line-height:1.45; }
+</style>
+<link rel="stylesheet" href="../assets/case-materials.css">
+<meta property="og:image" content="https://marina-nogotkova-design.adroitbanjo4.chatgpt.site/assets/img/marina-social-preview-v5.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1120">
+<meta property="og:image:height" content="668">
+<meta property="og:image:alt" content="Марина Ноготкова — UX/UI-дизайн на основе исследований и аналитики">
+<meta name="twitter:image" content="https://marina-nogotkova-design.adroitbanjo4.chatgpt.site/assets/img/marina-social-preview-v5.png">
+<meta name="twitter:image:alt" content="Марина Ноготкова — UX/UI-дизайнер">
+<meta property="og:url" content="https://marina-nogotkova-design.adroitbanjo4.chatgpt.site/projects/kinopoisk">
+</head>
+<body>
+<nav class="dock" aria-label="Навигация">
+  <a class="dock-home" href="../index.html" aria-label="На главную"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 10.5 12 4l8.5 6.5M5.5 9.5V20h13V9.5M10 20v-5.5h4V20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  <a class="dock-link" href="https://cloud.mail.ru/public/rZpY/qtKursfq2" target="_blank" rel="noopener">Резюме</a>
+  <a class="dock-cta" href="https://t.me/Marina_Marina_N" target="_blank" rel="noopener">Написать</a>
+</nav>
+<a class="back" href="../index.html"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></i><span>Назад</span></a>
+<main class="project cs">
+<header class="cs-hero">
+  <h1>Личный кабинет лизингополучателя</h1>
+  <p class="cs-lead">Спроектировала кабинет клиента лизинга: ближайший платёж, статус договора, график, историю оплаты, документы и досрочный выкуп</p>
+  <p class="cs-lead"><strong></strong>Мой вклад — исследование задачи, проектирование сценариев и подготовка прототипа</p>
+  <dl class="cs-meta"><div><dt>Компания</dt><dd>Проектная практика</dd></div><div><dt>Ниша</dt><dd>Финансовые сервисы, B2B</dd></div><div><dt>Роль</dt><dd>UX/UI-дизайнер</dd></div></dl>
+  <p class="kino-status"><strong></strong>На UX-тесте с 3 участниками 2 из 3 нашли сумму и дату ближайшего платежа быстрее чем за 30 секунд. Акт сверки и счёт доступны в два клика</p>
+  <a class="cs-fig" href="../assets/img/case-material-12.webp" target="_blank" rel="noopener"><img src="../assets/img/case-material-12.webp" width="1512" height="982" alt="Иллюстрация портфолио"></a>
+</header>
+
+<section class="kino-overview" id="kino-overview" aria-labelledby="kino-overview-title">
+  <h2 id="kino-overview-title">Как устроен сценарий</h2>
+  <div class="kino-steps">
+    <article class="kino-step">
+      <h3>Проверить ближайший платёж</h3>
+      <p>На главном экране разместила ближайший платёж и статус договора</p>
+      <img src="../assets/img/kino-invite-detail.png" width="406" height="826" alt="Иллюстрация портфолио">
+    </article>
+    <article class="kino-step">
+      <h3>Открыть график платежей</h3>
+      <p>Спроектировала график и историю платежей, напоминания о сроке оплаты</p>
+      <figure class="case-material case-material-phone"><a href="../assets/img/case-material-21.webp" target="_blank" rel="noopener"><img src="../assets/img/case-material-21.webp" width="390" height="844" alt="Иллюстрация портфолио" loading="lazy"></a><figcaption>Иллюстрация сценария: ближайший платёж</figcaption></figure>
+    </article>
+    <article class="kino-step">
+      <h3>Получить счёт и акт</h3>
+      <p>Предусмотрела раздел документов со счётом и актом сверки</p>
+      <img src="../assets/img/kino-match-detail.png" width="406" height="826" alt="Иллюстрация портфолио">
+    </article>
+  </div>
+</section>
+
+<nav class="cs-nav" aria-label="Разделы кейса"><a href="#kino-overview">Сценарий</a><a href="#s1">Контекст</a><a href="#s2">Аудит</a><a href="#s2b">Исследование</a><a href="#s3">Проблема</a><a href="#s4">Гипотезы</a><a href="#s5">Подход</a><a href="#s6">Логика</a><a href="#s7">Решение</a><a href="#s8">Состояния</a><a href="#s9">Результаты</a></nav>
+
+<section class="cs-sec" id="s1">
+  <div class="cs-side"><p class="cs-label">01 · С чего началась задача</p><h2>С чего началась задача</h2></div>
+  <div class="cs-body">
+    <p>Спроектировала кабинет клиента лизинга: ближайший платёж, статус договора, график, историю оплаты, документы и досрочный выкуп</p>
+    <ul class="cs-cards"><li><b>Проверить ближайший платёж</b><span>Ближайший платёж</span></li><li><b>Открыть график платежей</b><span>Статус договора</span></li></ul>
+  </div>
+</section>
+
+<section class="cs-sec" id="s2">
+  <div class="cs-side"><p class="cs-label">02 · Что мешало пользователю</p><h2>Что мешало пользователю</h2></div>
+  <div class="cs-body">
+    <p>Как юрист лизинговой компании разобрала типовые обращения клиентов и причины просрочек</p>
+    <aside class="cs-call"><i>Задача</i><p>Провела 3 интервью с клиентами и собрала CJM от заключения договора до выкупа</p></aside>
+    <h3>Ближайший платёж</h3>
+    <p>Сфокусировалась на вопросах, из-за которых клиенту приходилось обращаться к менеджеру</p>
+    <div class="mx-loop"><ol class="cs-flow"><li>Проверить ближайший платёж</li><li>Открыть график платежей</li><li>Получить счёт и акт</li><li>Проверить историю оплаты</li><li>Посмотреть статус договора</li></ol></div>
+  </div>
+  <figure class="mx-board cs-wide"><figcaption class="mx-board-cap"><span>Иллюстрация сценария: ближайший платёж</span><span class="mx-legend"><i class="l-pain"></i><i class="l-q"></i></span></figcaption><div class="mx-canvas"><ol class="mx-flow" style="--cols:4"><li class="mx-n mx-start"><em>01</em><b>Проверить ближайший платёж</b></li><li class="mx-n mx-pain"><em>02</em><b>Открыть график платежей</b><small>Проверить данные</small></li><li class="mx-n mx-step"><em>03</em><b>Получить счёт и акт</b></li><li class="mx-n mx-step"><em>04</em><b>Проверить историю оплаты</b><small>Продолжить работу</small></li><li class="mx-n mx-step"><em>05</em><b>Посмотреть статус договора</b></li><li class="mx-n mx-step"><em>06</em><b>Запросить досрочный выкуп</b></li><li class="mx-n mx-q"><em>07</em><b>Проверить ближайший платёж</b><small>Открыть карточку</small></li><li class="mx-n mx-pain"><em>08</em><b>Открыть график платежей</b><small>Вернуться к списку</small></li><li class="mx-n mx-q"><em>09</em><b>Получить счёт и акт</b><small>Проверить данные</small></li><li class="mx-n mx-q"><em>10</em><b>Проверить историю оплаты</b><small>Продолжить работу</small></li><li class="mx-n mx-end"><em>11</em><b>Посмотреть статус договора</b></li></ol></div></figure>
+  <div class="kino-flow"><h3>Статус договора</h3><div class="kino-shots"><figure class="mx-slot" data-slot="kino-before-recs"><span>Макет для раздела «Ближайший платёж»</span></figure><figure class="mx-slot" data-slot="kino-before-search"><span>Макет для раздела «Статус договора»</span></figure><figure class="mx-slot" data-slot="kino-before-card"><span>Макет для раздела «График платежей»</span></figure></div></div>
+</section>
+
+<section class="cs-sec" id="s2b">
+  <div class="cs-side"><p class="cs-label">03 · Как изучила задачу</p><h2>Как изучила задачу</h2></div>
+  <div class="cs-body">
+    <div class="mx-method"><div class="mx-method-n"><b>&lt;30 сек</b><span>Ближайший платёж</span></div><div class="mx-method-seg"><i>Задача</i><ul><li>Проверить ближайший платёж</li><li>Открыть график платежей</li><li>Получить счёт и акт</li></ul></div></div>
+    <h3>Что нужно было выяснить</h3>
+    <ul class="mx-asks"><li><em>Статус договора</em>Проверить историю оплаты</li><li><em>График платежей</em>Посмотреть статус договора</li><li><em>История оплаты</em>Запросить досрочный выкуп</li></ul>
+    <h3>Где возникали затруднения</h3>
+    <ul class="mx-dots"><li><span class="mx-dots-d"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span><b>2 клика</b><p>Как юрист лизинговой компании разобрала типовые обращения клиентов и причины просрочек</p></li><li><span class="mx-dots-d"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span><b>3</b><p>Провела 3 интервью с клиентами и собрала CJM от заключения договора до выкупа</p></li><li><span class="mx-dots-d"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span><b>В кабинете</b><p>Сфокусировалась на вопросах, из-за которых клиенту приходилось обращаться к менеджеру</p></li><li><span class="mx-dots-d"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><b>&lt;30 сек</b><p>Включила в сценарий сумму, дату платежа, остаток долга и получение документов</p></li></ul>
+    <h3>Путь пользователя</h3>
+    <ul class="cs-cards cs-3"><li><b>Проверить ближайший платёж</b><span>Документы</span></li><li><b>Открыть график платежей</b><span>Досрочный выкуп</span></li><li><b>Получить счёт и акт</b><span>Проверить ближайший платёж</span></li></ul>
+    <aside class="cs-call"><i>Сценарий</i><p>Клиент не находил график платежей, остаток долга и документы, обращался к менеджеру по каждому вопросу и узнавал о просрочке после начисления неустойки</p></aside>
+  </div>
+</section>
+
+<section class="cs-sec" id="s3">
+  <div class="cs-side"><p class="cs-label">04 · Проблема и задача решения</p><h2>Проблема и задача решения</h2></div>
+  <div class="cs-body">
+    <p>Клиент не находил график платежей, остаток долга и документы, обращался к менеджеру по каждому вопросу и узнавал о просрочке после начисления неустойки</p>
+    <ol class="mx-chain mx-chain-4"><li><i>1</i><p>Спроектировала кабинет клиента лизинга: ближайший платёж, статус договора, график, историю оплаты, документы и досрочный выкуп</p></li><li><i>2</i><p>На главном экране разместила ближайший платёж и статус договора</p></li><li><i>3</i><p>Спроектировала график и историю платежей, напоминания о сроке оплаты</p></li><li class="mx-chain-warn"><i>Задача</i><p>Предусмотрела раздел документов со счётом и актом сверки</p></li></ol>
+  </div>
+</section>
+
+<section class="cs-sec" id="s4">
+  <div class="cs-side"><p class="cs-label">05 · Что проверять в решении</p><h2>Что проверять в решении</h2></div>
+  <div class="cs-body">
+    <aside class="cs-call"><i>Задача</i><p>На главном экране разместила ближайший платёж и статус договора</p></aside>
+    <h3>Ближайший платёж</h3>
+    <ul class="mx-req"><li><div><i>Сценарий</i><p>Спроектировала график и историю платежей, напоминания о сроке оплаты</p></div><span class="mx-arr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div class="mx-req-to"><i>Решение</i><p>Предусмотрела раздел документов со счётом и актом сверки</p></div></li><li><div><i>Проверка</i><p>Добавила сценарий досрочного выкупа и проверку информации по договору</p></div><span class="mx-arr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div class="mx-req-to"><i>Задача</i><p>Как юрист лизинговой компании разобрала типовые обращения клиентов и причины просрочек</p></div></li><li><div><i>Сценарий</i><p>Провела 3 интервью с клиентами и собрала CJM от заключения договора до выкупа</p></div><span class="mx-arr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div class="mx-req-to"><i>Решение</i><p>Сфокусировалась на вопросах, из-за которых клиенту приходилось обращаться к менеджеру</p></div></li></ul>
+  </div>
+</section>
+
+<section class="cs-sec" id="s5">
+  <div class="cs-side"><p class="cs-label">06 · Как определила подход</p><h2>Как определила подход</h2></div>
+  <div class="cs-body">
+    <h3>Ближайший платёж</h3>
+    <dl class="mx-hyp"><div><dt>Ближайший платёж</dt><dd>На главном экране разместила ближайший платёж и статус договора</dd></div><div><dt>Статус договора</dt><dd>Спроектировала график и историю платежей, напоминания о сроке оплаты</dd></div><div><dt>График платежей</dt><dd>Предусмотрела раздел документов со счётом и актом сверки</dd></div></dl>
+    <h3>Статус договора</h3>
+    <ul class="cs-opts cs-3"><li class=""><i>Задача</i><b>Проверить ближайший платёж</b><span>Ближайший платёж</span></li><li class=""><i>Сценарий</i><b>Открыть график платежей</b><span>Статус договора</span></li><li class="yes"><i>Решение</i><b>Получить счёт и акт</b><span>График платежей</span></li></ul>
+    <h3>График платежей</h3>
+    <div class="mx-merge"><div><i>Проверка</i><p>На главном экране разместила ближайший платёж и статус договора</p></div><span>&lt;30 сек</span><div><i>Задача</i><p>Спроектировала график и историю платежей, напоминания о сроке оплаты</p></div><span>История оплаты</span><div class="mx-merge-r"><i>Сценарий</i><p>Предусмотрела раздел документов со счётом и актом сверки</p></div></div>
+    <h3>История оплаты</h3>
+    <div class="mx-table mx-kt" role="table"><div class="mx-tr mx-th" role="row"><span>Документы</span><span>Досрочный выкуп</span><span>Проверить ближайший платёж</span></div><div class="mx-tr mx-kt-on" role="row"><b>Проверить историю оплаты</b><span>Открыть график платежей</span><span>Получить счёт и акт</span></div><div class="mx-tr" role="row"><b>Посмотреть статус договора</b><span>Проверить историю оплаты</span><span>Посмотреть статус договора</span></div><div class="mx-tr" role="row"><b>Запросить досрочный выкуп</b><span>Запросить досрочный выкуп</span><span>Ближайший платёж</span></div></div>
+    <div class="mx-limit"><div><i>Решение</i><p>Добавила сценарий досрочного выкупа и проверку информации по договору</p></div><span class="mx-arr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div class="mx-req-to"><i>Проверка</i><p>Как юрист лизинговой компании разобрала типовые обращения клиентов и причины просрочек</p></div></div>
+  </div>
+</section>
+
+<section class="cs-sec" id="s6">
+  <div class="cs-side"><p class="cs-label">07 · Как связаны данные и действия</p><h2>Как связаны данные и действия</h2></div>
+  <div class="cs-body">
+    <p>На главном экране разместила ближайший платёж и статус договора</p>
+    <ul class="cs-cards cs-3"><li><b>Проверить ближайший платёж</b><span>Ближайший платёж</span></li><li><b>Открыть график платежей</b><span>Статус договора</span></li><li><b>Получить счёт и акт</b><span>График платежей</span></li></ul>
+  </div>
+  <figure class="mx-board cs-wide"><figcaption class="mx-board-cap"><span>Иллюстрация сценария: ближайший платёж</span><span class="mx-legend"><i class="l-new"></i><i class="l-q"></i></span></figcaption><div class="mx-canvas"><ol class="mx-flow" style="--cols:5"><li class="mx-n mx-start"><em>01</em><b>Проверить историю оплаты</b></li><li class="mx-n mx-new"><em>02</em><b>Посмотреть статус договора</b></li><li class="mx-n mx-new"><em>03</em><b>Запросить досрочный выкуп</b><small>Проверить данные</small></li><li class="mx-n mx-new"><em>04</em><b>Проверить ближайший платёж</b><small>Продолжить работу</small></li><li class="mx-n mx-new"><em>05</em><b>Открыть график платежей</b><small>Открыть карточку</small></li><li class="mx-n mx-new"><em>06</em><b>Получить счёт и акт</b><small>Вернуться к списку</small></li><li class="mx-n mx-q"><em>07</em><b>Проверить историю оплаты</b><small>Проверить данные</small></li><li class="mx-n mx-new"><em>08</em><b>Посмотреть статус договора</b><small>Продолжить работу</small></li><li class="mx-n mx-step"><em>09</em><b>Запросить досрочный выкуп</b></li><li class="mx-n mx-end"><em>10</em><b>Проверить ближайший платёж</b></li></ol></div></figure>
+</section>
+
+<section class="cs-sec" id="s7">
+  <div class="cs-side"><p class="cs-label">08 · Сценарии и интерфейс</p><h2>Сценарии и интерфейс</h2></div>
+  <div class="cs-body">
+    <div class="mx-dec"><div class="mx-dec-t"><em>01</em><h4>Проверить ближайший платёж</h4><p>На главном экране разместила ближайший платёж и статус договора</p></div><div class="mx-dec-s"><figure class="case-material case-material-phone"><a href="../assets/img/case-material-22.webp" target="_blank" rel="noopener"><img src="../assets/img/case-material-22.webp" width="390" height="844" alt="Иллюстрация портфолио" loading="lazy"></a><figcaption>Иллюстрация сценария: ближайший платёж</figcaption></figure></div></div>
+    <div class="mx-dec"><div class="mx-dec-t"><em>02</em><h4>Открыть график платежей</h4><p>Спроектировала график и историю платежей, напоминания о сроке оплаты</p><div class="mx-cmp"><div><i>Задача</i><p>Предусмотрела раздел документов со счётом и актом сверки</p></div><div><i>Сценарий</i><p>Добавила сценарий досрочного выкупа и проверку информации по договору</p></div></div></div><div class="mx-dec-s"><figure class="case-material case-material-phone"><a href="../assets/img/case-material-16.webp" target="_blank" rel="noopener"><img src="../assets/img/case-material-16.webp" width="390" height="844" alt="Иллюстрация портфолио" loading="lazy"></a><figcaption>Иллюстрация сценария: статус договора</figcaption></figure></div></div>
+    <div class="mx-dec"><div class="mx-dec-t"><em>03</em><h4>Получить счёт и акт</h4><p>Как юрист лизинговой компании разобрала типовые обращения клиентов и причины просрочек</p><p class="mx-chips"><span class="mx-chip">Провела 3 интервью с клиентами и собрала CJM от заключения договора до выкупа</span><span class="mx-chip"></span><span class="mx-chip"></span></p></div><div class="mx-dec-s"><figure class="case-material case-material-phone"><a href="../assets/img/case-material-18.webp" target="_blank" rel="noopener"><img src="../assets/img/case-material-18.webp" width="390" height="992" alt="Иллюстрация портфолио" loading="lazy"></a><figcaption>Иллюстрация сценария: график платежей</figcaption></figure></div></div>
+    <div class="mx-dec"><div class="mx-dec-t"><em>04</em><h4>Проверить историю оплаты</h4><p>Сфокусировалась на вопросах, из-за которых клиенту приходилось обращаться к менеджеру</p></div><div class="mx-dec-s"><figure class="case-material case-material-phone"><a href="../assets/img/case-material-19.webp" target="_blank" rel="noopener"><img src="../assets/img/case-material-19.webp" width="390" height="844" alt="Иллюстрация портфолио" loading="lazy"></a><figcaption>Иллюстрация сценария: история оплаты</figcaption></figure></div></div>
+  </div>
+</section>
+
+<section class="cs-sec" id="s8">
+  <div class="cs-side"><p class="cs-label">09 · Состояния и переходы</p><h2>Состояния и переходы</h2></div>
+  <div class="cs-body">
+    <h3>Проверить ближайший платёж</h3>
+    <p>На главном экране разместила ближайший платёж и статус договора</p>
+    <p class="mx-chips"><span class="mx-chip">Спроектировала график и историю платежей, напоминания о сроке оплаты</span><span class="mx-chip"></span><span class="mx-chip"></span></p>
+    <p>Предусмотрела раздел документов со счётом и актом сверки</p>
+    <div class="kino-shots"><figure class="mx-slot" data-slot="kino-unseen"><span>Макет для раздела «Ближайший платёж»</span></figure><figure class="mx-slot" data-slot="kino-one-seen"><span>Макет для раздела «Статус договора»</span></figure><figure class="mx-slot" data-slot="kino-guest-history"><span>Макет для раздела «График платежей»</span></figure></div>
+    <h3>Открыть график платежей</h3>
+    <ul class="cs-cards cs-3"><li><b>Проверить ближайший платёж</b><span>Ближайший платёж</span></li><li><b>Открыть график платежей</b><span>Статус договора</span></li><li><b>Получить счёт и акт</b><span>График платежей</span></li></ul>
+    <div class="mx-slots mx-slots-3"><figure class="case-material case-material-phone"><a href="../assets/img/case-material-14.webp" target="_blank" rel="noopener"><img src="../assets/img/case-material-14.webp" width="390" height="844" alt="Иллюстрация портфолио" loading="lazy"></a><figcaption>Иллюстрация сценария: ближайший платёж</figcaption></figure><figure class="case-material case-material-phone"><a href="../assets/img/case-material-20.webp" target="_blank" rel="noopener"><img src="../assets/img/case-material-20.webp" width="390" height="844" alt="Иллюстрация портфолио" loading="lazy"></a><figcaption>Иллюстрация сценария: статус договора</figcaption></figure><figure class="case-material case-material-phone"><a href="../assets/img/case-material-23.webp" target="_blank" rel="noopener"><img src="../assets/img/case-material-23.webp" width="390" height="844" alt="Иллюстрация портфолио" loading="lazy"></a><figcaption>Иллюстрация сценария: график платежей</figcaption></figure></div>
+    <h3>Получить счёт и акт</h3>
+    <div class="mx-cmp"><div><i>Задача</i><p>Добавила сценарий досрочного выкупа и проверку информации по договору</p></div><div><i>Сценарий</i><p>Как юрист лизинговой компании разобрала типовые обращения клиентов и причины просрочек</p></div></div>
+  </div>
+<div class="case-gallery"><h3>Проверить историю оплаты</h3><div class="case-gallery-grid"><figure class="case-material case-material-phone"><a href="../assets/img/case-material-15.webp" target="_blank" rel="noopener"><img src="../assets/img/case-material-15.webp" width="390" height="844" alt="Иллюстрация портфолио" loading="lazy"></a><figcaption>Иллюстрация сценария: история оплаты</figcaption></figure><figure class="case-material case-material-phone"><a href="../assets/img/case-material-17.webp" target="_blank" rel="noopener"><img src="../assets/img/case-material-17.webp" width="390" height="844" alt="Иллюстрация портфолио" loading="lazy"></a><figcaption>Иллюстрация сценария: документы</figcaption></figure><figure class="case-material case-material-phone"><a href="../assets/img/case-material-13.webp" target="_blank" rel="noopener"><img src="../assets/img/case-material-13.webp" width="390" height="844" alt="Иллюстрация портфолио" loading="lazy"></a><figcaption>Иллюстрация сценария: досрочный выкуп</figcaption></figure></div></div></section>
+
+<section class="cs-sec" id="s9">
+  <div class="cs-side"><p class="cs-label">10 · Результаты работы</p><h2>Результаты работы</h2></div>
+  <div class="cs-body">
+    <p>На UX-тесте с 3 участниками 2 из 3 нашли сумму и дату ближайшего платежа быстрее чем за 30 секунд. Акт сверки и счёт доступны в два клика</p>
+    <p class="kino-result-note">Результаты получены на UX-тесте с 3 участниками. Показатели промышленного запуска и изменения числа обращений к менеджеру не приведены</p>
+  </div>
+</section>
+
+<footer class="badge badge-contact" id="contact">
+  <div class="badge-in">
+    <div class="id">
+      <img class="avatar" src="../assets/img/marina-portrait.png" width="81" height="81" alt="Марина Ноготкова" loading="lazy">
+      <div class="id-text">
+        <p class="who">Марина Ноготкова</p>
+        <p class="role">UX/UI-дизайнер<span class="nw"></span></p>
+      </div>
+    </div>
+    <div class="actions">
+      <a class="btn" href="https://t.me/Marina_Marina_N" target="_blank" rel="noopener"><span>Написать в Telegram</span><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></i></a>
+      <a class="btn btn-ghost" href="https://cloud.mail.ru/public/rZpY/qtKursfq2" target="_blank" rel="noopener"><span>Резюме</span><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></i></a>
+      <a class="btn-round" href="mailto:marina_designer@inbox.ru" aria-label="Написать на почту"><b>@</b></a>
+    </div>
+    <p class="contact-mail">UX/UI-дизайнер B2B-сервисов и интернет-магазинов<a href="mailto:marina_designer@inbox.ru"></a></p>
+  </div>
+</footer>
+</main>
+<script>(function(){var links=[].slice.call(document.querySelectorAll('.cs-nav a')),map={};links.forEach(function(a){map[a.getAttribute('href').slice(1)]=a});if(!('IntersectionObserver' in window))return;var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.removeAttribute('aria-current')});var a=map[e.target.id];if(a){a.setAttribute('aria-current','true');var n=a.parentNode;n.scrollLeft=a.offsetLeft-n.clientWidth/2+a.clientWidth/2}}})},{rootMargin:'-20% 0px -70% 0px'});document.querySelectorAll('.cs-sec').forEach(function(s){io.observe(s)})})();</script>
+<script src="../assets/cursor.js?v=standard-2" defer></script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6131267ef3647cf',t:'MTc5NTgwMjg0MA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6131267ef3647cf',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
