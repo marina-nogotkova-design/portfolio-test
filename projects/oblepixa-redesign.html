@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="ru">
+<head><!-- /frame-runtime -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Облепиха Store — редизайн интернет-магазина — Марина Ноготкова</title>
+<meta name="description" content="Перестроила путь покупки материалов для творчества: каталог и фильтры, карточку товара, корзину и оформление заказа в три шага">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Облепиха Store — редизайн интернет-магазина — Марина Ноготкова">
+<meta property="og:description" content="Перестроила путь покупки материалов для творчества: каталог и фильтры, карточку товара, корзину и оформление заказа в три шага">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/img/marina-favicon-v2.png" type="image/png">
+<link rel="apple-touch-icon" href="../assets/img/marina-favicon-v2.png">
+<link rel="preload" href="../assets/fonts/manrope-var-cyr.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/manrope-var-lat.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+.mtc-outcome { margin:16px 0 0; max-width:62ch; line-height:1.45; }
+.mtc-outcome a { text-decoration:underline; text-underline-offset:.2em; }
+.cs-hero .mtc-outcome + .cs-fig { margin-top:clamp(44px, 5vw, 72px) !important; }
+.cs-hero .mtc-metrics { grid-template-columns:repeat(2, minmax(0, 1fr)); }
+.mtc-scenario { max-width:1200px; margin:64px auto 48px; }
+.mtc-scenario h2 { font-size:clamp(28px, 4vw, 46px); letter-spacing:-.04em; }
+.mtc-steps { display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:clamp(20px, 3vw, 36px); margin-top:28px; }
+.mtc-step { margin:0; padding:clamp(22px, 3vw, 36px); border-radius:28px; background:var(--shell); }
+.mtc-step h3 { margin:0 0 10px; font-size:20px; }
+.mtc-step p { margin:0; font-size:16px; line-height:1.4; }
+.mtc-step img { display:block; width:100%; height:auto; margin-top:26px; border-radius:16px; }
+@media (max-width: 760px) {
+  .mtc-scenario { margin-top:40px; }
+  .mtc-steps { grid-template-columns:1fr; }
+}
+
+.mtc-shot-group { grid-column:1 / -1; min-width:0; margin-block:36px 16px; }
+.mtc-shot-group h3 { margin:0 0 20px; font-size:clamp(20px, 3vw, 28px); }
+.mtc-shot-grid { display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:clamp(20px, 3vw, 36px); }
+.mtc-shot-grid-3 { grid-template-columns:repeat(3, minmax(0, 1fr)); }
+.mtc-shot-grid-4 { grid-template-columns:repeat(4, minmax(0, 1fr)); }
+.mtc-shot { min-width:0; }
+.mtc-shot-phone { min-height:125px; aspect-ratio:4 / 5; }
+.mtc-shot-wide { min-height:125px; aspect-ratio:16 / 8; }
+.mtc-step .mtc-shot { margin-top:26px; }
+.mtc-shot img { margin:0; object-fit:contain; }
+@media (max-width: 760px) {
+  .mtc-shot-grid-3, .mtc-shot-grid-4 { grid-template-columns:repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 380px) {
+  .mtc-shot { padding:10px; }
+  .mtc-shot span { font-size:13px; }
+}
+.cs-body .mtc-learning { margin-top:24px; font-size:16px; font-weight:500; line-height:1.45; }
+
+#s2 .mx-i2-row {
+  display:grid;
+  grid-template-columns:repeat(4, minmax(0, 1fr));
+  align-items:stretch;
+  gap:8px;
+  margin-bottom:30px;
+}
+#s2 .mx-i2-row span {
+  position:relative;
+  display:grid;
+  place-items:center;
+  min-height:54px;
+  padding:8px 4px;
+  background:var(--shell);
+  border:0;
+  text-align:center;
+  line-height:1.25;
+}
+#s2 .mx-i2-arrow {
+  position:absolute;
+  top:calc(100% + 3px);
+  left:50%;
+  transform:translateX(-50%);
+  color:#b2b0c2;
+  font-size:20px;
+  font-style:normal;
+}
+#s2 .mx-i2-to {
+  max-width:none;
+  margin-top:0;
+  padding:18px 20px;
+  border:0;
+  border-radius:20px;
+  background:var(--shell);
+}
+#s2 .mx-i2-to strong { display:block; margin-bottom:6px; color:var(--ink); }
+@media (max-width: 540px) {
+  #s2 .mx-i2-row { gap:4px; }
+  #s2 .mx-i2-row span { padding-inline:2px; font-size:clamp(10px, 2.7vw, 14px); }
+}
+</style>
+<link rel="stylesheet" href="../assets/case-materials.css">
+<meta property="og:image" content="https://marina-nogotkova-design.adroitbanjo4.chatgpt.site/assets/img/marina-social-preview-v5.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1120">
+<meta property="og:image:height" content="668">
+<meta property="og:image:alt" content="Марина Ноготкова — UX/UI-дизайн на основе исследований и аналитики">
+<meta name="twitter:image" content="https://marina-nogotkova-design.adroitbanjo4.chatgpt.site/assets/img/marina-social-preview-v5.png">
+<meta name="twitter:image:alt" content="Марина Ноготкова — UX/UI-дизайнер">
+<meta property="og:url" content="https://marina-nogotkova-design.adroitbanjo4.chatgpt.site/projects/mtc">
+</head>
+<body>
+<nav class="dock" aria-label="Навигация">
+  <a class="dock-home" href="../index.html" aria-label="На главную"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 10.5 12 4l8.5 6.5M5.5 9.5V20h13V9.5M10 20v-5.5h4V20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  <a class="dock-link" href="https://cloud.mail.ru/public/rZpY/qtKursfq2" target="_blank" rel="noopener">Резюме</a>
+  <a class="dock-cta" href="https://t.me/Marina_Marina_N" target="_blank" rel="noopener">Написать</a>
+</nav>
+<a class="back" href="../index.html"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></i><span>Назад</span></a>
+<main class="project cs">
+<header class="cs-hero">
+  <h1>Облепиха Store — редизайн интернет-магазина</h1>
+  <p class="cs-lead">Перестроила путь покупки материалов для творчества: каталог и фильтры, карточку товара, корзину и оформление заказа в три шага</p>
+  <p class="cs-lead"><strong></strong>Мой вклад — исследование задачи, проектирование сценариев и подготовка прототипа</p>
+  <dl class="cs-meta"><div><dt>Компания</dt><dd>Облепиха Store</dd></div><div><dt>Ниша</dt><dd>E-commerce, B2C</dd></div><div><dt>Роль</dt><dd>UX/UI-дизайнер</dd></div><div><dt>Фокус</dt><dd>Исследование и прототип</dd></div></dl>
+  <ul class="cs-metrics mtc-metrics">
+    <li><b>+2,3 п.п.</b><span>из карточки товара в корзину</span></li>
+    <li><b>4 из 5</b><span>оформили заказ без подсказок</span></li>
+  </ul>
+  <p class="mtc-outcome">Конверсия из карточки товара в корзину выросла с 8,6% до 10,9%. На UX-тесте 4 из 5 покупателей нашли нужный товар и оформили заказ без подсказок<a href="#s7"></a></p>
+  <a class="cs-fig" href="../assets/img/case-material-29.webp" target="_blank" rel="noopener"><img src="../assets/img/case-material-29.webp" width="1280" height="832" alt="Иллюстрация портфолио"></a>
+</header>
+
+<section class="mtc-scenario" id="mtc-scenario" aria-labelledby="mtc-scenario-title">
+  <h2 id="mtc-scenario-title">Как устроен сценарий</h2>
+  <div class="mtc-steps">
+    <article class="mtc-step">
+      <h3>Найти товар в каталоге</h3>
+      <p>Перестроила структуру каталога и фильтры, чтобы покупатель мог найти материалы с телефона</p>
+      <img src="../assets/img/mtc-recommendation-detail.png" width="442" height="168" alt="Иллюстрация портфолио">
+    </article>
+    <article class="mtc-step">
+      <h3>Выбрать вариант и наличие</h3>
+      <p>Спроектировала карточку товара с наличием, вариантами и блоком «С этим покупают»</p>
+      <img src="../assets/img/mtc-usage-detail.png" width="446" height="382" alt="Иллюстрация портфолио">
+    </article>
+    <article class="mtc-step">
+      <h3>Проверить корзину</h3>
+      <p>В корзине показала порог бесплатной доставки, а оформление заказа разделила на три шага</p>
+      <figure class="case-material case-material-phone"><a href="../assets/img/case-material-51.webp" target="_blank" rel="noopener"><img src="../assets/img/case-material-51.webp" width="390" height="848" alt="Иллюстрация портфолио" loading="lazy"></a><figcaption>Иллюстрация сценария: каталог и фильтры</figcaption></figure>
+    </article>
+  </div>
+</section>
+
+<nav class="cs-nav" aria-label="Разделы кейса"><a href="#mtc-scenario">Сценарий</a><a href="#s1">Контекст</a><a href="#s2">Аудит</a><a href="#s3">Исследование</a><a href="#s4">Подход</a><a href="#s5">Гипотезы</a><a href="#s6">Решение</a><a href="#s6b">Проверка</a><a href="#s7">Результаты</a><a href="#s8">Выводы</a><a href="#s9">Дальше</a></nav>
+
+<section class="cs-sec" id="s1">
+  <div class="cs-side"><p class="cs-label">01 · С чего началась задача</p><h2>С чего началась задача</h2></div>
+  <div class="cs-body">
+    <p>Перестроила путь покупки материалов для творчества: каталог и фильтры, карточку товара, корзину и оформление заказа в три шага</p>
+    <p>Покупатель терялся в большом каталоге, не находил нужный товар с телефона и не понимал условия доставки до оформления заказа<span class="nw"></span></p>
+    <div class="mx-scale" aria-label="Масштаб проблемы">
+      <div class="mx-scale-top"><b>+2,3 п.п.</b><span>Каталог и фильтры</span></div>
+      <div class="mx-bar" role="img" aria-label="28% выборки используют меньше половины пакета"><i style="width:28%"><span>+2,3 п.п.</span></i></div>
+      <div class="mx-scale-legend"><span><i class="on"></i>Карточка товара</span><span><i></i>Наличие и варианты</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="cs-sec" id="s2">
+  <div class="cs-side"><p class="cs-label">02 · Что мешало пользователю</p><h2>Что мешало пользователю</h2></div>
+  <div class="cs-body">
+    <h3>Каталог и фильтры</h3>
+    <p>По аналитике продаж и UX-аудиту выделила три барьера на пути к покупке</p>
+    <div class="mx-islands2">
+      <p class="mx-i2-row">
+        <span>Разобрала 5 магазинов-конкурентов и собрала CJM покупателя<i class="mx-i2-arrow" aria-hidden="true"></i></span>
+        <span><i class="mx-i2-arrow" aria-hidden="true"></i></span>
+        <span><i class="mx-i2-arrow" aria-hidden="true"></i></span>
+        <span><i class="mx-i2-arrow" aria-hidden="true"></i></span>
+      </p>
+      <p class="mx-i2-to"><strong></strong>Работала с владелицей магазина и учитывала ассортимент материалов для творчества</p>
+    </div>
+    <aside class="cs-call"><i>Задача</i><p>У магазина 23 600+ заказов с 2021 года; в 2021–2023 помогала с базовой аналитикой и изучением аудитории</p></aside>
+  </div>
+  <figure class="mx-board cs-wide">
+      <figcaption class="mx-board-cap"><span>Иллюстрация сценария: каталог и фильтры</span><span class="mx-legend"><i class="l-pain"></i><i class="l-q"></i></span></figcaption>
+      <div class="mx-canvas"><ol class="mx-flow" style="--cols:5"><li class="mx-n mx-start"><em>01</em><b>Найти товар в каталоге</b></li><li class="mx-n mx-step"><em>02</em><b>Выбрать вариант и наличие</b><small>Проверить данные</small></li><li class="mx-n mx-step"><em>03</em><b>Проверить корзину</b></li><li class="mx-n mx-pain"><em>04</em><b>Узнать условия доставки</b><small>Продолжить работу</small></li><li class="mx-n mx-pain"><em>05</em><b>Оформить заказ</b><small>Открыть карточку</small></li><li class="mx-n mx-q"><em>06</em><b>Вернуться за материалами</b><small>Вернуться к списку</small></li><li class="mx-n mx-step"><em>07</em><b>Найти товар в каталоге</b><small>Проверить данные</small></li><li class="mx-n mx-step"><em>08</em><b>Выбрать вариант и наличие</b><small>Продолжить работу</small></li><li class="mx-n mx-q"><em>09</em><b>Проверить корзину</b><small>Открыть карточку</small></li><li class="mx-n mx-end"><em>10</em><b>Узнать условия доставки</b></li></ol></div>
+    </figure>
+  <div class="mtc-shot-group">
+    <h3>Карточка товара</h3>
+    <div class="mtc-shot-grid mtc-shot-grid-4">
+      <figure class="case-material case-material-phone"><a href="../assets/img/case-material-25.webp" target="_blank" rel="noopener"><img src="../assets/img/case-material-25.webp" width="390" height="848" alt="Иллюстрация портфолио" loading="lazy"></a><figcaption>Иллюстрация сценария: карточка товара</figcaption></figure>
+      <figure class="case-material case-material-phone"><a href="../assets/img/case-material-24.webp" target="_blank" rel="noopener"><img src="../assets/img/case-material-24.webp" width="390" height="848" alt="Иллюстрация портфолио" loading="lazy"></a><figcaption>Иллюстрация сценария: наличие и варианты</figcaption></figure>
+      <figure class="case-material case-material-phone"><a href="../assets/img/case-material-27.webp" target="_blank" rel="noopener"><img src="../assets/img/case-material-27.webp" width="390" height="848" alt="Иллюстрация портфолио" loading="lazy"></a><figcaption>Иллюстрация сценария: с этим покупают</figcaption></figure>
+      <figure class="case-material case-material-phone"><a href="../assets/img/case-material-26.webp" target="_blank" rel="noopener"><img src="../assets/img/case-material-26.webp" width="390" height="848" alt="Иллюстрация портфолио" loading="lazy"></a><figcaption>Иллюстрация сценария: корзина</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="cs-sec" id="s3">
+  <div class="cs-side"><p class="cs-label">03 · Как изучила задачу</p><h2>Как изучила задачу</h2></div>
+  <div class="cs-body">
+    <div class="mx-method">
+      <div class="mx-method-n"><b>+2,3 п.п.</b><span>Каталог и фильтры</span></div>
+      <div class="mx-method-seg"><i>Задача</i><ul><li>Найти товар в каталоге</li><li>Выбрать вариант и наличие</li><li>Проверить корзину</li></ul></div>
+    </div>
+    <h3>Что нужно было выяснить</h3>
+    <ul class="mx-asks"><li><em>Карточка товара</em>Узнать условия доставки</li><li><em>Наличие и варианты</em>Оформить заказ</li><li><em>С этим покупают</em>Вернуться за материалами</li></ul>
+    <h3>Где возникали затруднения</h3>
+    <ul class="mx-quotes">
+      <li><i>Сценарий</i><p>По аналитике продаж и UX-аудиту выделила три барьера на пути к покупке</p></li>
+      <li><i>Решение</i><p>Разобрала 5 магазинов-конкурентов и собрала CJM покупателя</p></li>
+    </ul>
+    <h3>Путь пользователя</h3>
+    <figure class="mx-board mx-affinity"><div class="mx-canvas"><div class="mx-cls"><div class="mx-cl mx-cl-y"><p class="mx-cl-h">Работала с владелицей магазина и учитывала ассортимент материалов для творчества</p><p class="mx-st-n">У магазина 23 600+ заказов с 2021 года; в 2021–2023 помогала с базовой аналитикой и изучением аудитории</p><p class="mx-st-n">Покупатель терялся в большом каталоге, не находил нужный товар с телефона и не понимал условия доставки до оформления заказа</p><p class="mx-st-n">Перестроила структуру каталога и фильтры, чтобы покупатель мог найти материалы с телефона</p></div><div class="mx-cl mx-cl-p"><p class="mx-cl-h">Спроектировала карточку товара с наличием, вариантами и блоком «С этим покупают»</p><p class="mx-st-n">В корзине показала порог бесплатной доставки, а оформление заказа разделила на три шага</p><p class="mx-st-n">Собрала UI-kit и адаптивные макеты для desktop и mobile</p><p class="mx-st-n">Изменение конверсии из карточки в корзину составило +2,3 процентного пункта. Успешность оформления проверена отдельно на UX-тесте с 5 покупателями</p></div><div class="mx-cl mx-cl-b"><p class="mx-cl-h">По аналитике продаж и UX-аудиту выделила три барьера на пути к покупке</p><p class="mx-st-n">Разобрала 5 магазинов-конкурентов и собрала CJM покупателя</p><p class="mx-st-n">Работала с владелицей магазина и учитывала ассортимент материалов для творчества</p><p class="mx-st-n">У магазина 23 600+ заказов с 2021 года; в 2021–2023 помогала с базовой аналитикой и изучением аудитории</p></div></div><div class="mx-cl-out"><span class="mx-arr-d">Корзина</span><p class="mx-st-n mx-st-insight"><b></b>Покупатель терялся в большом каталоге, не находил нужный товар с телефона и не понимал условия доставки до оформления заказа</p></div></div></figure>
+  </div>
+</section>
+
+<section class="cs-sec" id="s4">
+  <div class="cs-side"><p class="cs-label">04 · Как определила подход</p><h2>Как определила подход</h2></div>
+  <div class="cs-body">
+    <h3>Каталог и фильтры</h3>
+    <p>Перестроила структуру каталога и фильтры, чтобы покупатель мог найти материалы с телефона</p>
+    <div class="mx-table" role="table" aria-label="Нехватка или избыток пакета">
+      <div class="mx-tr mx-th" role="row"><span role="columnheader">Каталог и фильтры</span><span role="columnheader">Карточка товара</span><span role="columnheader" class="mx-pick">Наличие и варианты</span></div>
+      <div class="mx-tr" role="row"><b role="cell">Найти товар в каталоге</b><span role="cell"><i class="mx-yes">Задача</i></span><span role="cell" class="mx-pick"><i class="mx-no">Сценарий</i></span></div>
+      <div class="mx-tr" role="row"><b role="cell">Выбрать вариант и наличие</b><span role="cell">С этим покупают</span><span role="cell" class="mx-pick">Корзина</span></div>
+      <div class="mx-tr" role="row"><b role="cell">Проверить корзину</b><span role="cell"><i class="mx-yes">Решение</i></span><span role="cell" class="mx-pick"><i class="mx-no">Проверка</i></span></div>
+      <div class="mx-tr mx-tf" role="row"><b role="cell">Узнать условия доставки</b><span role="cell">Оформление заказа</span><span role="cell" class="mx-pick"><strong>Оформить заказ</strong></span></div>
+    </div>
+  </div>
+  <div class="mtc-shot-group">
+    <h3>Карточка товара</h3>
+    <div class="mtc-shot-grid mtc-shot-grid-4">
+      <figure class="case-material case-material-phone"><a href="../assets/img/case-material-48.webp" target="_blank" rel="noopener"><img src="../assets/img/case-material-48.webp" width="390" height="842" alt="Иллюстрация портфолио" loading="lazy"></a><figcaption>Иллюстрация сценария: каталог и фильтры</figcaption></figure>
+      <figure class="case-material case-material-phone"><a href="../assets/img/case-material-41.webp" target="_blank" rel="noopener"><img src="../assets/img/case-material-41.webp" width="390" height="842" alt="Иллюстрация портфолио" loading="lazy"></a><figcaption>Иллюстрация сценария: карточка товара</figcaption></figure>
+      <figure class="case-material case-material-phone"><a href="../assets/img/case-material-46.webp" target="_blank" rel="noopener"><img src="../assets/img/case-material-46.webp" width="390" height="842" alt="Иллюстрация портфолио" loading="lazy"></a><figcaption>Иллюстрация сценария: наличие и варианты</figcaption></figure>
+      <figure class="case-material case-material-phone"><a href="../assets/img/case-material-39.webp" target="_blank" rel="noopener"><img src="../assets/img/case-material-39.webp" width="390" height="845" alt="Иллюстрация портфолио" loading="lazy"></a><figcaption>Иллюстрация сценария: с этим покупают</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="cs-sec" id="s5">
+  <div class="cs-side"><p class="cs-label">05 · Что проверять в решении</p><h2>Что проверять в решении</h2></div>
+  <div class="cs-body">
+    <h3>Каталог и фильтры</h3>
+    <p>Перестроила структуру каталога и фильтры, чтобы покупатель мог найти материалы с телефона</p>
+    <ul class="mx-req">
+      <li><div><i>Задача</i><p>Спроектировала карточку товара с наличием, вариантами и блоком «С этим покупают»</p></div><span class="mx-arr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div class="mx-req-to"><i>Сценарий</i><p>В корзине показала порог бесплатной доставки, а оформление заказа разделила на три шага</p></div></li>
+      <li><div><i>Решение</i><p>Собрала UI-kit и адаптивные макеты для desktop и mobile</p></div><span class="mx-arr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div class="mx-req-to"><i>Проверка</i><p>По аналитике продаж и UX-аудиту выделила три барьера на пути к покупке</p></div></li>
+    </ul>
+    <h3>Карточка товара</h3>
+    <div class="mx-limit"><div><i>Задача</i><p>Разобрала 5 магазинов-конкурентов и собрала CJM покупателя</p></div><span class="mx-arr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div class="mx-req-to"><i>Сценарий</i><p>Работала с владелицей магазина и учитывала ассортимент материалов для творчества</p></div></div>
+    <h3>Наличие и варианты</h3>
+    <dl class="mx-hyp">
+      <div><dt>Каталог и фильтры</dt><dd>Перестроила структуру каталога и фильтры, чтобы покупатель мог найти материалы с телефона</dd></div>
+      <div><dt>Карточка товара</dt><dd>Спроектировала карточку товара с наличием, вариантами и блоком «С этим покупают»</dd></div>
+      <div><dt>Наличие и варианты</dt><dd>В корзине показала порог бесплатной доставки, а оформление заказа разделила на три шага</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="cs-sec" id="s6">
+  <div class="cs-side"><p class="cs-label">06 · Сценарии и интерфейс</p><h2>Сценарии и интерфейс</h2></div>
+  <div class="cs-body">
+    <p>Перестроила структуру каталога и фильтры, чтобы покупатель мог найти материалы с телефона</p>
+    <ul class="cs-cards"><li><b>Найти товар в каталоге</b><span>Каталог и фильтры</span></li><li><b>Выбрать вариант и наличие</b><span>Карточка товара</span></li></ul>
+    <div class="case-gallery"><h3>Найти товар в каталоге</h3><div class="case-gallery-grid"><figure class="case-material case-material-phone"><a href="../assets/img/case-material-49.webp" target="_blank" rel="noopener"><img src="../assets/img/case-material-49.webp" width="390" height="848" alt="Иллюстрация портфолио" loading="lazy"></a><figcaption>Иллюстрация сценария: каталог и фильтры</figcaption></figure><figure class="case-material case-material-phone"><a href="../assets/img/case-material-50.webp" target="_blank" rel="noopener"><img src="../assets/img/case-material-50.webp" width="390" height="848" alt="Иллюстрация портфолио" loading="lazy"></a><figcaption>Иллюстрация сценария: карточка товара</figcaption></figure><figure class="case-material case-material-phone"><a href="../assets/img/case-material-51.webp" target="_blank" rel="noopener"><img src="../assets/img/case-material-51.webp" width="390" height="848" alt="Иллюстрация портфолио" loading="lazy"></a><figcaption>Иллюстрация сценария: наличие и варианты</figcaption></figure></div></div><h3>Выбрать вариант и наличие</h3>
+    <p>Спроектировала карточку товара с наличием, вариантами и блоком «С этим покупают»</p>
+    <ul class="mx-channels"><li class="on"><em>Наличие и варианты</em><b>Проверить корзину</b><p>В корзине показала порог бесплатной доставки, а оформление заказа разделила на три шага</p></li><li><em>С этим покупают</em><b>Узнать условия доставки</b><p>Собрала UI-kit и адаптивные макеты для desktop и mobile</p></li><li><em>Корзина</em><b>+2,3 п.п.</b><p>По аналитике продаж и UX-аудиту выделила три барьера на пути к покупке</p></li></ul>
+    <div class="mtc-shot-group">
+    <h3>Проверить корзину</h3>
+    <div class="mtc-shot-grid mtc-shot-grid-2">
+      <figure class="case-material case-material-phone"><a href="../assets/img/case-material-52.webp" target="_blank" rel="noopener"><img src="../assets/img/case-material-52.webp" width="602" height="920" alt="Иллюстрация портфолио" loading="lazy"></a><figcaption>Иллюстрация сценария: с этим покупают</figcaption></figure>
+      <figure class="case-material case-material-phone"><a href="../assets/img/case-material-53.webp" target="_blank" rel="noopener"><img src="../assets/img/case-material-53.webp" width="602" height="920" alt="Иллюстрация портфолио" loading="lazy"></a><figcaption>Иллюстрация сценария: корзина</figcaption></figure>
+    </div>
+  </div>
+  </div>
+  <figure class="mx-board cs-wide">
+    <figcaption class="mx-board-cap"><span>Иллюстрация сценария: оформление заказа</span><span class="mx-legend"><i class="l-new"></i><i class="l-q"></i></span></figcaption>
+    <div class="mx-canvas"><ol class="mx-flow" style="--cols:4"><li class="mx-n mx-start"><em>01</em><b>Оформить заказ</b></li><li class="mx-n mx-new"><em>02</em><b>Вернуться за материалами</b><small>Проверить данные</small></li><li class="mx-n mx-new"><em>03</em><b>Найти товар в каталоге</b><small>Продолжить работу</small></li><li class="mx-n mx-new"><em>04</em><b>Выбрать вариант и наличие</b><small>Открыть карточку</small></li><li class="mx-n mx-q"><em>05</em><b>Проверить корзину</b><small>Вернуться к списку</small></li><li class="mx-n mx-new"><em>06</em><b>Узнать условия доставки</b><small>Проверить данные</small></li><li class="mx-n mx-end"><em>07</em><b>Оформить заказ</b></li></ol></div>
+  </figure>
+  <div class="mtc-shot-group">
+    <h3>Узнать условия доставки</h3>
+    <div class="mtc-shot-grid mtc-shot-grid-2">
+      <figure class="case-material case-material-phone"><a href="../assets/img/case-material-33.webp" target="_blank" rel="noopener"><img src="../assets/img/case-material-33.webp" width="390" height="848" alt="Иллюстрация портфолио" loading="lazy"></a><figcaption>Иллюстрация сценария: каталог и фильтры</figcaption></figure>
+      <figure class="case-material case-material-phone"><a href="../assets/img/case-material-32.webp" target="_blank" rel="noopener"><img src="../assets/img/case-material-32.webp" width="390" height="848" alt="Иллюстрация портфолио" loading="lazy"></a><figcaption>Иллюстрация сценария: карточка товара</figcaption></figure>
+    </div>
+  </div>
+  <div class="mtc-shot-group">
+    <h3>Оформить заказ</h3>
+    <div class="mtc-shot-grid mtc-shot-grid-3">
+      <figure class="case-material case-material-phone"><a href="../assets/img/case-material-34.webp" target="_blank" rel="noopener"><img src="../assets/img/case-material-34.webp" width="390" height="848" alt="Иллюстрация портфолио" loading="lazy"></a><figcaption>Иллюстрация сценария: наличие и варианты</figcaption></figure>
+      <figure class="case-material case-material-phone"><a href="../assets/img/case-material-37.webp" target="_blank" rel="noopener"><img src="../assets/img/case-material-37.webp" width="589" height="1280" alt="Иллюстрация портфолио" loading="lazy"></a><figcaption>Иллюстрация сценария: с этим покупают</figcaption></figure>
+      <figure class="mx-slot mtc-shot mtc-shot-phone" data-slot="extra-success"><span>Макет для раздела «Каталог и фильтры»</span></figure>
+    </div>
+  </div>
+<div class="case-gallery"><h3>Вернуться за материалами</h3><div class="case-gallery-grid"><figure class="case-material case-material-phone"><a href="../assets/img/case-material-35.webp" target="_blank" rel="noopener"><img src="../assets/img/case-material-35.webp" width="390" height="848" alt="Иллюстрация портфолио" loading="lazy"></a><figcaption>Иллюстрация сценария: корзина</figcaption></figure><figure class="case-material case-material-phone"><a href="../assets/img/case-material-36.webp" target="_blank" rel="noopener"><img src="../assets/img/case-material-36.webp" width="390" height="848" alt="Иллюстрация портфолио" loading="lazy"></a><figcaption>Иллюстрация сценария: оформление заказа</figcaption></figure></div></div></section>
+
+<section class="cs-sec" id="s6b">
+  <div class="cs-side"><p class="cs-label">07 · Что удалось проверить</p><h2>Что удалось проверить</h2></div>
+  <div class="cs-body">
+    <div class="mx-method">
+      <div class="mx-method-n"><b>+2,3 п.п.</b><span>Каталог и фильтры</span></div>
+      <div class="mx-method-seg"><i>Задача</i><ul><li>Найти товар в каталоге</li><li>Выбрать вариант и наличие</li><li>Проверить корзину</li></ul></div>
+    </div>
+    <h3>Проверка основного сценария</h3>
+    <ul class="mx-req mx-req-lim"><li><div><i>Сценарий</i><p><b class="mx-n7"></b>Конверсия из карточки товара в корзину выросла с 8,6% до 10,9%. На UX-тесте 4 из 5 покупателей нашли нужный товар и оформили заказ без подсказок</p></div><span class="mx-arr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div class="mx-req-to"><i>Решение</i><p>Изменение конверсии из карточки в корзину составило +2,3 процентного пункта. Успешность оформления проверена отдельно на UX-тесте с 5 покупателями</p></div></li><li><div><i>Проверка</i><p><b class="mx-n7"></b>Перестроила структуру каталога и фильтры, чтобы покупатель мог найти материалы с телефона</p></div><span class="mx-arr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div class="mx-req-to"><i>Задача</i><p>Спроектировала карточку товара с наличием, вариантами и блоком «С этим покупают»</p></div></li><li><div><i>Сценарий</i><p><b class="mx-n7"></b>В корзине показала порог бесплатной доставки, а оформление заказа разделила на три шага</p></div><span class="mx-arr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div class="mx-req-to"><i>Решение</i><p>Собрала UI-kit и адаптивные макеты для desktop и mobile</p></div></li></ul>
+    <ul class="mx-ab-sum"><li><b>4 из 5</b><span>Карточка товара</span></li><li><b>3 шага</b><span>Наличие и варианты</span></li></ul>
+  </div>
+  <div class="mtc-shot-group">
+    <h3>Что показала проверка</h3>
+    <div class="mtc-shot-grid mtc-shot-grid-2">
+      <figure class="case-material case-material-phone"><a href="../assets/img/case-material-33.webp" target="_blank" rel="noopener"><img src="../assets/img/case-material-33.webp" width="390" height="848" alt="Иллюстрация портфолио" loading="lazy"></a><figcaption>Иллюстрация сценария: каталог и фильтры</figcaption></figure>
+      <figure class="case-material case-material-phone"><a href="../assets/img/case-material-49.webp" target="_blank" rel="noopener"><img src="../assets/img/case-material-49.webp" width="390" height="848" alt="Иллюстрация портфолио" loading="lazy"></a><figcaption>Иллюстрация сценария: карточка товара</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="cs-sec" id="s7">
+  <div class="cs-side"><p class="cs-label">08 · Результаты работы</p><h2>Результаты работы</h2></div>
+  <div class="cs-body">
+    <h3>Что изменилось</h3>
+    <div class="mx-split">
+      <div class="mx-split-all"><b>+2,3 п.п.</b><span>Каталог и фильтры</span></div>
+      <div class="mx-split-g"><div><i>Задача</i><b>4 из 5</b><p>Конверсия из карточки товара в корзину выросла с 8,6% до 10,9%. На UX-тесте 4 из 5 покупателей нашли нужный товар и оформили заказ без подсказок</p></div><div class="mx-split-test"><i>Сценарий</i><b>3 шага</b><p>Изменение конверсии из карточки в корзину составило +2,3 процентного пункта. Успешность оформления проверена отдельно на UX-тесте с 5 покупателями</p></div></div>
+    </div>
+    <div class="mx-kpi"><p><i>Перестроила структуру каталога и фильтры, чтобы покупатель мог найти материалы с телефона</i><span class="mx-chip mx-chip-on"></span></p><p><i>Спроектировала карточку товара с наличием, вариантами и блоком «С этим покупают»</i><span class="mx-chip"></span><span class="mx-chip"></span><span class="mx-chip"></span><span class="mx-chip"></span></p></div>
+    <h3>Как оценивала результат</h3>
+    <figure class="mx-ab">
+      <figcaption><span>Иллюстрация сценария: каталог и фильтры</span><span class="mx-legend"><i class="l-ctl"></i><i class="l-test"></i></span></figcaption>
+      <div class="mx-ab-row"><p>В корзине показала порог бесплатной доставки, а оформление заказа разделила на три шага</p><div><i class="ctl" style="width:49.6%"><span>+2,3 п.п.</span></i><i class="test" style="width:58.4%"><span>4 из 5</span></i></div></div>
+      <div class="mx-ab-row"><p>Собрала UI-kit и адаптивные макеты для desktop и mobile</p><div><i class="ctl" style="width:92.0%"><span>3 шага</span></i><i class="test" style="width:80.0%"><span>5</span></i></div></div>
+      <div class="mx-ab-row"><p>По аналитике продаж и UX-аудиту выделила три барьера на пути к покупке</p><div><i class="ctl" style="width:24.8%"><span>+2,3 п.п.</span></i><i class="test" style="width:19.2%"><span>4 из 5</span></i></div></div>
+    </figure>
+    <ul class="cs-metrics cs-mlist"><li><b>+2,3 п.п.</b><span>Карточка товара</span></li><li><b>4 из 5</b><span>Наличие и варианты</span></li><li><b>3 шага</b><span>С этим покупают</span></li><li><b>5</b><span>Корзина</span></li><li><b>+2,3 п.п.</b><span>Оформление заказа</span></li></ul>
+    <ul class="cs-cards"><li><b>Найти товар в каталоге</b><span>Найти товар в каталоге</span></li><li><b>Выбрать вариант и наличие</b><span>Выбрать вариант и наличие</span></li></ul>
+    <h3>Что спроектировала</h3>
+    <div class="mx-verdict">
+      <div class="mx-v-col mx-v-ok"><p class="mx-v-head"><em></em>Разобрала 5 магазинов-конкурентов и собрала CJM покупателя</p><ul><li><b>5</b>Найти товар в каталоге</li><li><b>+2,3 п.п.</b>Выбрать вариант и наличие</li><li><b>4 из 5</b>Проверить корзину</li></ul></div>
+      <div class="mx-v-col mx-v-no"><p class="mx-v-head"><em></em>Работала с владелицей магазина и учитывала ассортимент материалов для творчества</p><ul><li><b>3 шага</b>Узнать условия доставки</li></ul><p class="mx-v-note">У магазина 23 600+ заказов с 2021 года; в 2021–2023 помогала с базовой аналитикой и изучением аудитории</p></div>
+      <p class="mx-v-end"><span></span>Покупатель терялся в большом каталоге, не находил нужный товар с телефона и не понимал условия доставки до оформления заказа</p>
+    </div>
+    <p class="mtc-learning">Конверсия из карточки товара в корзину выросла с 8,6% до 10,9%. На UX-тесте 4 из 5 покупателей нашли нужный товар и оформили заказ без подсказок</p>
+  </div>
+<p class="case-measurement">Изменение конверсии из карточки в корзину составило +2,3 процентного пункта. Успешность оформления проверена отдельно на UX-тесте с 5 покупателями</p></section>
+
+<section class="cs-sec" id="s8">
+  <div class="cs-side"><p class="cs-label">09 · Границы оценки результата</p><h2>Границы оценки результата</h2></div>
+  <div class="cs-body">
+    <h3>Каталог и фильтры</h3>
+    <ul class="mx-req mx-req-lim">
+      <li><div><i>Задача</i><p>Изменение конверсии из карточки в корзину составило +2,3 процентного пункта. Успешность оформления проверена отдельно на UX-тесте с 5 покупателями</p></div><span class="mx-arr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div class="mx-req-to"><i>Сценарий</i><p>Перестроила структуру каталога и фильтры, чтобы покупатель мог найти материалы с телефона</p></div></li>
+      <li><div><i>Решение</i><p>Спроектировала карточку товара с наличием, вариантами и блоком «С этим покупают»</p></div><span class="mx-arr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div class="mx-req-to"><i>Проверка</i><p>В корзине показала порог бесплатной доставки, а оформление заказа разделила на три шага</p></div></li>
+      <li><div><i>Задача</i><p>Собрала UI-kit и адаптивные макеты для desktop и mobile</p></div><span class="mx-arr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div class="mx-req-to"><i>Сценарий</i><p>По аналитике продаж и UX-аудиту выделила три барьера на пути к покупке</p></div></li>
+    </ul>
+  </div>
+</section>
+
+<section class="cs-sec" id="s9">
+  <div class="cs-side"><p class="cs-label">10 · Что проверять дальше</p><h2>Что проверять дальше</h2></div>
+  <div class="cs-body">
+    <h3>Каталог и фильтры</h3>
+    <p>Изменение конверсии из карточки в корзину составило +2,3 процентного пункта. Успешность оформления проверена отдельно на UX-тесте с 5 покупателями</p>
+    <ul class="mx-next">
+      <li><em>01</em><b>Найти товар в каталоге</b><p>Перестроила структуру каталога и фильтры, чтобы покупатель мог найти материалы с телефона</p></li>
+      <li><em>02</em><b>Выбрать вариант и наличие</b><p>Спроектировала карточку товара с наличием, вариантами и блоком «С этим покупают»</p></li>
+      <li><em>03</em><b>Проверить корзину</b><p>В корзине показала порог бесплатной доставки, а оформление заказа разделила на три шага</p></li>
+    </ul>
+  </div>
+</section>
+
+<footer class="badge badge-contact" id="contact">
+  <div class="badge-in">
+    <div class="id">
+      <img class="avatar" src="../assets/img/marina-portrait.png" width="81" height="81" alt="Марина Ноготкова" loading="lazy">
+      <div class="id-text">
+        <p class="who">Марина Ноготкова</p>
+        <p class="role">UX/UI-дизайнер<span class="nw"></span></p>
+      </div>
+    </div>
+    <div class="actions">
+      <a class="btn" href="https://t.me/Marina_Marina_N" target="_blank" rel="noopener"><span>Написать в Telegram</span><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></i></a>
+      <a class="btn btn-ghost" href="https://cloud.mail.ru/public/rZpY/qtKursfq2" target="_blank" rel="noopener"><span>Резюме</span><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></i></a>
+      <a class="btn-round" href="mailto:marina_designer@inbox.ru" aria-label="Написать на почту"><b>@</b></a>
+    </div>
+    <p class="contact-mail">UX/UI-дизайнер B2B-сервисов и интернет-магазинов<a href="mailto:marina_designer@inbox.ru"></a></p>
+  </div>
+</footer>
+</main>
+<script>(function(){var links=[].slice.call(document.querySelectorAll('.cs-nav a')),map={};links.forEach(function(a){map[a.getAttribute('href').slice(1)]=a});if(!('IntersectionObserver' in window))return;var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.removeAttribute('aria-current')});var a=map[e.target.id];if(a){a.setAttribute('aria-current','true');var n=a.parentNode;n.scrollLeft=a.offsetLeft-n.clientWidth/2+a.clientWidth/2}}})},{rootMargin:'-20% 0px -70% 0px'});document.querySelectorAll('.cs-sec').forEach(function(s){io.observe(s)})})();</script>
+<script src="../assets/cursor.js?v=standard-2" defer></script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a61312682e8589cb',t:'MTc5NTgwMjg0MA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a61312682e8589cb',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
