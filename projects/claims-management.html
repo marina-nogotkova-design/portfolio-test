@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="ru">
+<head><!-- /frame-runtime -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Красное&amp;Белое — портал претензионной работы — Марина Ноготкова</title>
+<meta name="description" content="Спроектировала претензионный модуль для юридического отдела: запрос документов с дедлайном, статусы дел и шаблоны документов">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Красное&amp;Белое — портал претензионной работы — Марина Ноготкова">
+<meta property="og:description" content="Спроектировала претензионный модуль для юридического отдела: запрос документов с дедлайном, статусы дел и шаблоны документов">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/img/marina-favicon-v2.png" type="image/png">
+<link rel="apple-touch-icon" href="../assets/img/marina-favicon-v2.png">
+<link rel="preload" href="../assets/fonts/manrope-var-cyr.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/manrope-var-lat.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+.cs-hero .ya-metrics { grid-template-columns:repeat(2, minmax(0, 1fr)); }
+.cs-hero .ya-status { max-width:65ch; margin-top:20px; line-height:1.45; }
+.cs-hero .ya-metrics + .cs-fig { margin-top:clamp(44px, 5vw, 72px) !important; }
+#s2 .mx-loop { padding:0; background:transparent; }
+#s2 .mx-loop .cs-flow { margin-top:0 !important; }
+#s2 .mx-loop .cs-flow li { background:#1f1c26; }
+.ya-overview { max-width:1200px; margin:56px auto 40px; }
+.ya-overview h2 { font-size:clamp(28px, 4vw, 46px); letter-spacing:-.04em; }
+.ya-steps, .ya-shots { display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:clamp(20px, 3vw, 36px); margin-top:28px; }
+.ya-step { padding:clamp(22px, 3vw, 36px); border-radius:28px; background:var(--shell); }
+.ya-step h3 { margin:0 0 8px; font-size:20px; }
+.ya-step p { margin:0 0 28px; font-size:16px; line-height:1.4; }
+.ya-step img { display:block; width:100%; max-width:200px; height:auto; margin:0 auto; border-radius:16px; }
+.ya-step .mx-slot, .ya-shots .mx-slot { min-height:125px; aspect-ratio:4 / 5; }
+.ya-examples { grid-column:1 / -1; min-width:0; margin-top:32px; }
+#s7 .mx-dec { gap:clamp(26px, 4vw, 56px); padding:clamp(24px, 4vw, 44px); }
+#s7 .mx-dec + .mx-dec { margin-top:28px !important; }
+#s7 .cs-body > .cs-fig { margin-block:clamp(32px, 4vw, 52px) !important; }
+#s8 .mx-slots { gap:clamp(20px, 3vw, 36px); margin-block:28px 36px; }
+.cs-body .ya-outcome { margin-top:24px; font-size:16px; font-weight:500; line-height:1.45; }
+@media (max-width: 760px) {
+  .ya-overview { margin-top:36px; }
+  .ya-steps { grid-template-columns:1fr; }
+  .ya-shots { grid-template-columns:repeat(2, minmax(0, 1fr)); }
+  #s7 .mx-dec-s { width:100%; margin-inline:auto; }
+}
+</style>
+<link rel="stylesheet" href="../assets/case-materials.css">
+<meta property="og:image" content="https://marina-nogotkova-design.adroitbanjo4.chatgpt.site/assets/img/marina-social-preview-v5.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1120">
+<meta property="og:image:height" content="668">
+<meta property="og:image:alt" content="Марина Ноготкова — UX/UI-дизайн на основе исследований и аналитики">
+<meta name="twitter:image" content="https://marina-nogotkova-design.adroitbanjo4.chatgpt.site/assets/img/marina-social-preview-v5.png">
+<meta name="twitter:image:alt" content="Марина Ноготкова — UX/UI-дизайнер">
+<meta property="og:url" content="https://marina-nogotkova-design.adroitbanjo4.chatgpt.site/projects/yandexmaps">
+</head>
+<body>
+<nav class="dock" aria-label="Навигация">
+  <a class="dock-home" href="../index.html" aria-label="На главную"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 10.5 12 4l8.5 6.5M5.5 9.5V20h13V9.5M10 20v-5.5h4V20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  <a class="dock-link" href="https://cloud.mail.ru/public/rZpY/qtKursfq2" target="_blank" rel="noopener">Резюме</a>
+  <a class="dock-cta" href="https://t.me/Marina_Marina_N" target="_blank" rel="noopener">Написать</a>
+</nav>
+<a class="back" href="../index.html"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></i><span>Назад</span></a>
+<main class="project cs">
+<header class="cs-hero">
+  <h1>Красное&amp;Белое — портал претензионной работы</h1>
+  <p class="cs-lead">Спроектировала претензионный модуль для юридического отдела: запрос документов с дедлайном, статусы дел и шаблоны документов</p>
+  <p class="cs-lead"><strong></strong>Мой вклад — исследование задачи, проектирование сценариев и подготовка прототипа</p>
+  <dl class="cs-meta"><div><dt>Компания</dt><dd>ООО «Килобайт»</dd></div><div><dt>Ниша</dt><dd>LegalTech, внутренний сервис</dd></div><div><dt>Роль</dt><dd>Юрисконсульт, помощник дизайнера</dd></div></dl>
+  <p class="ya-status"><strong></strong>Документы по претензии собраны в единой карточке дела: два клика вместо четырёх запросов в отделы. Статусы дел и задач помогают контролировать сроки</p>
+  <ul class="cs-metrics ya-metrics">
+    <li><b>2 клика</b><span>до документов по претензии</span></li>
+    <li><b>4 запроса</b><span>раньше уходили в разные отделы</span></li>
+  </ul>
+  <a class="cs-fig" href="../assets/img/case-material-60.webp" target="_blank" rel="noopener"><img src="../assets/img/case-material-60.webp" width="2080" height="1170" alt="Иллюстрация портфолио"></a>
+</header>
+
+<section class="ya-overview" id="ya-overview" aria-labelledby="ya-overview-title">
+  <h2 id="ya-overview-title">Как устроен сценарий</h2>
+  <div class="ya-steps">
+    <article class="ya-step">
+      <h3>Открыть претензию</h3>
+      <p>Спроектировала единый портал для претензионной работы юридического отдела</p>
+      <figure class="case-material case-material-phone"><a href="../assets/img/case-material-66.webp" target="_blank" rel="noopener"><img src="../assets/img/case-material-66.webp" width="390" height="848" alt="Иллюстрация портфолио" loading="lazy"></a><figcaption>Иллюстрация сценария: карточка претензии</figcaption></figure>
+    </article>
+    <article class="ya-step">
+      <h3>Запросить документы</h3>
+      <p>Связала запрос документов с делом и дедлайном</p>
+      <img src="../assets/img/ya-survey-detail.png" width="438" height="710" alt="Иллюстрация портфолио">
+    </article>
+    <article class="ya-step">
+      <h3>Указать срок ответа</h3>
+      <p>Предусмотрела статусы по каждому делу и контроль задач</p>
+      <img src="../assets/img/ya-why-detail.png" width="556" height="1206" alt="Иллюстрация портфолио">
+    </article>
+  </div>
+</section>
+
+<nav class="cs-nav" aria-label="Разделы кейса"><a href="#ya-overview">Сценарий</a><a href="#s1">Контекст</a><a href="#s2">Аудит</a><a href="#s2b">Исследование</a><a href="#s3">Проблема</a><a href="#s4">Гипотезы</a><a href="#s5">Подход</a><a href="#s6">Логика</a><a href="#s7">Решение</a><a href="#s8">Проверка</a><a href="#s9">Результаты</a></nav>
+
+<section class="cs-sec" id="s1">
+  <div class="cs-side"><p class="cs-label">01 · С чего началась задача</p><h2>С чего началась задача</h2></div>
+  <div class="cs-body">
+    <p>Спроектировала претензионный модуль для юридического отдела: запрос документов с дедлайном, статусы дел и шаблоны документов</p>
+    <aside class="cs-call"><i>Задача</i><p>Юрист собирал первичные документы от бухгалтерии, закупок и эксплуатации по почте и вручную следил за сроками по каждому делу</p></aside>
+  </div>
+</section>
+
+<section class="cs-sec" id="s2">
+  <div class="cs-side"><p class="cs-label">02 · Что мешало пользователю</p><h2>Что мешало пользователю</h2></div>
+  <div class="cs-body">
+    <p>Разобрала работу юридического отдела розничной сети и путь получения первичных документов</p>
+    <div class="mx-loop"><ol class="cs-flow"><li>Открыть претензию</li><li>Запросить документы</li><li>Указать срок ответа</li><li>Проверить статус</li></ol></div>
+  </div>
+  <figure class="mx-board cs-wide"><figcaption class="mx-board-cap"><span>Иллюстрация сценария: карточка претензии</span><span class="mx-legend"><i class="l-pain"></i><i class="l-q"></i></span></figcaption><div class="mx-canvas"><ol class="mx-flow" style="--cols:5"><li class="mx-n mx-start"><em>01</em><b>Открыть претензию</b></li><li class="mx-n mx-step"><em>02</em><b>Запросить документы</b></li><li class="mx-n mx-pain"><em>03</em><b>Указать срок ответа</b><small>Проверить данные</small></li><li class="mx-n mx-step"><em>04</em><b>Проверить статус</b></li><li class="mx-n mx-pain"><em>05</em><b>Подготовить документ</b><small>Продолжить работу</small></li><li class="mx-n mx-q"><em>06</em><b>Отследить задачу</b><small>Открыть карточку</small></li><li class="mx-n mx-pain"><em>07</em><b>Открыть претензию</b><small>Вернуться к списку</small></li><li class="mx-n mx-q"><em>08</em><b>Запросить документы</b><small>Проверить данные</small></li><li class="mx-n mx-end"><em>09</em><b>Указать срок ответа</b></li></ol></div></figure>
+  <div class="ya-examples"><h3>Карточка претензии</h3><div class="ya-shots"><figure class="mx-slot" data-slot="ya-before-results"><span>Макет для раздела «Карточка претензии»</span></figure><figure class="mx-slot" data-slot="ya-before-card"><span>Макет для раздела «Запрос документов»</span></figure><figure class="mx-slot" data-slot="ya-before-reviews"><span>Макет для раздела «Бухгалтерия»</span></figure></div></div>
+</section>
+
+<section class="cs-sec" id="s2b">
+  <div class="cs-side"><p class="cs-label">03 · Как изучила задачу</p><h2>Как изучила задачу</h2></div>
+  <div class="cs-body">
+    <div class="mx-method"><div class="mx-method-n"><b>2 клика</b><span>Карточка претензии</span></div><div class="mx-method-seg"><i>Задача</i><ul><li>Открыть претензию</li></ul></div></div>
+    <ul class="mx-asks"><li><em>Запрос документов</em>Запросить документы</li><li><em>Бухгалтерия</em>Указать срок ответа</li><li><em>Закупки и эксплуатация</em>Проверить статус</li></ul>
+    <h3>Что нужно было выяснить</h3>
+    <ul class="mx-dots"><li><span class="mx-dots-d"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span><b>4 запроса</b><p>Разобрала работу юридического отдела розничной сети и путь получения первичных документов</p></li><li><span class="mx-dots-d"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span><b>Вместе</b><p>В качестве юрисконсульта знала, какие сведения приходят из бухгалтерии, закупок и эксплуатации</p></li><li><span class="mx-dots-d"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span><b>Дедлайн</b><p>Исследование с 5 юристами двух компаний помогло определить MVP системы для юридического отдела</p></li><li><span class="mx-dots-d"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><b>2 клика</b><p>В MVP выделены два модуля: претензии и судебные дела</p></li></ul>
+    <h3>Где возникали затруднения</h3>
+    <ul class="mx-tiers"><li class="t1"><i>Сценарий</i><b>Открыть претензию</b><span>Статусы дел</span></li><li class="t2"><i>Решение</i><b>Запросить документы</b><span>Шаблоны документов</span></li><li class="t3"><i>Проверка</i><b>Указать срок ответа</b><span>Открыть претензию</span></li></ul>
+    <aside class="cs-call"><i>Задача</i><p>Юрист собирал первичные документы от бухгалтерии, закупок и эксплуатации по почте и вручную следил за сроками по каждому делу</p></aside>
+  </div>
+</section>
+
+<section class="cs-sec" id="s3">
+  <div class="cs-side"><p class="cs-label">04 · Проблема и задача решения</p><h2>Проблема и задача решения</h2></div>
+  <div class="cs-body">
+    <p>Юрист собирал первичные документы от бухгалтерии, закупок и эксплуатации по почте и вручную следил за сроками по каждому делу</p>
+    <p class="mx-chips"><span class="mx-chip">Спроектировала претензионный модуль для юридического отдела: запрос документов с дедлайном, статусы дел и шаблоны документов</span><span class="mx-chip"></span><span class="mx-chip"></span><span class="mx-chip"></span></p>
+    <ol class="mx-chain mx-chain-4"><li><i>1</i><p>Спроектировала единый портал для претензионной работы юридического отдела</p></li><li><i>2</i><p>Связала запрос документов с делом и дедлайном</p></li><li><i>3</i><p>Предусмотрела статусы по каждому делу и контроль задач</p></li><li class="mx-chain-warn"><i>Задача</i><p>Добавила шаблоны документов для подготовки материалов по претензии</p></li></ol>
+  </div>
+</section>
+
+<section class="cs-sec" id="s4">
+  <div class="cs-side"><p class="cs-label">05 · Что проверять в решении</p><h2>Что проверять в решении</h2></div>
+  <div class="cs-body">
+    <ul class="mx-req"><li><div><i>Задача</i><p>Спроектировала единый портал для претензионной работы юридического отдела</p></div><span class="mx-arr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div class="mx-req-to"><i>Сценарий</i><p>Связала запрос документов с делом и дедлайном</p></div></li><li><div><i>Решение</i><p>Предусмотрела статусы по каждому делу и контроль задач</p></div><span class="mx-arr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div class="mx-req-to"><i>Проверка</i><p>Добавила шаблоны документов для подготовки материалов по претензии</p></div></li></ul>
+    <aside class="cs-call"><i>Задача</i><p>Разобрала работу юридического отдела розничной сети и путь получения первичных документов</p></aside>
+  </div>
+</section>
+
+<section class="cs-sec" id="s5">
+  <div class="cs-side"><p class="cs-label">06 · Как определила подход</p><h2>Как определила подход</h2></div>
+  <div class="cs-body">
+    <h3>Карточка претензии</h3>
+    <dl class="mx-hyp"><div><dt>Карточка претензии</dt><dd>Спроектировала единый портал для претензионной работы юридического отдела</dd></div><div><dt>Запрос документов</dt><dd>Связала запрос документов с делом и дедлайном</dd></div><div><dt>Бухгалтерия</dt><dd>Предусмотрела статусы по каждому делу и контроль задач</dd></div></dl>
+    <div class="mx-cmp"><div><i>Задача</i><p>Спроектировала единый портал для претензионной работы юридического отдела</p></div><div><i>Сценарий</i><p>Связала запрос документов с делом и дедлайном</p></div></div>
+    <h3>Запрос документов</h3>
+    <p>Предусмотрела статусы по каждому делу и контроль задач</p>
+    <ul class="cs-cards mx-c4"><li><b>Открыть претензию</b><span>Карточка претензии</span></li><li><b>Запросить документы</b><span>Запрос документов</span></li><li><b>Указать срок ответа</b><span>Бухгалтерия</span></li><li><b>Проверить статус</b><span>Закупки и эксплуатация</span></li></ul>
+    <div class="mx-limit"><div><i>Решение</i><p>Добавила шаблоны документов для подготовки материалов по претензии</p></div><span class="mx-arr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div class="mx-req-to"><i>Проверка</i><p>Разобрала работу юридического отдела розничной сети и путь получения первичных документов</p></div></div>
+    <h3>Бухгалтерия</h3>
+    <ul class="cs-opts cs-3"><li class=""><i>Задача</i><b>Подготовить документ</b><span>Статусы дел</span></li><li class=""><i>Сценарий</i><b>Отследить задачу</b><span>Шаблоны документов</span></li><li class="yes"><i>Решение</i><b>Открыть претензию</b><span>Открыть претензию</span></li></ul>
+  </div>
+</section>
+
+<section class="cs-sec" id="s6">
+  <div class="cs-side"><p class="cs-label">07 · Как связаны данные и действия</p><h2>Как связаны данные и действия</h2></div>
+  <div class="cs-body">
+    <p>Спроектировала единый портал для претензионной работы юридического отдела</p>
+    <h3>Карточка претензии</h3>
+    <div class="mx-cmp"><div><i>Задача</i><p>Связала запрос документов с делом и дедлайном</p></div><div><i>Сценарий</i><p>Предусмотрела статусы по каждому делу и контроль задач</p></div></div>
+  </div>
+  <figure class="mx-board cs-wide"><figcaption class="mx-board-cap"><span>Иллюстрация сценария: карточка претензии</span><span class="mx-legend"><i class="l-new"></i><i class="l-q"></i></span></figcaption><div class="mx-canvas"><ol class="mx-flow" style="--cols:4"><li class="mx-n mx-step"><em>01</em><b>Открыть претензию</b></li><li class="mx-n mx-new"><em>02</em><b>Запросить документы</b></li><li class="mx-n mx-new"><em>03</em><b>Указать срок ответа</b><small>Проверить данные</small></li><li class="mx-n mx-new"><em>04</em><b>Проверить статус</b><small>Продолжить работу</small></li><li class="mx-n mx-new"><em>05</em><b>Подготовить документ</b><small>Открыть карточку</small></li><li class="mx-n mx-q"><em>06</em><b>Отследить задачу</b><small>Вернуться к списку</small></li><li class="mx-n mx-end"><em>07</em><b>Открыть претензию</b></li></ol></div></figure>
+</section>
+
+<section class="cs-sec" id="s7">
+  <div class="cs-side"><p class="cs-label">08 · Сценарии и интерфейс</p><h2>Сценарии и интерфейс</h2></div>
+  <div class="cs-body">
+    <div class="mx-dec"><div class="mx-dec-t"><em>01</em><h4>Открыть претензию</h4><p>Спроектировала единый портал для претензионной работы юридического отдела</p></div><div class="mx-dec-s"><figure class="case-material case-material-phone"><a href="../assets/img/case-material-66.webp" target="_blank" rel="noopener"><img src="../assets/img/case-material-66.webp" width="390" height="848" alt="Иллюстрация портфолио" loading="lazy"></a><figcaption>Иллюстрация сценария: карточка претензии</figcaption></figure></div></div>
+    <div class="mx-dec"><div class="mx-dec-t"><em>02</em><h4>Запросить документы</h4><p>Связала запрос документов с делом и дедлайном</p><p class="mx-chips"><span class="mx-chip">Предусмотрела статусы по каждому делу и контроль задач</span><span class="mx-chip"></span><span class="mx-chip"></span><span class="mx-chip"></span></p></div><div class="mx-dec-s"><figure class="case-material case-material-phone"><a href="../assets/img/case-material-62.webp" target="_blank" rel="noopener"><img src="../assets/img/case-material-62.webp" width="390" height="848" alt="Иллюстрация портфолио" loading="lazy"></a><figcaption>Иллюстрация сценария: запрос документов</figcaption></figure></div></div>
+    <h3>Указать срок ответа</h3>
+    <p>Добавила шаблоны документов для подготовки материалов по претензии</p>
+    <a class="cs-fig" href="../assets/img/xBVRUvM84L4q6N4Td8Fh6xuU8gE.webp" target="_blank" rel="noopener"><img src="../assets/img/xBVRUvM84L4q6N4Td8Fh6xuU8gE.webp" width="2400" height="1406" alt="Иллюстрация портфолио" loading="lazy"></a>
+    <h3>Проверить статус</h3>
+    <p>Разобрала работу юридического отдела розничной сети и путь получения первичных документов</p>
+    <ul class="mx-why"><li><b>Открыть претензию</b><span>Карточка претензии</span><em class="w">Запрос документов</em></li><li><b>Запросить документы</b><span>Бухгалтерия</span><em>Закупки и эксплуатация</em></li><li><b>Указать срок ответа</b><span>Статусы дел</span><em>Шаблоны документов</em></li></ul>
+    <div class="mx-limit"><div><i>Задача</i><p>В качестве юрисконсульта знала, какие сведения приходят из бухгалтерии, закупок и эксплуатации</p></div><span class="mx-arr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div class="mx-req-to"><i>Сценарий</i><p>Исследование с 5 юристами двух компаний помогло определить MVP системы для юридического отдела</p></div></div>
+    <div class="mx-dec"><div class="mx-dec-t"><em>03</em><h4>Подготовить документ</h4><p>В MVP выделены два модуля: претензии и судебные дела</p><p class="mx-chips"><span class="mx-chip">Юрист собирал первичные документы от бухгалтерии, закупок и эксплуатации по почте и вручную следил за сроками по каждому делу</span><span class="mx-chip"></span><span class="mx-chip"></span><span class="mx-chip"></span></p></div><div class="mx-dec-s"><figure class="case-material case-material-phone"><a href="../assets/img/case-material-65.webp" target="_blank" rel="noopener"><img src="../assets/img/case-material-65.webp" width="390" height="848" alt="Иллюстрация портфолио" loading="lazy"></a><figcaption>Иллюстрация сценария: бухгалтерия</figcaption></figure></div></div>
+  </div>
+  <div class="ya-examples"><h3>Отследить задачу</h3><div class="ya-shots"><figure class="mx-slot" data-slot="ya-option-filter"><span>Макет для раздела «Карточка претензии»</span></figure><figure class="mx-slot" data-slot="ya-option-banner"><span>Макет для раздела «Запрос документов»</span></figure><figure class="case-material case-material-phone"><a href="../assets/img/case-material-66.webp" target="_blank" rel="noopener"><img src="../assets/img/case-material-66.webp" width="390" height="848" alt="Иллюстрация портфолио" loading="lazy"></a><figcaption>Иллюстрация сценария: закупки и эксплуатация</figcaption></figure></div></div>
+<div class="case-gallery"><h3>Открыть претензию</h3><div class="case-gallery-grid"><figure class="case-material case-material-phone"><a href="../assets/img/case-material-61.webp" target="_blank" rel="noopener"><img src="../assets/img/case-material-61.webp" width="390" height="848" alt="Иллюстрация портфолио" loading="lazy"></a><figcaption>Иллюстрация сценария: статусы дел</figcaption></figure></div></div></section>
+
+<section class="cs-sec" id="s8">
+  <div class="cs-side"><p class="cs-label">09 · Что удалось проверить</p><h2>Что удалось проверить</h2></div>
+  <div class="cs-body">
+    <div class="mx-method"><div class="mx-method-n"><b>2 клика</b><span>Карточка претензии</span></div><div class="mx-method-seg"><i>Задача</i><ul><li>Открыть претензию</li><li>Запросить документы</li><li>Указать срок ответа</li><li>Проверить статус</li></ul></div></div>
+    <aside class="cs-call"><i>Сценарий</i><p>Документы по претензии собраны в единой карточке дела: два клика вместо четырёх запросов в отделы. Статусы дел и задач помогают контролировать сроки</p></aside>
+    <h3>Проверка основного сценария</h3>
+    <ul class="mx-dots"><li><span class="mx-dots-d"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span><b>4 запроса</b><p>Результат «два клика вместо четырёх запросов» описывает доступ к собранным документам. Отдельные замеры сокращения просрочек здесь не приведены</p></li><li><span class="mx-dots-d"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span><b>Вместе</b><p>Спроектировала единый портал для претензионной работы юридического отдела</p></li><li><span class="mx-dots-d"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span><b>Дедлайн</b><p>Связала запрос документов с делом и дедлайном</p></li><li><span class="mx-dots-d"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span><b>2 клика</b><p>Предусмотрела статусы по каждому делу и контроль задач</p></li></ul>
+    <h3>Что показала проверка</h3>
+    <ul class="mx-req"><li><div><i>Решение</i><p>Добавила шаблоны документов для подготовки материалов по претензии</p></div><span class="mx-arr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div class="mx-req-to"><i>Проверка</i><p>Разобрала работу юридического отдела розничной сети и путь получения первичных документов</p></div></li><li><div><i>Задача</i><p>В качестве юрисконсульта знала, какие сведения приходят из бухгалтерии, закупок и эксплуатации</p></div><span class="mx-arr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div class="mx-req-to"><i>Сценарий</i><p>Исследование с 5 юристами двух компаний помогло определить MVP системы для юридического отдела</p></div></li></ul>
+    <div class="mx-slots mx-slots-2"><figure class="case-material case-material-phone"><a href="../assets/img/case-material-63.webp" target="_blank" rel="noopener"><img src="../assets/img/case-material-63.webp" width="390" height="848" alt="Иллюстрация портфолио" loading="lazy"></a><figcaption>Иллюстрация сценария: карточка претензии</figcaption></figure><figure class="case-material case-material-phone"><a href="../assets/img/case-material-64.webp" target="_blank" rel="noopener"><img src="../assets/img/case-material-64.webp" width="390" height="848" alt="Иллюстрация портфолио" loading="lazy"></a><figcaption>Иллюстрация сценария: запрос документов</figcaption></figure></div>
+  </div>
+</section>
+
+<section class="cs-sec" id="s9">
+  <div class="cs-side"><p class="cs-label">10 · Результаты работы</p><h2>Результаты работы</h2></div>
+  <div class="cs-body">
+    <h3>Что изменилось</h3>
+    <p>Документы по претензии собраны в единой карточке дела: два клика вместо четырёх запросов в отделы. Статусы дел и задач помогают контролировать сроки</p>
+    <ul class="mx-res"><li><b>2 клика</b><div><p class="mx-res-m">до документов по претензии</p><p class="mx-res-w">Документы по претензии собраны в единой карточке дела: два клика вместо четырёх запросов в отделы. Статусы дел и задач помогают контролировать сроки</p><p class="mx-res-i">Спроектировала единый портал для претензионной работы юридического отдела</p></div></li><li><b>4 запроса</b><div><p class="mx-res-m">раньше уходили в разные отделы</p><p class="mx-res-w">Результат «два клика вместо четырёх запросов» описывает доступ к собранным документам. Отдельные замеры сокращения просрочек здесь не приведены</p><p class="mx-res-i">Связала запрос документов с делом и дедлайном</p></div></li></ul>
+    <p class="ya-outcome">Результат «два клика вместо четырёх запросов» описывает доступ к собранным документам. Отдельные замеры сокращения просрочек здесь не приведены</p>
+  </div>
+<p class="case-measurement">Спроектировала единый портал для претензионной работы юридического отдела</p></section>
+
+<footer class="badge badge-contact" id="contact">
+  <div class="badge-in">
+    <div class="id">
+      <img class="avatar" src="../assets/img/marina-portrait.png" width="81" height="81" alt="Марина Ноготкова" loading="lazy">
+      <div class="id-text">
+        <p class="who">Марина Ноготкова</p>
+        <p class="role">UX/UI-дизайнер<span class="nw"></span></p>
+      </div>
+    </div>
+    <div class="actions">
+      <a class="btn" href="https://t.me/Marina_Marina_N" target="_blank" rel="noopener"><span>Написать в Telegram</span><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></i></a>
+      <a class="btn btn-ghost" href="https://cloud.mail.ru/public/rZpY/qtKursfq2" target="_blank" rel="noopener"><span>Резюме</span><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></i></a>
+      <a class="btn-round" href="mailto:marina_designer@inbox.ru" aria-label="Написать на почту"><b>@</b></a>
+    </div>
+    <p class="contact-mail">UX/UI-дизайнер B2B-сервисов и интернет-магазинов<a href="mailto:marina_designer@inbox.ru"></a></p>
+  </div>
+</footer>
+</main>
+<script>(function(){var links=[].slice.call(document.querySelectorAll('.cs-nav a')),map={};links.forEach(function(a){map[a.getAttribute('href').slice(1)]=a});if(!('IntersectionObserver' in window))return;var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.removeAttribute('aria-current')});var a=map[e.target.id];if(a){a.setAttribute('aria-current','true');var n=a.parentNode;n.scrollLeft=a.offsetLeft-n.clientWidth/2+a.clientWidth/2}}})},{rootMargin:'-20% 0px -70% 0px'});document.querySelectorAll('.cs-sec').forEach(function(s){io.observe(s)})})();</script>
+<script src="../assets/cursor.js?v=standard-2" defer></script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a61312680c83951a',t:'MTc5NTgwMjg0MA=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a61312680c83951a',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
