@@ -1416,14 +1416,14 @@ html.has-cur,html.has-cur *{cursor:none!important}
 .cs .mx-slot span {
   min-width:0;
   max-width:min(100%, 220px);
-  overflow-wrap:anywhere;
+  overflow-wrap:normal;
 }
 
 .tile-big { font-size:clamp(36px, 5vw, 54px); }
 
 @media (max-width: 760px) {
   .hero-strip { grid-template-columns:repeat(2, minmax(0, 1fr)); }
-  .hero-strip li { min-width:0; overflow-wrap:anywhere; }
+  .hero-strip li { min-width:0; overflow-wrap:normal; }
   .hero-strip b { font-size:clamp(20px, 5vw, 26px); }
   .cs-nav { max-width:100%; }
 }
@@ -1470,3 +1470,6 @@ body { background-color: #111016; }
 .badge { border-color: transparent; }
 
 .btn-round[href^="mailto:"] > b { position: relative; top: -2px; }
+
+/* Keep words intact throughout the portfolio. */
+body { word-break: normal; overflow-wrap: normal; hyphens: none; }
