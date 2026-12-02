@@ -97,6 +97,26 @@ a:has(> img[data-legal-placeholder]),figure:has(img[data-legal-placeholder]){bor
 #options .flow-placeholder{width:100%;aspect-ratio:16/9;background:#656565;border:0;border-radius:20px;margin-top:24px}
 @media(max-width:700px){#options .flow-scenario{padding:20px;border-radius:22px}#options .flow-scenario h3{font-size:20px}#options .flow-scenario p{font-size:16px}#options .flow-scenarios{gap:20px}}
 </style>
+<style>
+#hypotheses .ux-solutions{display:grid;grid-template-columns:minmax(0,1fr);gap:24px;margin-top:24px}
+#hypotheses .ux-solution{min-width:0;background:var(--shell);border-radius:28px;padding:24px}
+#hypotheses .ux-solution h3{font-size:22px;font-weight:600;line-height:1.25;letter-spacing:-.04em;margin:0}
+#hypotheses .ux-solution p{font-size:18px;line-height:1.45;color:#f0edf7;margin:16px 0 0}
+#hypotheses .ux-solution ul{list-style:none;padding:0;margin:12px 0 0;font-size:18px;line-height:1.45;color:#f0edf7}
+#hypotheses .ux-solution li{position:relative;padding-left:1.5em;margin:0}
+#hypotheses .ux-solution li::before{content:"—";position:absolute;left:0}
+#hypotheses .ux-solution li + li{margin-top:8px}
+#hypotheses .ux-solution ul + p,#hypotheses .ux-table + p{margin-top:24px}
+#hypotheses .ux-placeholder{width:100%;aspect-ratio:16/9;background:#656565;border:0;border-radius:20px;margin-top:24px}
+#hypotheses .ux-table{margin-top:16px;border:1px solid #3d3b4a;border-radius:24px;overflow:hidden}
+#hypotheses .ux-table table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:18px;line-height:1.45;color:#f0edf7}
+#hypotheses .ux-table :is(th,td){padding:16px;text-align:left;vertical-align:top;word-break:normal;overflow-wrap:normal}
+#hypotheses .ux-table thead th{background:rgba(255,255,255,.05);font-weight:600}
+#hypotheses .ux-table tbody th{font-weight:400}
+#hypotheses .ux-table :is(th,td):first-child{width:36%}
+#hypotheses .ux-table tbody tr{border-top:1px solid #3d3b4a}
+@media(max-width:700px){#hypotheses .ux-solution{padding:20px;border-radius:22px}#hypotheses .ux-solution h3{font-size:20px}#hypotheses .ux-solution :is(p,ul){font-size:16px}#hypotheses .ux-solutions{gap:20px}#hypotheses .ux-table table{font-size:14px}#hypotheses .ux-table :is(th,td){padding:8px}#hypotheses .ux-table{border-radius:16px}#hypotheses .ux-table :is(th,td):first-child{width:44%}}
+</style>
 </head>
 <body>
 <nav class="dock" aria-label="Навигация">
@@ -219,12 +239,15 @@ a:has(> img[data-legal-placeholder]),figure:has(img[data-legal-placeholder]){bor
 <section class="cs-sec" id="hypotheses">
   <div class="cs-side"><p class="cs-label">06 · UX/UI решения</p><h2>UX/UI решения</h2></div>
   <div class="cs-body">
-    <dl class="mx-table centi-comparison" aria-label="Что измеряли по каждой гипотезе">
-      <div class="mx-tr"><dt>Карточка дела</dt><dd>Собрала документы, сроки и историю в единой карточке дела</dd></div>
-      <div class="mx-tr"><dt>Документы</dt><dd>Спроектировала передачу дела коллеге с сохранением контекста</dd></div>
-      <div class="mx-tr"><dt>Процессуальные сроки</dt><dd>Спроектировала дашборд, на котором руководитель видит статусы всех дел</dd></div>
-      <div class="mx-tr"><dt>История действий</dt><dd>В составе MVP выделила судебный модуль и сценарии работы юриста</dd></div>
-    </dl>
+    <p>При проектировании интерфейса основной акцент сделала на информационной архитектуре и скорости выполнения повседневных задач</p>
+    <div class="ux-solutions">
+      <article class="ux-solution"><h3>01.&nbsp;Единая карточка судебного дела</h3><p>Карточка становится центральной точкой работы юриста. Я разделила информацию на логические группы:</p><div class="ux-table"><table><thead><tr><th scope="col">Блок</th><th scope="col">Содержание</th></tr></thead><tbody><tr><th scope="row">Идентификация</th><td>Номер дела, суд, стороны, категория спора</td></tr><tr><th scope="row">Финансы</th><td>Сумма требований, основной долг, неустойка, госпошлина</td></tr><tr><th scope="row">Процесс</th><td>Стадия, инстанция, текущий статус</td></tr><tr><th scope="row">Ответственность</th><td>Текущий юрист</td></tr><tr><th scope="row">Сроки</th><td>Судебные заседания, задачи, календарь</td></tr><tr><th scope="row">Документы</th><td>Вложения, договоры, процессуальные документы</td></tr><tr><th scope="row">История</th><td>Движение дела и изменения</td></tr><tr><th scope="row">Коммуникация</th><td>Комментарии и пометки</td></tr></tbody></table></div><p><strong>UX-решение:</strong> объединить ключевую информацию в одной карточке, чтобы юрист мог быстро оценить состояние дела без переходов между разными папками и таблицами</p><p>Дополнительно предусмотрены действия:</p><ul><li>передать дело</li><li>обновить статус</li><li>зафиксировать результат рассмотрения</li><li>добавить комментарий</li><li>выгрузить или распечатать информацию</li></ul><div class="ux-placeholder" role="img" aria-label="Заглушка: Единая карточка судебного дела"></div></article>
+      <article class="ux-solution"><h3>02.&nbsp;Передача дела между юристами</h3><p>Вместо передачи ссылок через электронную почту предусмотрен отдельный сценарий внутри карточки</p><p><strong>Ключевые решения:</strong></p><ul><li>выбор нового ответственного из списка сотрудников</li><li>возможность добавить комментарий</li><li>подтверждение передачи новым юристом</li><li>автоматическое изменение ответственного после принятия</li><li>сохранение истории предыдущих ответственных</li></ul><div class="ux-placeholder" role="img" aria-label="Заглушка: Передача дела между юристами"></div></article>
+      <article class="ux-solution"><h3>03.&nbsp;Контроль судебных сроков</h3><p>Для контроля событий предусмотрены:</p><ul><li>встроенный календарь</li><li>отображение судебных заседаний</li><li>список ближайших задач</li><li>цветовая индикация событий</li><li>отдельный блок событий на сегодня, завтра и неделю</li></ul><p><strong>UX-решение:</strong> не перегружать пользователя дополнительными push-уведомлениями о предстоящих событиях. Основная информация о предстоящих событиях доступна непосредственно в рабочем интерфейсе</p><div class="ux-placeholder" role="img" aria-label="Заглушка: Контроль судебных сроков"></div></article>
+      <article class="ux-solution"><h3>04.&nbsp;Реестр судебных дел</h3><p>Реестр обеспечивает быстрый доступ к судебным делам</p><p>Предусмотренные поля:</p><ul><li>номер дела</li><li>истец и ответчик</li><li>категория спора</li><li>статус</li><li>ответственный юрист</li><li>ближайшее заседание</li><li>результат рассмотрения</li></ul><p>Для MVP предусмотрен базовый поиск по номеру дела и сторонам</p><div class="ux-placeholder" role="img" aria-label="Заглушка: Реестр судебных дел"></div></article>
+      <article class="ux-solution"><h3>05.&nbsp;Дашборд руководителя</h3><p>Дашборд рассматривается как следующий этап развития продукта, а не обязательная часть MVP</p><p>Показатели:</p><ul><li>общее количество судебных дел</li><li>распределение по категориям и статусам</li><li>количество дел у каждого юриста</li><li>дела, поставленные на контроль</li><li>ближайшие заседания и задачи</li></ul><p>Также предусмотрена возможность постановки задач сотрудникам</p><div class="ux-placeholder" role="img" aria-label="Заглушка: Дашборд руководителя"></div></article>
+      <article class="ux-solution"><h3>06.&nbsp;Визуальный подход</h3><p>Для продукта выбрала направление корпоративного интерфейса с акцентом на функциональность. Интерфейс должен помогать юристу ориентироваться в большом количестве информации</p><p>Основные принципы:</p><ul><li>табличные представления для работы с большими объёмами данных</li><li>чёткая визуальная иерархия</li><li>компактные информационные блоки</li><li>единообразные статусы</li><li>минимум декоративных элементов</li><li>приоритет читаемости и скорости работы</li></ul><div class="ux-placeholder" role="img" aria-label="Заглушка: Визуальный подход"></div></article>
+    </div>
   </div>
 </section>
 
