@@ -74,6 +74,21 @@ a:has(> img[data-legal-placeholder]),figure:has(img[data-legal-placeholder]){bor
 @media(max-width:900px){#research .persona-grid{grid-template-columns:1fr}}
 @media(max-width:700px){#research .persona-card{padding:20px;border-radius:22px}#research .cs-body > h3{margin-top:32px}#research .persona-tasks{font-size:16px}}
 </style>
+<style>
+#problem .cs-body > h3{margin-top:48px}
+#problem .cs-body > h3 + p{margin-top:16px!important}
+#problem .priority-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:24px}
+#problem .priority-card{min-width:0;background:var(--shell);border-radius:28px;padding:24px}
+#problem .priority-card h4{font-size:18px;font-weight:600;line-height:1.3;margin:0}
+#problem .priority-status{display:inline-block;margin-top:12px;padding:4px 10px;border-radius:20px;background:rgba(255,255,255,.08);font-size:13px;font-weight:600}
+#problem .priority-card ul{list-style:none;padding:0;margin:16px 0 0;font-size:16px;line-height:1.45;color:#f0edf7}
+#problem .priority-card li{position:relative;padding-left:1.4em}
+#problem .priority-card li::before{content:"—";position:absolute;left:0}
+#problem .priority-card li + li{margin-top:8px}
+#problem .priority-grid + p{margin-top:24px}
+@media(max-width:1100px){#problem .priority-grid{grid-template-columns:1fr}}
+@media(max-width:700px){#problem .priority-card{padding:20px;border-radius:22px}#problem .cs-body > h3{margin-top:32px}}
+</style>
 </head>
 <body>
 <nav class="dock" aria-label="Навигация">
@@ -158,20 +173,17 @@ a:has(> img[data-legal-placeholder]),figure:has(img[data-legal-placeholder]){bor
 <section class="cs-sec" id="problem">
   <div class="cs-side"><p class="cs-label">04 · Продуктовая стратегия</p><h2>Продуктовая стратегия</h2></div>
   <div class="cs-body">
-    <p>Юрист искал документы по делу в четырёх и более источниках. При передаче дела коллеге терялся контекст и возникал риск пропустить срок</p>
-    <ul class="cs-cards"><li><b>Найти судебное дело</b><span>Карточка дела</span></li><li><b>Проверить документы и срок</b><span>Документы</span></li></ul>
-    <aside class="cs-call"><i>Задача</i><p>Спроектировала судебный модуль для юридического отдела: карточку дела с документами, сроками и историей, передачу дела коллеге и дашборд руководителя<span class="nw"></span></p></aside>
-    
-    <figure class="centi-diagram">
-      <figcaption>Иллюстрация сценария: карточка дела</figcaption>
-      <ul class="mx-req centi-flow">
-        <li>
-          <div><i>Сценарий</i><p>Собрала документы, сроки и историю в единой карточке дела</p><p>Спроектировала передачу дела коллеге с сохранением контекста</p></div>
-          <span class="mx-arr" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-          <div class="mx-req-to"><i>Решение</i><p>Предусмотрела дашборд, на котором руководитель видит статусы всех дел</p></div>
-        </li>
-      </ul>
-    </figure>
+    <h3>Видение продукта</h3>
+    <p>Создать единое рабочее пространство для сопровождения судебных дел, которое объединяет информацию, документы, сроки и ответственность за выполнение задач</p>
+    <p>Основной принцип: <strong>судебное дело становится самостоятельной единицей управления с полной историей и закреплённым ответственным</strong></p>
+    <h3>Приоритизация MVP</h3>
+    <p>Для определения состава MVP использовала User Story Mapping и разделила функциональность по приоритетам.</p>
+    <div class="priority-grid">
+      <article class="priority-card"><h4>P0 — ядро продукта</h4><span class="priority-status">MVP</span><ul><li>единая карточка судебного дела</li><li>документы и история</li><li>контроль сроков и заседаний</li><li>передача дела между юристами</li><li>создание нового дела</li></ul></article>
+      <article class="priority-card"><h4>P1 — базовые инструменты</h4><span class="priority-status">MVP</span><ul><li>реестр судебных дел</li><li>базовый поиск по номеру и сторонам</li></ul></article>
+      <article class="priority-card"><h4>P2 — развитие продукта</h4><span class="priority-status">Later</span><ul><li>дашборд руководителя</li><li>аналитика загрузки отдела</li><li>постановка задач сотрудникам</li><li>расширенные управленческие показатели</li></ul></article>
+    </div>
+    <p>Основная ценность продукта — не аналитика, а централизация информации и упрощение повседневной работы юриста, поэтому сначала необходимо создать структурированную базу судебных дел, обеспечить удобную работу с ними и передачу ответственности. Только после накопления качественных данных имеет смысл развивать управленческую аналитику</p>
   </div>
 </section>
 
