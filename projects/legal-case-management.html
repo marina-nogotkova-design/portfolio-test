@@ -89,6 +89,14 @@ a:has(> img[data-legal-placeholder]),figure:has(img[data-legal-placeholder]){bor
 @media(max-width:1100px){#problem .priority-grid{grid-template-columns:1fr}}
 @media(max-width:700px){#problem .priority-card{padding:20px;border-radius:22px}#problem .cs-body > h3{margin-top:32px}}
 </style>
+<style>
+#options .flow-scenarios{display:grid;grid-template-columns:minmax(0,1fr);gap:24px;margin-top:24px}
+#options .flow-scenario{min-width:0;background:var(--shell);border-radius:28px;padding:24px}
+#options .flow-scenario h3{font-size:22px;font-weight:600;line-height:1.25;letter-spacing:-.04em;margin:0}
+#options .flow-scenario p{font-size:18px;line-height:1.45;color:#f0edf7;margin:16px 0 0}
+#options .flow-placeholder{width:100%;aspect-ratio:16/9;background:#656565;border:0;border-radius:20px;margin-top:24px}
+@media(max-width:700px){#options .flow-scenario{padding:20px;border-radius:22px}#options .flow-scenario h3{font-size:20px}#options .flow-scenario p{font-size:16px}#options .flow-scenarios{gap:20px}}
+</style>
 </head>
 <body>
 <nav class="dock" aria-label="Навигация">
@@ -190,26 +198,23 @@ a:has(> img[data-legal-placeholder]),figure:has(img[data-legal-placeholder]){bor
 <section class="cs-sec" id="options">
   <div class="cs-side"><p class="cs-label">05 · User Flow</p><h2>User Flow</h2></div>
   <div class="cs-body">
-    <p>Собрала документы, сроки и историю в единой карточке дела</p>
-
-    <h3>Карточка дела</h3>
-    <dl class="mx-table centi-comparison">
-      <div class="mx-tr"><dt>Карточка дела</dt><dd>Собрала документы, сроки и историю в единой карточке дела</dd></div>
-      <div class="mx-tr"><dt>Документы</dt><dd>Спроектировала передачу дела коллеге с сохранением контекста</dd></div>
-      <div class="mx-tr centi-selected"><dt>Процессуальные сроки</dt><dd><strong>Предусмотрела дашборд, на котором руководитель видит статусы всех дел</strong><p>Спроектировала передачу дела коллеге с сохранением контекста</p></dd></div>
-    </dl>
-
-    <h3>Документы</h3>
-    <p>Предусмотрела дашборд, на котором руководитель видит статусы всех дел</p>
-    <dl class="mx-table centi-comparison">
-      <div class="mx-tr"><dt>История действий</dt><dd>В составе MVP выделила судебный модуль и сценарии работы юриста</dd></div>
-      <div class="mx-tr centi-selected"><dt>Передача дела</dt><dd><strong>Собрала документы, сроки и историю в единой карточке дела</strong><p>В составе MVP выделила судебный модуль и сценарии работы юриста</p></dd></div>
-    </dl>
-    <figure class="centi-option-screen">
-      <a data-original-href="../assets/img/case-material-06.webp" target="_blank" rel="noopener"><img data-legal-placeholder="true" data-original-src="../assets/img/case-material-06.webp" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1440' height='800'%3E%3Crect width='100%25' height='100%25' fill='%23656565'/%3E%3C/svg%3E" width="1440" height="800" alt="Заглушка изображения" loading="lazy"></a>
-      <figcaption>Иллюстрация сценария: карточка дела</figcaption>
-    </figure>
-<h3>Процессуальные сроки</h3><p>Провела анкетирование и интервью с 5 юристами, чтобы разобрать поиск документов, контроль сроков и передачу дел</p><p>Мой юридический опыт помог описать реальные обращения, документы и последствия потери контекста</p><p>Собрала персоны, User Stories и User Story Mapping; по ним определила состав MVP</p></div></section>
+    <p>На основании исследования выделила два приоритетных сценария, которые непосредственно влияют на ежедневную работу юриста.</p>
+    <div class="flow-scenarios">
+      <article class="flow-scenario">
+        <h3>Сценарий 1. Создание и ведение судебного дела</h3>
+        <p><strong>Цель:</strong> создать структурированную запись о деле и обеспечить быстрый доступ ко всей информации по нему</p>
+        <p>В результате юрист получает единое пространство для работы с делом, вместо самостоятельного сбора информации из нескольких источников.</p>
+        <div class="flow-placeholder" role="img" aria-label="Заглушка схемы создания и ведения судебного дела"></div>
+      </article>
+      <article class="flow-scenario">
+        <h3>Сценарий 2. Передача судебного дела</h3>
+        <p><strong>Цель:</strong> передать дело коллеге без потери информации и истории работы.</p>
+        <p>Предварительное согласование передачи с руководителем остаётся вне системы. Продукт отвечает за фиксацию самого процесса передачи и подтверждение принятия дела</p>
+        <div class="flow-placeholder" role="img" aria-label="Заглушка схемы передачи судебного дела"></div>
+      </article>
+    </div>
+  </div>
+</section>
 
 <section class="cs-sec" id="hypotheses">
   <div class="cs-side"><p class="cs-label">06 · UX/UI решения</p><h2>UX/UI решения</h2></div>
