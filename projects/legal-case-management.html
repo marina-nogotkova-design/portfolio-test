@@ -24,6 +24,21 @@
 <meta name="twitter:image" content="https://marina-nogotkova-design.adroitbanjo4.chatgpt.site/assets/img/marina-social-preview-v5.png">
 <meta name="twitter:image:alt" content="Марина Ноготкова — UX/UI-дизайнер">
 <meta property="og:url" content="https://marina-nogotkova-design.adroitbanjo4.chatgpt.site/projects/centicore">
+<style>
+/* Discovery: consistent editorial spacing, scoped to this section. */
+#context .cs-body > :is(ul,ol){padding:0;margin:12px 0 0;list-style:none;max-width:760px;font-size:18px;line-height:1.45;color:#f0edf7}
+#context .cs-body > ul > li{position:relative;padding-left:1.5em;margin:0}
+#context .cs-body > ul > li::before{content:"—";position:absolute;left:0}
+#context .cs-body > ol{counter-reset:discovery-step}
+#context .cs-body > ol > li{counter-increment:discovery-step;position:relative;padding-left:1.5em;margin:0}
+#context .cs-body > ol > li::before{content:counter(discovery-step) ".";position:absolute;left:0}
+#context .cs-body > ul > li + li{margin-top:8px}
+#context .cs-body > ol > li + li{margin-top:16px}
+#context .cs-body > h4{font-size:18px;line-height:1.35;font-weight:600;margin:16px 0 0}
+#context .cs-body > ul + p{margin-top:24px}
+#context .cs-body > h3{margin-top:48px}
+@media(max-width:700px){#context .cs-body > :is(ul,ol),#context .cs-body > h4{font-size:16px}#context .cs-body > h3{margin-top:32px}}
+</style>
 </head>
 <body>
 <nav class="dock" aria-label="Навигация">
@@ -64,10 +79,10 @@
     <p>До проектирования я сама работала юристом в лизинговой компании и вела судебные дела, поэтому проблема была знакома мне не только со стороны пользователей, но и из собственного практического опыта. Я инициировала проект, чтобы исследовать возможность создания единого инструмента для управления судебными делами</p>
     <h3>Исследование пользователей</h3>
     <p>Провела интервью с четырьмя юристами отдела исходящих исков. Респонденты имели разный профессиональный опыт и работали с несколькими категориями лизинговых споров:</p>
-    <ul><li>Взыскание задолженности и неустойки</li><li>Взыскание сальдо по договорам лизинга</li><li>Изъятие имущества</li></ul>
+    <ul><li>взыскание задолженности и неустойки</li><li>взыскание сальдо по договорам лизинга</li><li>изъятие имущества</li></ul>
     <p><strong>Цель исследования:</strong> выяснить, как юристы организуют работу с судебными делами, где хранят документы, как контролируют сроки и передают дела коллегам</p>
     <p>В ходе интервью изучала:</p>
-    <ul><li>Как юристы получают задачи на подготовку исков</li><li>Где ищут документы и информацию</li><li>Как отслеживают движение судебных дел</li><li>Как фиксируют заседания и процессуальные сроки</li><li>Как передают дела при отпуске или больничном</li><li>Как формируют отчётность для руководителя</li></ul>
+    <ul><li>как юристы получают задачи на подготовку исков</li><li>где ищут документы и информацию</li><li>как отслеживают движение судебных дел</li><li>как фиксируют заседания и процессуальные сроки</li><li>как передают дела при отпуске или больничном</li><li>как формируют отчётность для руководителя</li></ul>
     <h3>Анализ текущего процесса (As-Is)</h3>
     <h4>Текущий пользовательский сценарий</h4>
     <ol><li><strong>Получение задачи:</strong> задача поступает из внутреннего ПО или по электронной почте</li><li><strong>Поиск документов:</strong> юрист ищет папку с материалами, в 1С открывает договор и приложения, восстанавливает историю претензионной работы</li><li><strong>Подготовка и подача иска:</strong> собирает необходимые документы и информацию, составляет иск, передает задачу на отправку сторонам, ждет и отслеживает сроки самостоятельно, дополнительно собирает документы и направляет их в суд.</li><li><strong>Контроль движения дела:</strong> самостоятельно проверяет сайт суда, фиксирует даты и обновляет информацию, выполняет поручения и самостоятельно отслеживает дальнейшее движение и сбор документов</li><li><strong>Организация работы:</strong> дублирует информацию в собственной таблице учета дел и таблицах, календаре и заметках</li><li><strong>Передача дел:</strong> отправляет коллеге ссылки на папки и номер дела, описывает задачу в письме</li></ol>
