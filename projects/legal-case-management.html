@@ -59,6 +59,21 @@ a:has(> img[data-legal-placeholder]),figure:has(img[data-legal-placeholder]){bor
 .mx-slot{overflow:hidden}
 .mx-slot > span{visibility:hidden}
 </style>
+<style>
+#research .persona-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:24px}
+#research .persona-card{background:var(--shell);border-radius:28px;padding:24px;min-width:0}
+#research .persona-placeholder{width:100%;aspect-ratio:16/9;background:#656565;border:0;border-radius:20px}
+#research .persona-card h3{font-size:20px;font-weight:600;line-height:1.25;letter-spacing:-.03em;margin:20px 0 0}
+#research .persona-card p{font-size:16px;line-height:1.45;color:#f0edf7;margin:12px 0 0}
+#research .persona-card p + p{margin-top:20px}
+#research .cs-body > h3{margin-top:48px}
+#research .persona-tasks{list-style:none;padding:0;margin:16px 0 0;font-size:18px;line-height:1.45;color:#f0edf7}
+#research .persona-tasks li{position:relative;padding-left:1.5em}
+#research .persona-tasks li::before{content:"—";position:absolute;left:0}
+#research .persona-tasks li + li{margin-top:8px}
+@media(max-width:900px){#research .persona-grid{grid-template-columns:1fr}}
+@media(max-width:700px){#research .persona-card{padding:20px;border-radius:22px}#research .cs-body > h3{margin-top:32px}#research .persona-tasks{font-size:16px}}
+</style>
 </head>
 <body>
 <nav class="dock" aria-label="Навигация">
@@ -120,26 +135,23 @@ a:has(> img[data-legal-placeholder]),figure:has(img[data-legal-placeholder]){bor
 <section class="cs-sec" id="research">
   <div class="cs-side"><p class="cs-label">03 · JTBD</p><h2>JTBD</h2></div>
   <div class="cs-body">
-    <p>Провела анкетирование и интервью с 5 юристами, чтобы разобрать поиск документов, контроль сроков и передачу дел</p>
-    <h3>Что нужно было выяснить</h3>
-    <ul class="cs-cards"><li><i>01</i><b>Найти судебное дело</b><span>Карточка дела</span></li><li><i>02</i><b>Проверить документы и срок</b><span>Документы</span></li><li><i>03</i><b>Передать дело коллеге</b><span>Процессуальные сроки</span></li><li><i>04</i><b>Просмотреть историю дела</b><span>История действий</span></li></ul>
-    
-    <figure class="centi-diagram">
-      <figcaption>Иллюстрация сценария: карточка дела</figcaption>
-      <ul class="centi-grid centi-stats">
-        <li><strong>5 мин</strong><p>поиск дела вместо 20 минут</p></li>
-        <li><strong>2 мин</strong><p>передача дела вместо 15 минут</p><span class="centi-dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></li>
-        <li><strong>5</strong><p>участники исследования и UX-теста</p></li>
-      </ul>
-    </figure>
-    <p class="centi-caption">Мой юридический опыт помог описать реальные обращения, документы и последствия потери контекста</p>
-    <h3>Где возникали затруднения</h3>
-    <p>Собрала персоны, User Stories и User Story Mapping; по ним определила состав MVP</p>
-    <aside class="cs-call"><i>Задача</i><p>В исследовании системы для юротдела учла опыт юристов двух компаний — Альфа-Лизинга и «Красного&amp;Белого»</p></aside>
-    <h3>Путь пользователя</h3>
-    <p>Юрист искал документы по делу в четырёх и более источниках. При передаче дела коллеге терялся контекст и возникал риск пропустить срок</p>
-    <a class="cs-fig" data-original-href="../assets/img/gSabusQcsRfQmEuTbMxwBvUMabs.webp" target="_blank" rel="noopener"><img data-legal-placeholder="true" data-original-src="../assets/img/gSabusQcsRfQmEuTbMxwBvUMabs.webp" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1920' height='622'%3E%3Crect width='100%25' height='100%25' fill='%23656565'/%3E%3C/svg%3E" width="1920" height="622" alt="Заглушка изображения" loading="lazy"></a>
-    <p>Собрала документы, сроки и историю в единой карточке дела</p>
+    <p>В продукте выделила две основные группы пользователей с разными потребностями</p>
+    <div class="persona-grid">
+      <article class="persona-card">
+        <div class="persona-placeholder" role="img" aria-label="Заглушка изображения юриста"></div>
+        <h3>Персона 1. Юрист по судебным делам (основной пользователь)</h3>
+        <p>Контекст: высокая операционная нагрузка</p>
+        <p><strong>JTBD:</strong> когда мне нужно вести судебное дело или принять его от коллеги, я хочу получить всю актуальную информацию, документы, историю и задачи в одном месте, чтобы быстро разобраться в ситуации и продолжить работу без повторного поиска.</p>
+      </article>
+      <article class="persona-card">
+        <div class="persona-placeholder" role="img" aria-label="Заглушка изображения руководителя"></div>
+        <h3>Персона 2. Руководитель юридического отдела</h3>
+        <p>Контекст: контроль и необходимость получать актуальную информацию от нескольких юристов</p>
+        <p><strong>JTBD:</strong> когда мне нужно оценить работу юридического отдела, я хочу видеть актуальную информацию о количестве дел, статусах и загрузке сотрудников, чтобы контролировать процессы и своевременно принимать управленческие решения</p>
+      </article>
+    </div>
+    <h3>Дополнительные задачи:</h3>
+    <ul class="persona-tasks"><li>быстро находить дела</li><li>контролировать судебные заседания</li><li>фиксировать результаты рассмотрения</li><li>передавать дела с сохранением контекста</li><li>не дублировать информацию в нескольких таблицах</li></ul>
   </div>
 </section>
 
