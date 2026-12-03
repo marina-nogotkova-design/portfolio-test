@@ -79,6 +79,26 @@
 #s1 .discovery-insights + .cs-call{margin-top:36px!important}
 @media(max-width:700px){#s1 .cs-body > h3{margin-top:32px}#s1 .discovery-metrics{grid-template-columns:1fr}#s1 .discovery-metrics article,#s1 .discovery-insights article{padding:20px;border-radius:22px}#s1 .discovery-metrics p,#s1 .discovery-insights p{font-size:16px}#s1 .discovery-table table{font-size:14px;min-width:360px}#s1 .discovery-table :is(th,td){padding:10px}#s1 .discovery-table{border-radius:16px}#s1 .discovery-table :is(th,td):first-child{width:42%}}
 </style>
+<style id="claims-problem">
+#s2 .cs-body > h3{margin-top:48px}
+#s2 .cs-body > h3.problem-intro{margin-top:0}
+#s2 .cs-body > h3 + p{margin-top:16px!important}
+#s2 .problem-figure{margin:24px 0 0}
+#s2 .problem-figure figcaption{font-size:16px;font-weight:600;line-height:1.4;margin-bottom:12px}
+#s2 .problem-figure .claims-placeholder{background:#656565;border-radius:20px}
+#s2 .problem-table{margin-top:16px;border:1px solid #3d3b4a;border-radius:24px;overflow-x:auto}
+#s2 .problem-table table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:18px;line-height:1.45;color:#f0edf7}
+#s2 .problem-table :is(th,td){padding:16px;text-align:left;vertical-align:top;word-break:normal;overflow-wrap:normal}
+#s2 .problem-table thead th{background:rgba(255,255,255,.05);font-weight:600}
+#s2 .problem-table tbody th{font-weight:400}
+#s2 .problem-table tbody tr{border-top:1px solid #3d3b4a}
+#s2 .problem-metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:24px}
+#s2 .problem-metrics article{min-width:0;background:var(--shell);border-radius:28px;padding:24px}
+#s2 .problem-metrics h4{font-size:20px;font-weight:600;line-height:1.25;letter-spacing:-.03em;margin:0}
+#s2 .problem-metrics strong{display:block;font-size:clamp(32px,3.5vw,48px);font-weight:600;line-height:1.1;letter-spacing:-.05em;color:#ba9cff;margin-top:16px;white-space:nowrap}
+#s2 .cs-body > p.problem-caption{font-size:14px;color:#b2b0c2;margin-top:12px}
+@media(max-width:700px){#s2 .cs-body > h3{margin-top:32px}#s2 .problem-metrics{grid-template-columns:1fr}#s2 .problem-metrics article{padding:20px;border-radius:22px}#s2 .problem-table table{font-size:14px}#s2 .problem-table :is(th,td){padding:10px}#s2 .problem-table{border-radius:16px}}
+</style>
 </head>
 <body>
 <nav class="dock" aria-label="Навигация">
@@ -145,16 +165,17 @@
 <section class="cs-sec" id="s2">
   <div class="cs-side"><p class="cs-label">02. Проблема</p><h2>Проблема</h2></div>
   <div class="cs-body">
-    <p>Разобрала работу юридического отдела розничной сети и путь получения первичных документов</p>
-    <div class="mx-loop"><ol class="cs-flow"><li>Открыть претензию</li><li>Запросить документы</li><li>Указать срок ответа</li><li>Проверить статус</li></ol></div>
-  </div>
-  <figure class="mx-board cs-wide"><figcaption class="mx-board-cap"><span>Иллюстрация сценария: карточка претензии</span><span class="mx-legend"><i class="l-pain"></i><i class="l-q"></i></span></figcaption><div class="mx-canvas"><ol class="mx-flow" style="--cols:5"><li class="mx-n mx-start"><em>01</em><b>Открыть претензию</b></li><li class="mx-n mx-step"><em>02</em><b>Запросить документы</b></li><li class="mx-n mx-pain"><em>03</em><b>Указать срок ответа</b><small>Проверить данные</small></li><li class="mx-n mx-step"><em>04</em><b>Проверить статус</b></li><li class="mx-n mx-pain"><em>05</em><b>Подготовить документ</b><small>Продолжить работу</small></li><li class="mx-n mx-q"><em>06</em><b>Отследить задачу</b><small>Открыть карточку</small></li><li class="mx-n mx-pain"><em>07</em><b>Открыть претензию</b><small>Вернуться к списку</small></li><li class="mx-n mx-q"><em>08</em><b>Запросить документы</b><small>Проверить данные</small></li><li class="mx-n mx-end"><em>09</em><b>Указать срок ответа</b></li></ol></div></figure>
-  <div class="ya-examples"><h3>Карточка претензии</h3><div class="ya-shots"><figure class="mx-slot" data-slot="ya-before-results"><span>Макет для раздела «Карточка претензии»</span></figure><figure class="mx-slot" data-slot="ya-before-card"><span>Макет для раздела «Запрос документов»</span></figure><figure class="mx-slot" data-slot="ya-before-reviews"><span>Макет для раздела «Бухгалтерия»</span></figure></div></div>
-
-  <div class="cs-body">
-    <p>Юрист собирал первичные документы от бухгалтерии, закупок и эксплуатации по почте и вручную следил за сроками по каждому делу</p>
-    <p class="mx-chips"><span class="mx-chip">Спроектировала претензионный модуль для юридического отдела: запрос документов с дедлайном, статусы дел и шаблоны документов</span><span class="mx-chip"></span><span class="mx-chip"></span><span class="mx-chip"></span></p>
-    <ol class="mx-chain mx-chain-4"><li><i>1</i><p>Спроектировала единый портал для претензионной работы юридического отдела</p></li><li><i>2</i><p>Связала запрос документов с делом и дедлайном</p></li><li><i>3</i><p>Предусмотрела статусы по каждому делу и контроль задач</p></li><li class="mx-chain-warn"><i>Задача</i><p>Добавила шаблоны документов для подготовки материалов по претензии</p></li></ol>
+    <h3 class="problem-intro">Рост операционной нагрузки без соответствующей оптимизации процессов</h3>
+    <p>До появления концепции продукта претензионная работа осуществлялась с использованием нескольких независимых инструментов</p>
+    <figure class="problem-figure"><figcaption>AS-IS · Фрагментированная рабочая среда</figcaption><div class="claims-placeholder" style="aspect-ratio:16/9" role="img" aria-label="Заглушка схемы AS-IS"></div></figure>
+    <h3>Основные проблемные точки</h3>
+    <div class="problem-table"><table><thead><tr><th scope="col">Проблема</th><th scope="col">Влияние на&nbsp;бизнес</th></tr></thead><tbody><tr><th scope="row">Неполные заявки от менеджеров</th><td>Дополнительные коммуникационные издержки</td></tr><tr><th scope="row">Разрозненное хранение документов</th><td>Увеличение времени обработки</td></tr><tr><th scope="row">Ручное заполнение шаблонов</th><td>Риск ошибок в юридических документах</td></tr><tr><th scope="row">Отсутствие единой библиотеки</th><td>Недостаточная стандартизация</td></tr><tr><th scope="row">Ручной контроль сроков</th><td>Дополнительная операционная нагрузка</td></tr><tr><th scope="row">Бумажная корреспонденция</th><td>Финансовые и временные затраты</td></tr><tr><th scope="row">Отсутствие прозрачных статусов</th><td>Повторные запросы между подразделениями</td></tr></tbody></table></div>
+    <h3>Baseline — исходные показатели</h3>
+    <div class="problem-metrics"><article><h4>Сбор документов</h4><strong>≈ 10 мин</strong></article><article><h4>Поиск шаблона</h4><strong>≈ 2 мин</strong></article><article><h4>Подготовка типовой претензии</h4><strong>10–15 мин</strong></article><article><h4>Электронная отправка</h4><strong>3–5 мин</strong></article><article><h4>Нестандартная претензия</h4><strong>30–60+ мин</strong></article></div>
+    <p class="problem-caption">Приблизительные оценки продолжительности отдельных операций</p>
+    <h3>Problem Statement</h3>
+    <p>Существующий процесс претензионной работы требует значительного количества ручных операций, связанных со сбором информации, подготовкой документов, коммуникацией между подразделениями и контролем исполнения требований. Это ограничивает производительность юридического отдела и увеличивает операционные расходы компании</p>
+    <aside class="cs-call"><p><strong>Продуктовая задача — обеспечить масштабирование претензионной работы без увеличения штата за счёт автоматизации повторяющихся операций</strong></p></aside>
   </div>
 </section>
 
