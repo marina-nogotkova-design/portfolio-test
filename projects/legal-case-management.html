@@ -148,6 +148,21 @@ a:has(> img[data-legal-placeholder]),figure:has(img[data-legal-placeholder]){bor
 #solution .cs-body > h3 + p{margin-top:16px!important}
 @media(max-width:700px){#solution .cs-body > ul{font-size:16px}#solution .cs-body > h3{margin-top:32px}}
 </style>
+<style>
+#results .cs-body > h3{margin-top:48px}
+#results .cs-body > h3 + p{margin-top:16px!important}
+#results .result-metrics,#results .result-effects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:24px}
+#results :is(.result-metric,.result-effect){min-width:0;background:var(--shell);border-radius:28px;padding:24px}
+#results .result-metric{display:flex;flex-direction:column;justify-content:center;min-height:168px}
+#results :is(.result-metric,.result-effect) h4{font-size:20px;font-weight:600;line-height:1.25;letter-spacing:-.03em;margin:0}
+#results .result-metric strong{display:block;font-size:clamp(36px,4vw,56px);font-weight:600;line-height:1.1;letter-spacing:-.05em;margin-top:16px}
+#results .result-metric p{font-size:18px;line-height:1.45;color:#f0edf7;margin:8px 0 0}
+#results .result-effect ul{list-style:none;padding:0;margin:16px 0 0;font-size:16px;line-height:1.45;color:#f0edf7}
+#results .result-effect li{position:relative;padding-left:1.5em;margin:0}
+#results .result-effect li::before{content:"—";position:absolute;left:0}
+#results .result-effect li + li{margin-top:8px}
+@media(max-width:700px){#results .cs-body > h3{margin-top:32px}#results .result-metrics,#results .result-effects{grid-template-columns:minmax(0,1fr)}#results :is(.result-metric,.result-effect){padding:20px;border-radius:22px}}
+</style>
 </head>
 <body>
 <nav class="dock" aria-label="Навигация">
@@ -330,22 +345,22 @@ a:has(> img[data-legal-placeholder]),figure:has(img[data-legal-placeholder]){bor
 <section class="cs-sec" id="results">
   <div class="cs-side"><p class="cs-label">09 · Результаты</p><h2>Результаты</h2></div>
   <div class="cs-body">
-    <p>На UX-тесте с 5 юристами поиск информации по делу занял 5 минут вместо 20, а передача дела коллеге — 2 минуты вместо 15</p>
-    <h3>Что изменилось</h3>
-    <p>Численные результаты относятся к UX-тесту с 5 юристами. Здесь показаны результаты проверки прототипа</p>
-    <h3>Как оценивала результат</h3><p>Собрала документы, сроки и историю в единой карточке дела</p><p class="centi-caption">Спроектировала передачу дела коллеге с сохранением контекста</p>
-    <h3>Что спроектировала</h3>
-    <p>Спроектировала дашборд, на котором руководитель видит статусы всех дел</p>
-    <p><a href="https://cloud.mail.ru/public/rZpY/qtKursfq2" target="_blank" rel="noopener">В составе MVP выделила судебный модуль и сценарии работы юриста</a></p>
-    <p>Провела анкетирование и интервью с 5 юристами, чтобы разобрать поиск документов, контроль сроков и передачу дел</p>
-    <p><a href="https://cloud.mail.ru/public/rZpY/qtKursfq2" target="_blank" rel="noopener">Мой юридический опыт помог описать реальные обращения, документы и последствия потери контекста</a></p>
-    <h3>Границы оценки</h3>
-    <ul class="centi-grid centi-pair centi-stats" aria-label="Показатели развития ATS"><li><strong>5 мин</strong><p>поиск дела вместо 20 минут</p></li><li><strong>2 мин</strong><p>передача дела вместо 15 минут</p></li><li><strong>5</strong><p>участники исследования и UX-теста</p></li><li><strong>На экране</strong><p>статусы дел для руководителя</p></li></ul>
-    
-    <p class="centi-caption">Собрала персоны, User Stories и User Story Mapping; по ним определила состав MVP</p>
-    <p class="centi-caption">В исследовании системы для юротдела учла опыт юристов двух компаний — Альфа-Лизинга и «Красного&amp;Белого»</p>
-    <h3>Итог для пользователя</h3>
-    <ul class="cs-list"><li>Найти судебное дело</li><li>Проверить документы и срок</li><li>Передать дело коллеге</li><li>Просмотреть историю дела</li></ul>
+    <p>В результате проектирования сформирована концепция внутренней системы управления судебными делами, включающая структуру продукта, пользовательские сценарии, приоритизацию MVP и дизайн основных интерфейсов</p>
+    <p>Основная ценность решения — переход от разрозненной организации работы к единой системе учёта, хранения информации и управления ответственностью</p>
+    <h3>Продуктовый эффект</h3>
+    <p>На основе исходных временных оценок сформировала целевые показатели эффективности</p>
+    <h3>Целевые показатели</h3>
+    <div class="result-metrics">
+      <article class="result-metric"><h4>Ознакомление с делом</h4><strong>−75%</strong><p>20 → 5 минут</p></article>
+      <article class="result-metric"><h4>Передача дела</h4><strong>−87%</strong><p>15 → 2 минуты</p></article>
+      <article class="result-metric"><h4>Подготовка отчётности</h4><strong>−92%</strong><p>60 → 5 минут</p></article>
+      <article class="result-metric"><h4>Управление нагрузкой</h4></article>
+    </div>
+    <h3>Дополнительные эффекты</h3>
+    <div class="result-effects">
+      <article class="result-effect"><h4>Для юристов:</h4><ul><li>снижение времени на поиск документов</li><li>упрощение передачи дел</li><li>сохранение истории работы и контекста</li><li>снижение риска дублирования задач</li><li>более удобный контроль судебных событий</li></ul></article>
+      <article class="result-effect"><h4>Для руководителя:</h4><ul><li>централизованный учёт судебных дел</li><li>прозрачность распределения нагрузки</li><li>возможность контролировать статусы</li><li>сокращение ручного сбора отчётности</li></ul></article>
+    </div>
   </div>
 </section>
 
