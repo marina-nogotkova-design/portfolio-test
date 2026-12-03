@@ -85,6 +85,13 @@ html body .marina-project-result span{line-height:var(--leading-copy)}
 html body .case-m span{line-height:var(--leading-copy)}
 @media(max-width:760px){:root{--space-paragraph:12px;--space-related:12px;--space-component:20px;--space-topic:32px;--space-list:8px}}
 </style>
+<style id="case-image-placeholders">
+.case-image-placeholder{display:block;width:100%;height:auto;background:#656565;border-radius:16px}
+.kino-step .case-image-placeholder{max-width:185px;margin-inline:auto}
+.dodo-step .case-image-placeholder{max-width:200px;margin-inline:auto}
+.mtc-step > .case-image-placeholder{margin-top:26px}
+.case-material-phone .case-image-placeholder{max-width:390px;margin-inline:auto}
+</style>
 </head>
 <body>
 <nav class="dock" aria-label="Навигация">
@@ -100,7 +107,7 @@ html body .case-m span{line-height:var(--leading-copy)}
   <p class="cs-lead"><strong></strong>Мой вклад — исследование задачи, проектирование сценариев и подготовка прототипа</p>
   <dl class="cs-meta"><div><dt>Компания</dt><dd>Проектная практика</dd></div><div><dt>Ниша</dt><dd>Финансовые сервисы, B2B</dd></div><div><dt>Роль</dt><dd>UX/UI-дизайнер</dd></div></dl>
   <p class="kino-status"><strong></strong>На UX-тесте с 3 участниками 2 из 3 нашли сумму и дату ближайшего платежа быстрее чем за 30 секунд. Акт сверки и счёт доступны в два клика</p>
-  <a class="cs-fig" href="../assets/img/case-material-12.webp" target="_blank" rel="noopener"><img src="../assets/img/case-material-12.webp" width="1512" height="982" alt="Иллюстрация портфолио"></a>
+  <div class="cs-fig"><div class="case-image-placeholder" style="aspect-ratio:1512 / 982" aria-hidden="true"></div></div>
 </header>
 
 <section class="kino-overview" id="kino-overview" aria-labelledby="kino-overview-title">
@@ -109,17 +116,17 @@ html body .case-m span{line-height:var(--leading-copy)}
     <article class="kino-step">
       <h3>Проверить ближайший платёж</h3>
       <p>На главном экране разместила ближайший платёж и статус договора</p>
-      <img src="../assets/img/kino-invite-detail.png" width="406" height="826" alt="Иллюстрация портфолио">
+      <div class="case-image-placeholder" style="aspect-ratio:406 / 826" aria-hidden="true"></div>
     </article>
     <article class="kino-step">
       <h3>Открыть график платежей</h3>
       <p>Спроектировала график и историю платежей, напоминания о сроке оплаты</p>
-      <figure class="case-material case-material-phone"><a href="../assets/img/case-material-21.webp" target="_blank" rel="noopener"><img src="../assets/img/case-material-21.webp" width="390" height="844" alt="Иллюстрация портфолио" loading="lazy"></a><figcaption>Иллюстрация сценария: ближайший платёж</figcaption></figure>
+      <figure class="case-material case-material-phone"><div class="case-image-placeholder" style="aspect-ratio:390 / 844" aria-hidden="true"></div><figcaption>Иллюстрация сценария: ближайший платёж</figcaption></figure>
     </article>
     <article class="kino-step">
       <h3>Получить счёт и акт</h3>
       <p>Предусмотрела раздел документов со счётом и актом сверки</p>
-      <img src="../assets/img/kino-match-detail.png" width="406" height="826" alt="Иллюстрация портфолио">
+      <div class="case-image-placeholder" style="aspect-ratio:406 / 826" aria-hidden="true"></div>
     </article>
   </div>
 </section>
@@ -205,10 +212,10 @@ html body .case-m span{line-height:var(--leading-copy)}
 <section class="cs-sec" id="s7">
   <div class="cs-side"><p class="cs-label">08 · Сценарии и интерфейс</p><h2>Сценарии и интерфейс</h2></div>
   <div class="cs-body">
-    <div class="mx-dec"><div class="mx-dec-t"><em>01</em><h4>Проверить ближайший платёж</h4><p>На главном экране разместила ближайший платёж и статус договора</p></div><div class="mx-dec-s"><figure class="case-material case-material-phone"><a href="../assets/img/case-material-22.webp" target="_blank" rel="noopener"><img src="../assets/img/case-material-22.webp" width="390" height="844" alt="Иллюстрация портфолио" loading="lazy"></a><figcaption>Иллюстрация сценария: ближайший платёж</figcaption></figure></div></div>
-    <div class="mx-dec"><div class="mx-dec-t"><em>02</em><h4>Открыть график платежей</h4><p>Спроектировала график и историю платежей, напоминания о сроке оплаты</p><div class="mx-cmp"><div><i>Задача</i><p>Предусмотрела раздел документов со счётом и актом сверки</p></div><div><i>Сценарий</i><p>Добавила сценарий досрочного выкупа и проверку информации по договору</p></div></div></div><div class="mx-dec-s"><figure class="case-material case-material-phone"><a href="../assets/img/case-material-16.webp" target="_blank" rel="noopener"><img src="../assets/img/case-material-16.webp" width="390" height="844" alt="Иллюстрация портфолио" loading="lazy"></a><figcaption>Иллюстрация сценария: статус договора</figcaption></figure></div></div>
-    <div class="mx-dec"><div class="mx-dec-t"><em>03</em><h4>Получить счёт и акт</h4><p>Как юрист лизинговой компании разобрала типовые обращения клиентов и причины просрочек</p><p class="mx-chips"><span class="mx-chip">Провела 3 интервью с клиентами и собрала CJM от заключения договора до выкупа</span><span class="mx-chip"></span><span class="mx-chip"></span></p></div><div class="mx-dec-s"><figure class="case-material case-material-phone"><a href="../assets/img/case-material-18.webp" target="_blank" rel="noopener"><img src="../assets/img/case-material-18.webp" width="390" height="992" alt="Иллюстрация портфолио" loading="lazy"></a><figcaption>Иллюстрация сценария: график платежей</figcaption></figure></div></div>
-    <div class="mx-dec"><div class="mx-dec-t"><em>04</em><h4>Проверить историю оплаты</h4><p>Сфокусировалась на вопросах, из-за которых клиенту приходилось обращаться к менеджеру</p></div><div class="mx-dec-s"><figure class="case-material case-material-phone"><a href="../assets/img/case-material-19.webp" target="_blank" rel="noopener"><img src="../assets/img/case-material-19.webp" width="390" height="844" alt="Иллюстрация портфолио" loading="lazy"></a><figcaption>Иллюстрация сценария: история оплаты</figcaption></figure></div></div>
+    <div class="mx-dec"><div class="mx-dec-t"><em>01</em><h4>Проверить ближайший платёж</h4><p>На главном экране разместила ближайший платёж и статус договора</p></div><div class="mx-dec-s"><figure class="case-material case-material-phone"><div class="case-image-placeholder" style="aspect-ratio:390 / 844" aria-hidden="true"></div><figcaption>Иллюстрация сценария: ближайший платёж</figcaption></figure></div></div>
+    <div class="mx-dec"><div class="mx-dec-t"><em>02</em><h4>Открыть график платежей</h4><p>Спроектировала график и историю платежей, напоминания о сроке оплаты</p><div class="mx-cmp"><div><i>Задача</i><p>Предусмотрела раздел документов со счётом и актом сверки</p></div><div><i>Сценарий</i><p>Добавила сценарий досрочного выкупа и проверку информации по договору</p></div></div></div><div class="mx-dec-s"><figure class="case-material case-material-phone"><div class="case-image-placeholder" style="aspect-ratio:390 / 844" aria-hidden="true"></div><figcaption>Иллюстрация сценария: статус договора</figcaption></figure></div></div>
+    <div class="mx-dec"><div class="mx-dec-t"><em>03</em><h4>Получить счёт и акт</h4><p>Как юрист лизинговой компании разобрала типовые обращения клиентов и причины просрочек</p><p class="mx-chips"><span class="mx-chip">Провела 3 интервью с клиентами и собрала CJM от заключения договора до выкупа</span><span class="mx-chip"></span><span class="mx-chip"></span></p></div><div class="mx-dec-s"><figure class="case-material case-material-phone"><div class="case-image-placeholder" style="aspect-ratio:390 / 992" aria-hidden="true"></div><figcaption>Иллюстрация сценария: график платежей</figcaption></figure></div></div>
+    <div class="mx-dec"><div class="mx-dec-t"><em>04</em><h4>Проверить историю оплаты</h4><p>Сфокусировалась на вопросах, из-за которых клиенту приходилось обращаться к менеджеру</p></div><div class="mx-dec-s"><figure class="case-material case-material-phone"><div class="case-image-placeholder" style="aspect-ratio:390 / 844" aria-hidden="true"></div><figcaption>Иллюстрация сценария: история оплаты</figcaption></figure></div></div>
   </div>
 </section>
 
@@ -222,11 +229,11 @@ html body .case-m span{line-height:var(--leading-copy)}
     <div class="kino-shots"><figure class="mx-slot" data-slot="kino-unseen"><span>Макет для раздела «Ближайший платёж»</span></figure><figure class="mx-slot" data-slot="kino-one-seen"><span>Макет для раздела «Статус договора»</span></figure><figure class="mx-slot" data-slot="kino-guest-history"><span>Макет для раздела «График платежей»</span></figure></div>
     <h3>Открыть график платежей</h3>
     <ul class="cs-cards cs-3"><li><b>Проверить ближайший платёж</b><span>Ближайший платёж</span></li><li><b>Открыть график платежей</b><span>Статус договора</span></li><li><b>Получить счёт и акт</b><span>График платежей</span></li></ul>
-    <div class="mx-slots mx-slots-3"><figure class="case-material case-material-phone"><a href="../assets/img/case-material-14.webp" target="_blank" rel="noopener"><img src="../assets/img/case-material-14.webp" width="390" height="844" alt="Иллюстрация портфолио" loading="lazy"></a><figcaption>Иллюстрация сценария: ближайший платёж</figcaption></figure><figure class="case-material case-material-phone"><a href="../assets/img/case-material-20.webp" target="_blank" rel="noopener"><img src="../assets/img/case-material-20.webp" width="390" height="844" alt="Иллюстрация портфолио" loading="lazy"></a><figcaption>Иллюстрация сценария: статус договора</figcaption></figure><figure class="case-material case-material-phone"><a href="../assets/img/case-material-23.webp" target="_blank" rel="noopener"><img src="../assets/img/case-material-23.webp" width="390" height="844" alt="Иллюстрация портфолио" loading="lazy"></a><figcaption>Иллюстрация сценария: график платежей</figcaption></figure></div>
+    <div class="mx-slots mx-slots-3"><figure class="case-material case-material-phone"><div class="case-image-placeholder" style="aspect-ratio:390 / 844" aria-hidden="true"></div><figcaption>Иллюстрация сценария: ближайший платёж</figcaption></figure><figure class="case-material case-material-phone"><div class="case-image-placeholder" style="aspect-ratio:390 / 844" aria-hidden="true"></div><figcaption>Иллюстрация сценария: статус договора</figcaption></figure><figure class="case-material case-material-phone"><div class="case-image-placeholder" style="aspect-ratio:390 / 844" aria-hidden="true"></div><figcaption>Иллюстрация сценария: график платежей</figcaption></figure></div>
     <h3>Получить счёт и акт</h3>
     <div class="mx-cmp"><div><i>Задача</i><p>Добавила сценарий досрочного выкупа и проверку информации по договору</p></div><div><i>Сценарий</i><p>Как юрист лизинговой компании разобрала типовые обращения клиентов и причины просрочек</p></div></div>
   </div>
-<div class="case-gallery"><h3>Проверить историю оплаты</h3><div class="case-gallery-grid"><figure class="case-material case-material-phone"><a href="../assets/img/case-material-15.webp" target="_blank" rel="noopener"><img src="../assets/img/case-material-15.webp" width="390" height="844" alt="Иллюстрация портфолио" loading="lazy"></a><figcaption>Иллюстрация сценария: история оплаты</figcaption></figure><figure class="case-material case-material-phone"><a href="../assets/img/case-material-17.webp" target="_blank" rel="noopener"><img src="../assets/img/case-material-17.webp" width="390" height="844" alt="Иллюстрация портфолио" loading="lazy"></a><figcaption>Иллюстрация сценария: документы</figcaption></figure><figure class="case-material case-material-phone"><a href="../assets/img/case-material-13.webp" target="_blank" rel="noopener"><img src="../assets/img/case-material-13.webp" width="390" height="844" alt="Иллюстрация портфолио" loading="lazy"></a><figcaption>Иллюстрация сценария: досрочный выкуп</figcaption></figure></div></div></section>
+<div class="case-gallery"><h3>Проверить историю оплаты</h3><div class="case-gallery-grid"><figure class="case-material case-material-phone"><div class="case-image-placeholder" style="aspect-ratio:390 / 844" aria-hidden="true"></div><figcaption>Иллюстрация сценария: история оплаты</figcaption></figure><figure class="case-material case-material-phone"><div class="case-image-placeholder" style="aspect-ratio:390 / 844" aria-hidden="true"></div><figcaption>Иллюстрация сценария: документы</figcaption></figure><figure class="case-material case-material-phone"><div class="case-image-placeholder" style="aspect-ratio:390 / 844" aria-hidden="true"></div><figcaption>Иллюстрация сценария: досрочный выкуп</figcaption></figure></div></div></section>
 
 <section class="cs-sec" id="s9">
   <div class="cs-side"><p class="cs-label">10 · Результаты работы</p><h2>Результаты работы</h2></div>
