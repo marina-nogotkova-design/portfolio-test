@@ -180,7 +180,29 @@
 #s8 .team-figure .claims-placeholder{aspect-ratio:16/9;background:#656565;border-radius:20px}
 @media(max-width:700px){#s8 .cs-body > h3{margin-top:32px}#s8 .team-table table{font-size:14px;min-width:360px}#s8 .team-table :is(th,td){padding:10px}#s8 .team-table{border-radius:16px}}
 </style>
-</head>
+<style id="claims-results">
+#s9 .cs-body > h3{margin-top:48px}
+#s9 .cs-body > p{margin-top:16px}
+#s9 .result-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:24px}
+#s9 .result-card,#s9 .result-comparisons article{min-width:0;background:var(--shell);border-radius:28px;padding:24px}
+#s9 .result-card p{font-size:18px;line-height:1.45;margin:0;color:#f0edf7}
+#s9 .result-card strong{display:block;color:#ba9cff;font-size:clamp(32px,4vw,56px);line-height:1.1;letter-spacing:-.05em;font-weight:600;margin:16px 0}
+#s9 .result-card strong:last-child{margin-bottom:0}
+#s9 .result-inputs .result-card strong{font-size:clamp(28px,3vw,42px)}
+#s9 .result-totals{grid-template-columns:1fr}
+#s9 .result-comparisons{display:grid;gap:12px;margin-top:32px}
+#s9 .result-comparisons h4{font-size:18px;margin:0 0 16px}
+#s9 .result-legend{display:flex;justify-content:space-between;padding:0 24px;color:#c3becd;font-size:14px}
+#s9 .result-pair{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;font-size:clamp(20px,3vw,36px);line-height:1.2}
+#s9 .result-pair strong{color:#ba9cff;text-align:right;font-weight:600}
+#s9 .result-note{font-size:15px;color:#c3becd}
+#s9 .result-table{margin-top:24px;border:1px solid #3d3b4a;border-radius:24px;overflow-x:auto}
+#s9 .result-table table{width:100%;border-collapse:collapse;min-width:560px;font-size:16px;line-height:1.45;color:#f0edf7}
+#s9 .result-table :is(th,td){padding:14px;text-align:left;vertical-align:top;word-break:normal;overflow-wrap:normal}
+#s9 .result-table thead th{background:rgba(255,255,255,.05);font-weight:600}
+#s9 .result-table tbody tr{border-top:1px solid #3d3b4a}
+@media(max-width:700px){#s9 .result-grid{grid-template-columns:1fr}#s9 .result-card,#s9 .result-comparisons article{padding:20px;border-radius:22px}#s9 .result-card p{font-size:16px}#s9 .result-table table{font-size:14px}#s9 .result-table :is(th,td){padding:10px}#s9 .cs-body > h3{margin-top:32px}}
+</style></head>
 <body>
 <nav class="dock" aria-label="Навигация">
   <a class="dock-home" href="../index.html" aria-label="На главную"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 10.5 12 4l8.5 6.5M5.5 9.5V20h13V9.5M10 20v-5.5h4V20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
@@ -316,31 +338,24 @@
 
 <section class="cs-sec" id="s8">
 <div class="cs-side"><p class="cs-label">08. Работа с командой</p><h2>Работа с командой</h2></div>
-<div class="cs-body"><p>В&nbsp;процессе исследования я&nbsp;взаимодействовала с&nbsp;юристами претензионного отдела и&nbsp;заместителем руководителя, отвечающим за&nbsp;организацию и&nbsp;распределение задач. Продуктовые решения принимались самостоятельно с&nbsp;учётом пользовательских потребностей, юридических требований и&nbsp;существующей инфраструктуры компании.</p>
+<div class="cs-body"><p>В&nbsp;процессе исследования я&nbsp;взаимодействовала с&nbsp;юристами претензионного отдела и&nbsp;заместителем руководителя, отвечающим за&nbsp;организацию и&nbsp;распределение задач. Продуктовые решения принимались самостоятельно с&nbsp;учётом пользовательских потребностей, юридических требований и&nbsp;существующей инфраструктуры компании</p>
 <h3>Юридические и&nbsp;технические ограничения</h3>
 <div class="team-table"><table><thead><tr><th scope="col">Ограничение</th><th scope="col">Влияние на&nbsp;продукт</th></tr></thead><tbody><tr><td>Условия договора об&nbsp;электронной переписке</td><td>Доступность электронного способа отправки</td></tr><tr><td>Срок действия доверенности</td><td>Проверка полномочий сотрудника</td></tr><tr><td>Конфиденциальность</td><td>Разграничение доступа</td></tr><tr><td>Юридическая значимость документов</td><td>Сохранение истории изменений</td></tr><tr><td>Индивидуальные условия договора</td><td>Гибкость параметров формирования претензии</td></tr><tr><td>Ошибки интеграций</td><td>Альтернативные сценарии и&nbsp;обработка ошибок</td></tr></tbody></table></div>
-<h3>Design Handoff</h3><p>Для дальнейшей передачи продукта в&nbsp;разработку предусмотрена подготовка спецификаций компонентов, правил валидации, состояний интерфейса, ролевой модели доступа.</p>
+<h3>Design Handoff</h3><p>Для дальнейшей передачи продукта в&nbsp;разработку предусмотрена подготовка спецификаций компонентов, правил валидации, состояний интерфейса, ролевой модели доступа</p>
 <figure class="team-figure"><div class="claims-placeholder" role="img" aria-label="Заглушка материалов Design Handoff"></div></figure></div></section>
 
-<section class="cs-sec" id="s9">
-  <div class="cs-side"><p class="cs-label">09. Результаты</p><h2>Результаты</h2></div>
-  <div class="cs-body">
-    <div class="mx-method"><div class="mx-method-n"><b>2 клика</b><span>Карточка претензии</span></div><div class="mx-method-seg"><i>Задача</i><ul><li>Открыть претензию</li><li>Запросить документы</li><li>Указать срок ответа</li><li>Проверить статус</li></ul></div></div>
-    <aside class="cs-call"><i>Сценарий</i><p>Документы по претензии собраны в единой карточке дела: два клика вместо четырёх запросов в отделы. Статусы дел и задач помогают контролировать сроки</p></aside>
-    <h3>Проверка основного сценария</h3>
-    <ul class="mx-dots"><li><span class="mx-dots-d"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span><b>4 запроса</b><p>Результат «два клика вместо четырёх запросов» описывает доступ к собранным документам. Отдельные замеры сокращения просрочек здесь не приведены</p></li><li><span class="mx-dots-d"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span><b>Вместе</b><p>Спроектировала единый портал для претензионной работы юридического отдела</p></li><li><span class="mx-dots-d"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span><b>Дедлайн</b><p>Связала запрос документов с делом и дедлайном</p></li><li><span class="mx-dots-d"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span><b>2 клика</b><p>Предусмотрела статусы по каждому делу и контроль задач</p></li></ul>
-    <h3>Что показала проверка</h3>
-    <ul class="mx-req"><li><div><i>Решение</i><p>Добавила шаблоны документов для подготовки материалов по претензии</p></div><span class="mx-arr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div class="mx-req-to"><i>Проверка</i><p>Разобрала работу юридического отдела розничной сети и путь получения первичных документов</p></div></li><li><div><i>Задача</i><p>В качестве юрисконсульта знала, какие сведения приходят из бухгалтерии, закупок и эксплуатации</p></div><span class="mx-arr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div class="mx-req-to"><i>Сценарий</i><p>Исследование с 5 юристами двух компаний помогло определить MVP системы для юридического отдела</p></div></li></ul>
-    <div class="mx-slots mx-slots-2"><figure class="case-material case-material-phone"><div><div class="claims-placeholder" style="aspect-ratio:390 / 848" aria-hidden="true"></div></div><figcaption>Иллюстрация сценария: карточка претензии</figcaption></figure><figure class="case-material case-material-phone"><div><div class="claims-placeholder" style="aspect-ratio:390 / 848" aria-hidden="true"></div></div><figcaption>Иллюстрация сценария: запрос документов</figcaption></figure></div>
-  </div>
-
-  <div class="cs-body">
-    <h3>Что изменилось</h3>
-    <p>Документы по претензии собраны в единой карточке дела: два клика вместо четырёх запросов в отделы. Статусы дел и задач помогают контролировать сроки</p>
-    <ul class="mx-res"><li><b>2 клика</b><div><p class="mx-res-m">до документов по претензии</p><p class="mx-res-w">Документы по претензии собраны в единой карточке дела: два клика вместо четырёх запросов в отделы. Статусы дел и задач помогают контролировать сроки</p><p class="mx-res-i">Спроектировала единый портал для претензионной работы юридического отдела</p></div></li><li><b>4 запроса</b><div><p class="mx-res-m">раньше уходили в разные отделы</p><p class="mx-res-w">Результат «два клика вместо четырёх запросов» описывает доступ к собранным документам. Отдельные замеры сокращения просрочек здесь не приведены</p><p class="mx-res-i">Связала запрос документов с делом и дедлайном</p></div></li></ul>
-    <p class="ya-outcome">Результат «два клика вместо четырёх запросов» описывает доступ к собранным документам. Отдельные замеры сокращения просрочек здесь не приведены</p>
-  </div>
-<p class="case-measurement">Спроектировала единый портал для претензионной работы юридического отдела</p></section>
+<section class="cs-sec" id="s9"><div class="cs-side"><p class="cs-label">09. Результаты</p><h2>Результаты</h2></div><div class="cs-body">
+<p>Проведено UX-тестирование с&nbsp;1 юристом. Проверялись принятие входящей заявки, ознакомление с&nbsp;материалами и&nbsp;формирование типовой претензии</p>
+<div class="result-grid "><article class="result-card"><p>Выполнение сценария</p><strong>1 из&nbsp;1</strong><p>Пользователь самостоятельно сформировал документ</p></article><article class="result-card"><p>Time on Task</p><strong>≈ 10 мин</strong><p>От&nbsp;принятия заявки до&nbsp;формирования претензии</p></article></div>
+<h3>Пользовательская обратная связь</h3><p>Пользователь положительно оценил получение структурированной заявки с&nbsp;готовым комплектом документов, понятность сценария формирования претензии и&nbsp;возможность отправки без&nbsp;дополнительных ручных операций</p>
+<div class="result-comparisons"><div class="result-legend"><span>AS-IS</span><span>TO-BE</span></div><article><h4>Сбор и&nbsp;комплектация документов</h4><div class="result-pair"><span>10 мин</span><span aria-hidden="true">→</span><strong>3 мин</strong></div></article><article><h4>Поиск шаблона</h4><div class="result-pair"><span>2 мин</span><span aria-hidden="true">→</span><strong>0,5–1 мин</strong></div></article><article><h4>Подготовка типовой претензии</h4><div class="result-pair"><span>10–15 мин</span><span aria-hidden="true">→</span><strong>5 мин</strong></div></article></div>
+<p class="result-note">Сравнение экспертных оценок существующего и&nbsp;проектируемого процессов. Не&nbsp;результаты промышленной эксплуатации.</p>
+<div class="result-table"><table><thead><tr><th scope="col">Операция</th><th scope="col">AS-IS</th><th scope="col">TO-BE</th><th scope="col">Потенциальный эффект</th></tr></thead><tbody><tr><td>Сбор и&nbsp;комплектация документов</td><td>10 мин</td><td>3 мин</td><td>−70%</td></tr><tr><td>Поиск шаблона</td><td>2 мин</td><td>30–60 сек</td><td>−50–75%</td></tr><tr><td>Подготовка претензии</td><td>10–15 мин</td><td>5 мин</td><td>−50–67%</td></tr><tr><td>Получение материалов</td><td>3–4 запроса</td><td>2 клика</td><td>Исключение повторных коммуникаций</td></tr><tr><td>Электронная отправка</td><td>3–5 мин</td><td>Несколько кликов</td><td>Сокращение ручных операций</td></tr><tr><td>Основной сценарий</td><td>5–6 операций</td><td>3–4 операции</td><td>Упрощение рабочего процесса</td></tr></tbody></table></div>
+<p><strong>Важно:</strong> сбор документов в&nbsp;новом процессе частично переносится на&nbsp;менеджера. Поэтому три минуты нельзя напрямую считать замером экономии времени исключительно юриста или всей компании</p>
+<h3>Модель экономии</h3><p>Эффект при&nbsp;заданных параметрах нагрузки</p>
+<div class="result-grid result-inputs"><article class="result-card"><p>Количество юристов</p><strong>8</strong></article><article class="result-card"><p>Среднее число типовых претензий в&nbsp;день</p><strong>10</strong></article><article class="result-card"><p>Экономия на&nbsp;одной претензии</p><strong>5 мин</strong></article><article class="result-card"><p>Рабочих дней в&nbsp;месяц</p><strong>21</strong></article></div>
+<div class="result-grid result-totals"><article class="result-card"><p>Высвобождаемое рабочее время отдела в&nbsp;месяц</p><strong>140 часов</strong><p>Эквивалент 18 восьмичасовых рабочих дней</p></article><article class="result-card"><p>Заменяемых бумажных писем в&nbsp;месяц</p><strong>200</strong></article><article class="result-card"><p>Потенциальная экономия на&nbsp;корреспонденции</p><strong>15&nbsp;000&nbsp;₽</strong><p>При средней стоимости отправления 75&nbsp;₽. Количество заменяемых писем — условный параметр</p></article></div>
+</div></section>
 
 <footer class="badge badge-contact" id="contact">
   <div class="badge-in">
