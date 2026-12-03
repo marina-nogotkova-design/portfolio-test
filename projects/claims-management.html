@@ -164,8 +164,10 @@
 #s7 .system-intro p,#s7 .system-intro figure{margin:0}
 #s7 .system-intro .claims-placeholder{aspect-ratio:4/3;background:#656565;border-radius:20px}
 #s7 .cs-body > h3{margin-top:40px}
-#s7 .system-principles{list-style:disc outside;padding-left:1.4em;margin:20px 0 0;font-size:18px;line-height:1.5;color:#f0edf7}
-#s7 .system-principles li+li{margin-top:10px}
+#s7 .system-principles{list-style:none;padding:0;margin:16px 0 0;font-size:18px;line-height:1.45;color:#f0edf7}
+#s7 .system-principles li{position:relative;padding-left:1.5em;margin:0}
+#s7 .system-principles li::before{content:'—';position:absolute;left:0;top:0}
+#s7 .system-principles li+li{margin-top:8px}
 @media(max-width:700px){#s7 .system-intro{grid-template-columns:1fr}#s7 .system-principles{font-size:16px}}
 </style>
 <style id="claims-team">
@@ -334,7 +336,7 @@
 <section class="cs-sec" id="s7">
 <div class="cs-side"><p class="cs-label">07. Системный подход</p><h2>Системный подход</h2></div>
 <div class="cs-body"><div class="system-intro"><p>В&nbsp;основу проектирования заложена компонентная архитектура, позволяющая поддерживать консистентность интерфейса при&nbsp;расширении функциональности продукта</p><figure><div class="claims-placeholder" role="img" aria-label="Заглушка компонентной архитектуры"></div></figure></div>
-<h3>Принципы системного проектирования</h3><ul class="system-principles"><li>Переиспользуемые компоненты, формы и&nbsp;карточки</li><li>Единая семантика статусов</li><li>Последовательная визуальная иерархия</li><li>Умеренная плотность информации</li><li>Контекстные быстрые действия</li><li>Разграничение прав доступа</li><li>Проработка альтернативных состояний интерфейса</li></ul></div></section>
+<h3>Принципы системного проектирования</h3><ul class="system-principles"><li>переиспользуемые компоненты, формы и&nbsp;карточки</li><li>единая семантика статусов</li><li>последовательная визуальная иерархия</li><li>умеренная плотность информации</li><li>контекстные быстрые действия</li><li>разграничение прав доступа</li><li>проработка альтернативных состояний интерфейса</li></ul></div></section>
 
 <section class="cs-sec" id="s8">
 <div class="cs-side"><p class="cs-label">08. Работа с командой</p><h2>Работа с командой</h2></div>
