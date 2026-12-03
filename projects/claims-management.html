@@ -99,6 +99,14 @@
 #s2 .cs-body > p.problem-caption{font-size:14px;color:#b2b0c2;margin-top:12px}
 @media(max-width:700px){#s2 .cs-body > h3{margin-top:32px}#s2 .problem-metrics{grid-template-columns:1fr}#s2 .problem-metrics article{padding:20px;border-radius:22px}#s2 .problem-table table{font-size:14px}#s2 .problem-table :is(th,td){padding:10px}#s2 .problem-table{border-radius:16px}}
 </style>
+<style id="claims-baseline-chain">
+#s2 .problem-metrics{display:flex;flex-direction:column;gap:26px;margin-top:24px}
+#s2 .problem-metrics article{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:12px;padding:16px 20px;border-radius:20px}
+#s2 .problem-metrics article:not(:last-child)::after{content:"↓";position:absolute;left:50%;top:100%;transform:translateX(-50%);height:26px;line-height:26px;color:#ba9cff;font-size:20px}
+#s2 .problem-metrics h4{font-size:16px;line-height:1.35}
+#s2 .problem-metrics strong{font-size:24px;margin:0}
+@media(max-width:700px){#s2 .problem-metrics article{padding:14px 16px}#s2 .problem-metrics h4{font-size:14px}#s2 .problem-metrics strong{font-size:20px}}
+</style>
 </head>
 <body>
 <nav class="dock" aria-label="Навигация">
@@ -167,12 +175,12 @@
   <div class="cs-body">
     <h3 class="problem-intro">Рост операционной нагрузки без соответствующей оптимизации процессов</h3>
     <p>До появления концепции продукта претензионная работа осуществлялась с использованием нескольких независимых инструментов</p>
-    <figure class="problem-figure"><figcaption>AS-IS · Фрагментированная рабочая среда</figcaption><div class="claims-placeholder" style="aspect-ratio:16/9" role="img" aria-label="Заглушка схемы AS-IS"></div></figure>
+    <figure class="problem-figure"><figcaption>AS-IS</figcaption><div class="claims-placeholder" style="aspect-ratio:16/9" role="img" aria-label="Заглушка схемы AS-IS"></div></figure>
     <h3>Основные проблемные точки</h3>
     <div class="problem-table"><table><thead><tr><th scope="col">Проблема</th><th scope="col">Влияние на&nbsp;бизнес</th></tr></thead><tbody><tr><th scope="row">Неполные заявки от менеджеров</th><td>Дополнительные коммуникационные издержки</td></tr><tr><th scope="row">Разрозненное хранение документов</th><td>Увеличение времени обработки</td></tr><tr><th scope="row">Ручное заполнение шаблонов</th><td>Риск ошибок в юридических документах</td></tr><tr><th scope="row">Отсутствие единой библиотеки</th><td>Недостаточная стандартизация</td></tr><tr><th scope="row">Ручной контроль сроков</th><td>Дополнительная операционная нагрузка</td></tr><tr><th scope="row">Бумажная корреспонденция</th><td>Финансовые и временные затраты</td></tr><tr><th scope="row">Отсутствие прозрачных статусов</th><td>Повторные запросы между подразделениями</td></tr></tbody></table></div>
     <h3>Baseline — исходные показатели</h3>
     <div class="problem-metrics"><article><h4>Сбор документов</h4><strong>≈ 10 мин</strong></article><article><h4>Поиск шаблона</h4><strong>≈ 2 мин</strong></article><article><h4>Подготовка типовой претензии</h4><strong>10–15 мин</strong></article><article><h4>Электронная отправка</h4><strong>3–5 мин</strong></article><article><h4>Нестандартная претензия</h4><strong>30–60+ мин</strong></article></div>
-    <p class="problem-caption">Приблизительные оценки продолжительности отдельных операций</p>
+    
     <h3>Problem Statement</h3>
     <p>Существующий процесс претензионной работы требует значительного количества ручных операций, связанных со сбором информации, подготовкой документов, коммуникацией между подразделениями и контролем исполнения требований. Это ограничивает производительность юридического отдела и увеличивает операционные расходы компании</p>
     <aside class="cs-call"><p><strong>Продуктовая задача — обеспечить масштабирование претензионной работы без увеличения штата за счёт автоматизации повторяющихся операций</strong></p></aside>
