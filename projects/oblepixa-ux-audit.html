@@ -92,6 +92,13 @@ html body .marina-project-result span{line-height:var(--leading-copy)}
 html body .case-m span{line-height:var(--leading-copy)}
 @media(max-width:760px){:root{--space-paragraph:12px;--space-related:12px;--space-component:20px;--space-topic:32px;--space-list:8px}}
 </style>
+<style id="case-image-placeholders">
+.case-image-placeholder{display:block;width:100%;height:auto;background:#656565;border-radius:16px}
+.kino-step .case-image-placeholder{max-width:185px;margin-inline:auto}
+.dodo-step .case-image-placeholder{max-width:200px;margin-inline:auto}
+.mtc-step > .case-image-placeholder{margin-top:26px}
+.case-material-phone .case-image-placeholder{max-width:390px;margin-inline:auto}
+</style>
 </head>
 <body>
 <nav class="dock" aria-label="Навигация">
@@ -111,7 +118,7 @@ html body .case-m span{line-height:var(--leading-copy)}
     <li><b>85%</b><span>заказов из прямых переходов</span></li>
   </ul>
   <p class="dodo-status"><strong></strong>По аналитике 23 600+ заказов выявила: 85% заказов приходятся на прямые переходы со средним чеком 850 ₽, тогда как из поиска и ВКонтакте средний чек — 3 000 ₽</p>
-  <a class="cs-fig" href="../assets/img/case-material-08.webp" target="_blank" rel="noopener"><img src="../assets/img/case-material-08.webp" width="1512" height="982" alt="Иллюстрация портфолио"></a>
+  <div class="cs-fig"><div class="case-image-placeholder" style="aspect-ratio:1512 / 982" aria-hidden="true"></div></div>
 </header>
 
 <section class="dodo-overview" id="dodo-overview" aria-labelledby="dodo-overview-title">
@@ -120,17 +127,17 @@ html body .case-m span{line-height:var(--leading-copy)}
     <article class="dodo-step">
       <h3>Проверить источник заказа</h3>
       <p>Сформулировала гипотезу блока «С этим покупают» в карточке товара</p>
-      <img src="../assets/img/dodo-cart-detail.png" width="454" height="272" alt="Иллюстрация портфолио">
+      <div class="case-image-placeholder" style="aspect-ratio:454 / 272" aria-hidden="true"></div>
     </article>
     <article class="dodo-step">
       <h3>Сопоставить средний чек</h3>
       <p>Предложила наборы материалов для одной творческой задачи</p>
-      <img src="../assets/img/dodo-swap-detail.png" width="436" height="268" alt="Иллюстрация портфолио">
+      <div class="case-image-placeholder" style="aspect-ratio:436 / 268" aria-hidden="true"></div>
     </article>
     <article class="dodo-step">
       <h3>Выделить точку допродажи</h3>
       <p>Спроектировала порог бесплатной доставки в корзине</p>
-      <img src="../assets/img/dodo-dessert-detail.png" width="440" height="182" alt="Иллюстрация портфолио">
+      <div class="case-image-placeholder" style="aspect-ratio:440 / 182" aria-hidden="true"></div>
     </article>
   </div>
 </section>
@@ -201,9 +208,9 @@ html body .case-m span{line-height:var(--leading-copy)}
 <section class="cs-sec" id="s6">
   <div class="cs-side"><p class="cs-label">06 · Сценарии и интерфейс</p><h2>Сценарии и интерфейс</h2></div>
   <div class="cs-body">
-    <div class="mx-dec"><div class="mx-dec-t"><em>01</em><h4>Проверить источник заказа</h4><p>Сформулировала гипотезу блока «С этим покупают» в карточке товара</p></div><div class="mx-dec-s"><figure class="case-material case-material-phone"><a href="../assets/img/case-material-10.webp" target="_blank" rel="noopener"><img src="../assets/img/case-material-10.webp" width="390" height="844" alt="Иллюстрация портфолио" loading="lazy"></a><figcaption>Иллюстрация сценария: источники заказов</figcaption></figure></div></div>
-    <div class="mx-dec"><div class="mx-dec-t"><em>02</em><h4>Сопоставить средний чек</h4><p>Предложила наборы материалов для одной творческой задачи</p><p class="mx-chips"><span class="mx-chip mx-chip-on">Спроектировала порог бесплатной доставки в корзине</span><span class="mx-chip"></span></p></div><div class="mx-dec-s"><figure class="case-material case-material-phone"><a href="../assets/img/case-material-11.webp" target="_blank" rel="noopener"><img src="../assets/img/case-material-11.webp" width="390" height="844" alt="Иллюстрация портфолио" loading="lazy"></a><figcaption>Иллюстрация сценария: средний чек</figcaption></figure></div></div>
-    <div class="mx-dec"><div class="mx-dec-t"><em>03</em><h4>Выделить точку допродажи</h4><p>Подготовила изменения карточки товара и корзины для проверки гипотез</p></div><div class="mx-dec-s"><figure class="case-material case-material-phone"><a href="../assets/img/case-material-09.webp" target="_blank" rel="noopener"><img src="../assets/img/case-material-09.webp" width="390" height="920" alt="Иллюстрация портфолио" loading="lazy"></a><figcaption>Иллюстрация сценария: с этим покупают</figcaption></figure></div></div>
+    <div class="mx-dec"><div class="mx-dec-t"><em>01</em><h4>Проверить источник заказа</h4><p>Сформулировала гипотезу блока «С этим покупают» в карточке товара</p></div><div class="mx-dec-s"><figure class="case-material case-material-phone"><div class="case-image-placeholder" style="aspect-ratio:390 / 844" aria-hidden="true"></div><figcaption>Иллюстрация сценария: источники заказов</figcaption></figure></div></div>
+    <div class="mx-dec"><div class="mx-dec-t"><em>02</em><h4>Сопоставить средний чек</h4><p>Предложила наборы материалов для одной творческой задачи</p><p class="mx-chips"><span class="mx-chip mx-chip-on">Спроектировала порог бесплатной доставки в корзине</span><span class="mx-chip"></span></p></div><div class="mx-dec-s"><figure class="case-material case-material-phone"><div class="case-image-placeholder" style="aspect-ratio:390 / 844" aria-hidden="true"></div><figcaption>Иллюстрация сценария: средний чек</figcaption></figure></div></div>
+    <div class="mx-dec"><div class="mx-dec-t"><em>03</em><h4>Выделить точку допродажи</h4><p>Подготовила изменения карточки товара и корзины для проверки гипотез</p></div><div class="mx-dec-s"><figure class="case-material case-material-phone"><div class="case-image-placeholder" style="aspect-ratio:390 / 920" aria-hidden="true"></div><figcaption>Иллюстрация сценария: с этим покупают</figcaption></figure></div></div>
   </div>
 </section>
 
@@ -214,7 +221,7 @@ html body .case-m span{line-height:var(--leading-copy)}
     <h3>Проверка основного сценария</h3>
     <ul class="mx-req"><li><div><i>Сценарий</i><p>По аналитике 23 600+ заказов выявила: 85% заказов приходятся на прямые переходы со средним чеком 850 ₽, тогда как из поиска и ВКонтакте средний чек — 3 000 ₽</p></div><span class="mx-arr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div class="mx-req-to"><i>Решение</i><p>850 ₽ и 3 000 ₽ — средние чеки разных источников заказов, а не результат A/B-теста допродаж. Эффект предложенных изменений после внедрения не указан</p></div></li></ul>
   </div>
-  <div class="dodo-example"><h3>Что показала проверка</h3><div class="dodo-shots dodo-shots-wide"><figure class="mx-slot" data-slot="dodo-ux-before"><span>Макет для раздела «Источники заказов»</span></figure><figure class="case-material case-material-phone"><a href="../assets/img/case-material-09.webp" target="_blank" rel="noopener"><img src="../assets/img/case-material-09.webp" width="390" height="920" alt="Иллюстрация портфолио" loading="lazy"></a><figcaption>Иллюстрация сценария: источники заказов</figcaption></figure></div></div>
+  <div class="dodo-example"><h3>Что показала проверка</h3><div class="dodo-shots dodo-shots-wide"><figure class="mx-slot" data-slot="dodo-ux-before"><span>Макет для раздела «Источники заказов»</span></figure><figure class="case-material case-material-phone"><div class="case-image-placeholder" style="aspect-ratio:390 / 920" aria-hidden="true"></div><figcaption>Иллюстрация сценария: источники заказов</figcaption></figure></div></div>
 </section>
 
 <section class="cs-sec" id="s8">
