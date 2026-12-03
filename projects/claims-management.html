@@ -15,7 +15,8 @@
 <link rel="preload" href="../assets/fonts/manrope-var-lat.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/style.css">
 <style>
-.cs-hero .ya-metrics { grid-template-columns:repeat(2, minmax(0, 1fr)); }
+.cs-hero .ya-metrics { grid-template-columns:repeat(3, minmax(0, 1fr)); }
+@media (max-width:760px) { .cs-hero .ya-metrics { grid-template-columns:1fr; } }
 .cs-hero .ya-status { max-width:65ch; margin-top:20px; line-height:1.45; }
 .cs-hero .ya-metrics + .cs-fig { margin-top:clamp(44px, 5vw, 72px) !important; }
 #s2 .mx-loop { padding:0; background:transparent; }
@@ -67,10 +68,11 @@
   <h1>Legal Claims — система управления претензионной работой</h1>
   <p class="cs-lead">Автоматизация досудебной претензионной работы юридического отдела розничной компании. Единое рабочее пространство для обработки заявок, формирования юридических документов и контроля исполнения</p>
   <dl class="cs-meta"><div><dt>Компания</dt><dd>ООО «Килобайт»</dd></div><div><dt>Ниша</dt><dd>LegalTech, внутренний сервис</dd></div><div><dt>Роль</dt><dd>UX/UI Designer</dd></div></dl>
-  <p class="ya-status"><strong></strong>Документы по претензии собраны в единой карточке дела: два клика вместо четырёх запросов в отделы. Статусы дел и задач помогают контролировать сроки</p>
+  <p class="ya-status">Вся претензионная работа юристов в одной карточке со статусами и контролем</p>
   <ul class="cs-metrics ya-metrics">
-    <li><b>2 клика</b><span>до документов по претензии</span></li>
-    <li><b>4 запроса</b><span>раньше уходили в разные отделы</span></li>
+    <li><b>2 клика</b><span>Получение документов по претензии<br>вместо 4 запросов в отделы</span></li>
+    <li><b>3 минуты</b><span>Сбор и комплектация документов<br>вместо 10 минут</span></li>
+    <li><b>5 минут</b><span>Подготовка типовой претензии<br>вместо 10–15 минут</span></li>
   </ul>
   <div class="cs-fig"><div class="claims-placeholder" style="aspect-ratio:2080 / 1170" aria-hidden="true"></div></div>
 </header>
