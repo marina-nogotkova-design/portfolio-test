@@ -57,6 +57,34 @@
 <meta name="twitter:image" content="https://marina-nogotkova-design.adroitbanjo4.chatgpt.site/assets/img/marina-social-preview-v5.png">
 <meta name="twitter:image:alt" content="Марина Ноготкова — UX/UI-дизайнер">
 <meta property="og:url" content="https://marina-nogotkova-design.adroitbanjo4.chatgpt.site/projects/kinopoisk">
+<style id="unified-spacing">
+:root{--space-paragraph:16px;--space-related:16px;--space-component:24px;--space-topic:48px;--space-list:8px;--leading-copy:1.45;--leading-heading:1.25}
+html body .cs-body > * + *{margin-top:var(--space-component)!important}
+html body .cs-sec .cs-body > p + p{margin-top:var(--space-paragraph)!important}
+html body .cs-sec .cs-body > :is(h3,h4){margin-top:var(--space-topic)!important;line-height:var(--leading-heading)}
+html body .cs-sec .cs-body > :is(h3,h4) + *{margin-top:var(--space-related)!important}
+html body .cs-sec .cs-body > h3 + h4{margin-top:var(--space-related)!important}
+html body .cs-sec .cs-body > :first-child{margin-top:0!important}
+html body .cs-sec .cs-body :is(p,li){line-height:var(--leading-copy)}
+html body .cs-sec .cs-body :is(h3,h4){line-height:var(--leading-heading)}
+html body .cs-sec .cs-body :is(.solution-item,.ux-solution,.flow-scenario,.system-card,.persona-card) > p + p{margin-top:var(--space-paragraph)!important}
+html body .cs-sec .cs-body :is(.solution-item,.ux-solution,.flow-scenario,.system-card,.persona-card) > :is(h3,h4) + p{margin-top:var(--space-related)!important}
+html body .cs-sec .cs-body .solution-item > h3{margin-bottom:0}
+html body .cs-sec .cs-body :is(.solutions-list,.ux-solutions,.flow-scenarios){gap:var(--space-topic)}
+html body .cs-sec .cs-body :is(.cs-list,.system-principles,.persona-tasks,.priority-card ul,.ux-solution ul,.system-card ul,.result-effect ul,.flow-comparison ol) > li + li{margin-top:var(--space-list)}
+html body .cs-sec .cs-body > :is(ul,ol):not([class]) > li + li{margin-top:var(--space-list)}
+html body .cs-sec .cs-body > :is(ul,ol):not([class]){margin-top:var(--space-related)!important}
+html body .cs-sec .cs-body table{line-height:var(--leading-copy)}
+html body .cs-side h2{margin-top:8px;line-height:var(--leading-heading)}
+html body .cs-body{padding-top:0}
+html body .cs-lead{line-height:var(--leading-copy)}
+html body .marina-job-head h3{line-height:var(--leading-heading);margin-top:8px}
+html body .marina-job-role{margin-top:8px;line-height:var(--leading-copy)}
+html body .marina-job-intro{margin-top:var(--space-paragraph);line-height:var(--leading-copy)}
+html body .marina-project-result span{line-height:var(--leading-copy)}
+html body .case-m span{line-height:var(--leading-copy)}
+@media(max-width:760px){:root{--space-paragraph:12px;--space-related:12px;--space-component:20px;--space-topic:32px;--space-list:8px}}
+</style>
 </head>
 <body>
 <nav class="dock" aria-label="Навигация">
