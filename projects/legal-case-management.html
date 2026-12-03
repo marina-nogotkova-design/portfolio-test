@@ -117,6 +117,28 @@ a:has(> img[data-legal-placeholder]),figure:has(img[data-legal-placeholder]){bor
 #hypotheses .ux-table tbody tr{border-top:1px solid #3d3b4a}
 @media(max-width:700px){#hypotheses .ux-solution{padding:20px;border-radius:22px}#hypotheses .ux-solution h3{font-size:20px}#hypotheses .ux-solution :is(p,ul){font-size:16px}#hypotheses .ux-solutions{gap:20px}#hypotheses .ux-table table{font-size:14px}#hypotheses .ux-table :is(th,td){padding:8px}#hypotheses .ux-table{border-radius:16px}#hypotheses .ux-table :is(th,td):first-child{width:44%}}
 </style>
+<style>
+#logic .system-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:24px;align-items:start}
+#logic .system-card{min-width:0;background:var(--shell);border-radius:28px;padding:24px}
+#logic .system-card h3{font-size:20px;font-weight:600;line-height:1.25;letter-spacing:-.03em;margin:0}
+#logic .system-card p{font-size:16px;line-height:1.45;color:#f0edf7;margin:16px 0 0}
+#logic .system-card ul{list-style:none;padding:0;margin:12px 0 0;font-size:16px;line-height:1.45;color:#f0edf7}
+#logic .system-card li{position:relative;padding-left:1.5em;margin:0}
+#logic .system-card li::before{content:"—";position:absolute;left:0}
+#logic .system-card li + li{margin-top:8px}
+#logic .system-card ul + p,#logic .system-table + p{margin-top:24px}
+#logic .system-placeholder{width:100%;aspect-ratio:16/9;background:#656565;border:0;border-radius:20px;margin-top:24px}
+#logic .system-table{margin-top:16px;border:1px solid #3d3b4a;border-radius:20px;overflow-x:auto}
+#logic .system-table table{width:100%;min-width:350px;border-collapse:collapse;table-layout:fixed;font-size:14px;line-height:1.4;color:#f0edf7}
+#logic .system-table :is(th,td){padding:10px 8px;vertical-align:top;text-align:center;word-break:normal;overflow-wrap:normal}
+#logic .system-table :is(th,td):first-child{width:43%;text-align:left}
+#logic .system-table :is(th,td):nth-child(2){width:20%}
+#logic .system-table thead th{background:rgba(255,255,255,.05);font-weight:600}
+#logic .system-table tbody th{font-weight:400}
+#logic .system-table tbody tr{border-top:1px solid #3d3b4a}
+@media(max-width:1100px){#logic .system-grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){#logic .system-card{padding:20px;border-radius:22px}}
+</style>
 </head>
 <body>
 <nav class="dock" aria-label="Навигация">
@@ -254,21 +276,32 @@ a:has(> img[data-legal-placeholder]),figure:has(img[data-legal-placeholder]){bor
 <section class="cs-sec" id="logic">
   <div class="cs-side"><p class="cs-label">07 · Системный подход</p><h2>Системный подход</h2></div>
   <div class="cs-body">
-    <p>Собрала документы, сроки и историю в единой карточке дела</p>
-    <ul class="cs-cards cs-3"><li><i>01</i><b>Найти судебное дело</b><span>Карточка дела</span></li><li><i>02</i><b>Проверить документы и срок</b><span>Документы</span></li><li><i>03</i><b>Передать дело коллеге</b><span>Процессуальные сроки</span></li></ul>
-    <h3>Карточка дела</h3>
-    <p>Спроектировала передачу дела коллеге с сохранением контекста</p>
-    
-    <figure class="centi-normalize">
-      <figcaption>Иллюстрация сценария: карточка дела</figcaption>
-      <div class="centi-word-flow"><span>История действий</span><span aria-hidden="true">5 мин</span><strong>Просмотреть историю дела</strong></div>
-    </figure>
-    <h3>Документы</h3>
-    <p>Спроектировала дашборд, на котором руководитель видит статусы всех дел</p>
-    <dl class="mx-table centi-comparison centi-match-example" aria-label="Два варианта показать совпадение">
-      <div class="mx-tr"><dt>Карточка дела</dt><dd>Собрала документы, сроки и историю в единой карточке дела</dd></div>
-      <div class="mx-tr"><dt>Документы</dt><dd>Спроектировала передачу дела коллеге с сохранением контекста</dd></div>
-    </dl>
+    <p>В проекте важно было не просто объединить документы в одном интерфейсе, а создать единую структуру управления судебными делами</p>
+    <div class="system-grid">
+      <article class="system-card">
+        <h3>Единая модель данных</h3>
+        <p>Центральным объектом системы становится судебное дело. Каждое дело имеет собственную карточку, ответственного и историю действий. Это позволяет стандартизировать работу сотрудников и обеспечить единый формат хранения информации</p>
+        <div class="system-placeholder" role="img" aria-label="Заглушка схемы модели данных"></div>
+      </article>
+      <article class="system-card">
+        <h3>Ролевая модель</h3>
+        <p>Предусмотрены две основные роли:</p>
+        <div class="system-table"><table><thead><tr><th scope="col">Возможность</th><th scope="col">Юрист</th><th scope="col">Руководитель</th></tr></thead><tbody><tr><th scope="row">Просмотр собственных дел</th><td>✓</td><td>✓</td></tr><tr><th scope="row">Работа с документами</th><td>✓</td><td>✓</td></tr><tr><th scope="row">Передача дел</th><td>✓</td><td>Контроль</td></tr><tr><th scope="row">Просмотр загрузки коллег</th><td>—</td><td>✓</td></tr><tr><th scope="row">Общая аналитика</th><td>—</td><td>✓</td></tr><tr><th scope="row">Постановка задач</th><td>—</td><td>✓</td></tr></tbody></table></div>
+        <p>Для юристов предусмотрена персональная рабочая область. Руководитель получает доступ к информации по всему отделу</p>
+      </article>
+      <article class="system-card">
+        <h3>Интеграционная архитектура</h3>
+        <p>Поскольку в компании уже используется 1С, я рассматривала Legal Case как отдельный веб-модуль внутри существующей корпоративной экосистемы</p>
+        <p>Предполагаемые интеграции:</p>
+        <ul><li><strong>1С:</strong> доступ к договорам, документам и согласованиям непосредственно из карточки дела</li><li><strong>Судебные информационные системы:</strong> получение актуальной информации о движении дел, заседаниях и статусах</li><li><strong>Корпоративная инфраструктура:</strong> авторизация и управление доступом сотрудников</li></ul>
+        <p>Автоматическая синхронизация с судебными системами — целевая функциональность концепции. Её техническая реализуемость и доступность API требуют отдельного исследования.</p>
+      </article>
+      <article class="system-card">
+        <h3>Подготовка к масштабированию</h3>
+        <p>При проектировании закладывается возможность дальнейшего расширения, так как такой подход позволяет развивать продукт без необходимости перестраивать его основную структуру:</p>
+        <ul><li>новые категории судебных споров</li><li>дополнительные поля карточки</li><li>новые статусы и стадии процесса</li><li>расширение аналитики</li><li>новые пользовательские роли</li></ul>
+      </article>
+    </div>
   </div>
 </section>
 
