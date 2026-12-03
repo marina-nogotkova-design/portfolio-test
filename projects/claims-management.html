@@ -168,6 +168,18 @@
 #s7 .system-principles li+li{margin-top:10px}
 @media(max-width:700px){#s7 .system-intro{grid-template-columns:1fr}#s7 .system-principles{font-size:16px}}
 </style>
+<style id="claims-team">
+#s8 .cs-body > h3{margin-top:48px}
+#s8 .cs-body > h3 + p{margin-top:16px!important}
+#s8 .team-table{margin-top:16px;border:1px solid #3d3b4a;border-radius:24px;overflow-x:auto}
+#s8 .team-table table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:18px;line-height:1.45;color:#f0edf7}
+#s8 .team-table :is(th,td){padding:16px;text-align:left;vertical-align:top;word-break:normal;overflow-wrap:normal}
+#s8 .team-table thead th{background:rgba(255,255,255,.05);font-weight:600}
+#s8 .team-table tbody tr{border-top:1px solid #3d3b4a}
+#s8 .team-figure{margin:24px 0 0}
+#s8 .team-figure .claims-placeholder{aspect-ratio:16/9;background:#656565;border-radius:20px}
+@media(max-width:700px){#s8 .cs-body > h3{margin-top:32px}#s8 .team-table table{font-size:14px;min-width:360px}#s8 .team-table :is(th,td){padding:10px}#s8 .team-table{border-radius:16px}}
+</style>
 </head>
 <body>
 <nav class="dock" aria-label="Навигация">
@@ -303,9 +315,12 @@
 <h3>Принципы системного проектирования</h3><ul class="system-principles"><li>Переиспользуемые компоненты, формы и&nbsp;карточки</li><li>Единая семантика статусов</li><li>Последовательная визуальная иерархия</li><li>Умеренная плотность информации</li><li>Контекстные быстрые действия</li><li>Разграничение прав доступа</li><li>Проработка альтернативных состояний интерфейса</li></ul></div></section>
 
 <section class="cs-sec" id="s8">
-  <div class="cs-side"><p class="cs-label">08. Работа с командой</p><h2>Работа с командой</h2></div>
-  <div class="cs-body"></div>
-</section>
+<div class="cs-side"><p class="cs-label">08. Работа с командой</p><h2>Работа с командой</h2></div>
+<div class="cs-body"><p>В&nbsp;процессе исследования я&nbsp;взаимодействовала с&nbsp;юристами претензионного отдела и&nbsp;заместителем руководителя, отвечающим за&nbsp;организацию и&nbsp;распределение задач. Продуктовые решения принимались самостоятельно с&nbsp;учётом пользовательских потребностей, юридических требований и&nbsp;существующей инфраструктуры компании.</p>
+<h3>Юридические и&nbsp;технические ограничения</h3>
+<div class="team-table"><table><thead><tr><th scope="col">Ограничение</th><th scope="col">Влияние на&nbsp;продукт</th></tr></thead><tbody><tr><td>Условия договора об&nbsp;электронной переписке</td><td>Доступность электронного способа отправки</td></tr><tr><td>Срок действия доверенности</td><td>Проверка полномочий сотрудника</td></tr><tr><td>Конфиденциальность</td><td>Разграничение доступа</td></tr><tr><td>Юридическая значимость документов</td><td>Сохранение истории изменений</td></tr><tr><td>Индивидуальные условия договора</td><td>Гибкость параметров формирования претензии</td></tr><tr><td>Ошибки интеграций</td><td>Альтернативные сценарии и&nbsp;обработка ошибок</td></tr></tbody></table></div>
+<h3>Design Handoff</h3><p>Для дальнейшей передачи продукта в&nbsp;разработку предусмотрена подготовка спецификаций компонентов, правил валидации, состояний интерфейса, ролевой модели доступа.</p>
+<figure class="team-figure"><div class="claims-placeholder" role="img" aria-label="Заглушка материалов Design Handoff"></div></figure></div></section>
 
 <section class="cs-sec" id="s9">
   <div class="cs-side"><p class="cs-label">09. Результаты</p><h2>Результаты</h2></div>
