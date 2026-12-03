@@ -58,6 +58,27 @@
 <style id="case-metric-color">
 .cs .cs-metrics li b, .cs .mx-method-n b, .cs .mx-res li > b, .cs #results .result-metric strong { color: #ba9cff; }
 </style>
+<style id="claims-discovery">
+#s1 .cs-body > h3{margin-top:48px}
+#s1 .cs-body > h3 + p{margin-top:16px!important}
+#s1 .cs-body > p + p{margin-top:16px}
+#s1 .discovery-metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:24px}
+#s1 .discovery-metrics article,#s1 .discovery-insights article{min-width:0;background:var(--shell);border-radius:28px;padding:24px}
+#s1 .discovery-metrics strong{display:block;font-size:clamp(36px,4vw,56px);font-weight:600;line-height:1.1;letter-spacing:-.05em;color:#ba9cff;white-space:nowrap}
+#s1 .discovery-metrics p,#s1 .discovery-insights p{font-size:18px;line-height:1.45;color:#f0edf7;margin:12px 0 0}
+#s1 .discovery-table{margin-top:16px;border:1px solid #3d3b4a;border-radius:24px;overflow-x:auto}
+#s1 .discovery-table table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:18px;line-height:1.45;color:#f0edf7}
+#s1 .discovery-table :is(th,td){padding:16px;text-align:left;vertical-align:top;word-break:normal;overflow-wrap:normal}
+#s1 .discovery-table :is(th,td):first-child{width:36%}
+#s1 .discovery-table thead th{background:rgba(255,255,255,.05);font-weight:600}
+#s1 .discovery-table tbody th{font-weight:400}
+#s1 .discovery-table tbody tr{border-top:1px solid #3d3b4a}
+#s1 .discovery-insights{display:grid;gap:16px;margin-top:24px}
+#s1 .discovery-insights h4{font-size:20px;font-weight:600;line-height:1.25;letter-spacing:-.03em;margin:0}
+#s1 .discovery-insights h4 span{color:#ba9cff}
+#s1 .discovery-insights + .cs-call{margin-top:36px!important}
+@media(max-width:700px){#s1 .cs-body > h3{margin-top:32px}#s1 .discovery-metrics{grid-template-columns:1fr}#s1 .discovery-metrics article,#s1 .discovery-insights article{padding:20px;border-radius:22px}#s1 .discovery-metrics p,#s1 .discovery-insights p{font-size:16px}#s1 .discovery-table table{font-size:14px;min-width:360px}#s1 .discovery-table :is(th,td){padding:10px}#s1 .discovery-table{border-radius:16px}#s1 .discovery-table :is(th,td):first-child{width:42%}}
+</style>
 </head>
 <body>
 <nav class="dock" aria-label="Навигация">
@@ -106,18 +127,18 @@
 <section class="cs-sec" id="s1">
   <div class="cs-side"><p class="cs-label">01. Discovery</p><h2>Discovery</h2></div>
   <div class="cs-body">
-    <p>Спроектировала претензионный модуль для юридического отдела: запрос документов с дедлайном, статусы дел и шаблоны документов</p>
-    <aside class="cs-call"><i>Задача</i><p>Юрист собирал первичные документы от бухгалтерии, закупок и эксплуатации по почте и вручную следил за сроками по каждому делу</p></aside>
-  </div>
-
-  <div class="cs-body">
-    <div class="mx-method"><div class="mx-method-n"><b>2 клика</b><span>Карточка претензии</span></div><div class="mx-method-seg"><i>Задача</i><ul><li>Открыть претензию</li></ul></div></div>
-    <ul class="mx-asks"><li><em>Запрос документов</em>Запросить документы</li><li><em>Бухгалтерия</em>Указать срок ответа</li><li><em>Закупки и эксплуатация</em>Проверить статус</li></ul>
-    <h3>Что нужно было выяснить</h3>
-    <ul class="mx-dots"><li><span class="mx-dots-d"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span><b>4 запроса</b><p>Разобрала работу юридического отдела розничной сети и путь получения первичных документов</p></li><li><span class="mx-dots-d"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span><b>Вместе</b><p>В качестве юрисконсульта знала, какие сведения приходят из бухгалтерии, закупок и эксплуатации</p></li><li><span class="mx-dots-d"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span><b>Дедлайн</b><p>Исследование с 5 юристами двух компаний помогло определить MVP системы для юридического отдела</p></li><li><span class="mx-dots-d"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><b>2 клика</b><p>В MVP выделены два модуля: претензии и судебные дела</p></li></ul>
-    <h3>Где возникали затруднения</h3>
-    <ul class="mx-tiers"><li class="t1"><i>Сценарий</i><b>Открыть претензию</b><span>Статусы дел</span></li><li class="t2"><i>Решение</i><b>Запросить документы</b><span>Шаблоны документов</span></li><li class="t3"><i>Проверка</i><b>Указать срок ответа</b><span>Открыть претензию</span></li></ul>
-    <aside class="cs-call"><i>Задача</i><p>Юрист собирал первичные документы от бухгалтерии, закупок и эксплуатации по почте и вручную следил за сроками по каждому делу</p></aside>
+    <p>Претензионная работа с контрагентами первоначально была распределена между коммерческим и юридическим подразделениями</p>
+    <p>Подготовка претензий менеджерами не обеспечивала необходимой эффективности досудебного урегулирования. Для повышения качества юридических документов весь процесс подготовки претензий передали юридическому отделу. Это увеличило операционную нагрузку на юристов, при этом существующая инфраструктура не была адаптирована к новому объёму задач</p>
+    <h3>Масштаб</h3>
+    <div class="discovery-metrics"><article><strong>8</strong><p>Юристов претензионного отдела</p></article><article><strong>10–15</strong><p>Типовых претензий на юриста в загруженный день</p></article><article><strong>70–80 ₽</strong><p>Стоимость одного почтового отправления</p></article><article><strong>70–80%</strong><p>Споров урегулировались добровольно</p></article></div>
+    <h3>Моя роль</h3>
+    <p>Я инициировала проект на основе собственного опыта работы в юридическом отделе и самостоятельно определила продуктовую стратегию, функциональные границы и приоритеты MVP</p>
+    <p>Моя зона ответственности охватывает полный дизайн-цикл: от исследования бизнес-процесса и формирования гипотез до проектирования пользовательских сценариев, интерфейсов и проверки решений</p>
+    <h3>Методы исследования</h3>
+    <div class="discovery-table"><table><thead><tr><th scope="col">Метод</th><th scope="col">Цель</th></tr></thead><tbody><tr><th scope="row">Domain Expertise</th><td>Изучение юридических требований и предметной области</td></tr><tr><th scope="row">Contextual Observation</th><td>Наблюдение за рабочими процессами коллег</td></tr><tr><th scope="row">User Interviews</th><td>Интервью с 2 юристами для проверки выявленных проблем</td></tr><tr><th scope="row">Stakeholder Interview</th><td>Изучение процесса распределения задач с заместителем руководителя</td></tr><tr><th scope="row">Process Mapping</th><td>Анализ существующего процесса AS-IS</td></tr><tr><th scope="row">Quantitative Estimation</th><td>Оценка временных и операционных затрат</td></tr><tr><th scope="row">Usability Testing</th><td>Предварительная проверка ключевого сценария</td></tr></tbody></table></div>
+    <h3>Ключевые инсайты</h3>
+    <div class="discovery-insights"><article><h4><span>01.</span> Основная нагрузка приходится на повторяющиеся операции</h4><p>Значительную часть работы составляют типовые претензии, не требующие сложного правового анализа</p></article><article><h4><span>02.</span> Проблема заключается не в поиске шаблона, а в его адаптации</h4><p>Юристы вручную заменяют реквизиты, даты, договорные условия и суммы требований</p></article><article><h4><span>03.</span> Фрагментация информации увеличивает время обработки</h4><p>Документы, переписка, договоры и шаблоны находятся в разных системах и папках</p></article><article><h4><span>04.</span> Ручной перенос данных создаёт юридические риски</h4><p>Повторное заполнение однотипных документов повышает вероятность опечаток и ошибок</p></article><article><h4><span>05.</span> Пользователи уже самостоятельно оптимизируют процессы</h4><p>Юристы используют электронную почту для сокращения расходов компании, но существующий процесс отправки требует дополнительных ручных действий</p></article></div>
+    <aside class="cs-call"><i>Вывод</i><p><strong>Автоматизировать операции, а не профессиональные решения.</strong> Юристам необходим инструмент, который сокращает рутинную работу, сохраняя самостоятельность в принятии юридически значимых решений</p></aside>
   </div>
 </section>
 
