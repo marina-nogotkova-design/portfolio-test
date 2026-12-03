@@ -115,6 +115,21 @@
 #s3 .cs-body > .jtbd-conclusion{margin-top:24px}
 @media(max-width:700px){#s3 .jtbd-roles article{padding:20px;border-radius:22px}#s3 .jtbd-roles h3{font-size:20px}#s3 .jtbd-roles p{font-size:16px}}
 </style>
+<style id="claims-strategy">
+#s4 .cs-body > h3{margin-top:48px}
+#s4 .cs-body > h3 + p{margin-top:16px!important}
+#s4 .strategy-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:24px}
+#s4 .strategy-grid article{min-width:0;background:var(--shell);border-radius:28px;padding:24px}
+#s4 .strategy-grid h4{font-size:20px;font-weight:600;line-height:1.25;letter-spacing:-.03em;margin:0}
+#s4 .strategy-grid p{font-size:18px;line-height:1.45;color:#f0edf7;margin:12px 0 0}
+#s4 .strategy-table{margin-top:16px;border:1px solid #3d3b4a;border-radius:24px;overflow-x:auto}
+#s4 .strategy-table table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:18px;line-height:1.45;color:#f0edf7}
+#s4 .strategy-table :is(th,td){padding:16px;text-align:left;vertical-align:top;word-break:normal;overflow-wrap:normal}
+#s4 .strategy-table thead th{background:rgba(255,255,255,.05);font-weight:600}
+#s4 .strategy-table tbody tr{border-top:1px solid #3d3b4a}
+#s4 .strategy-table + p{margin-top:24px}
+@media(max-width:700px){#s4 .cs-body > h3{margin-top:32px}#s4 .strategy-grid{grid-template-columns:1fr}#s4 .strategy-grid article{padding:20px;border-radius:22px}#s4 .strategy-grid p{font-size:16px}#s4 .strategy-table table{font-size:14px;min-width:360px}#s4 .strategy-table :is(th,td){padding:10px}#s4 .strategy-table{border-radius:16px}}
+</style>
 </head>
 <body>
 <nav class="dock" aria-label="Навигация">
@@ -199,7 +214,7 @@
   <div class="cs-side"><p class="cs-label">03. JTBD</p><h2>JTBD</h2></div>
   <div class="cs-body">
     <p>В продукте выделены три основные пользовательские роли с различными задачами и уровнями доступа</p>
-    <div class="jtbd-roles"><article><h3>Юрист — Primary User</h3><p>Когда мне поступает заявка на подготовку претензии, я хочу получить все необходимые материалы и быстро сформировать юридически корректный документ, чтобы не тратить время на сбор информации и повторяющиеся операции</p></article><article><h3>Менеджер — Secondary User</h3><p>Когда возникает нарушение со стороны контрагента, я хочу передать информацию юристам и отслеживать результат рассмотрения, чтобы контролировать ситуацию без дополнительных звонков и запросов</p></article><article><h3>Руководитель — Operational Manager</h3><p>Когда поступают новые заявки, я хочу видеть текущую нагрузку сотрудников и распределять задачи, чтобы обеспечить своевременную обработку претензий</p></article></div>
+    <div class="jtbd-roles"><article><h3>Юрист</h3><p>Когда мне поступает заявка на подготовку претензии, я хочу получить все необходимые материалы и быстро сформировать юридически корректный документ, чтобы не тратить время на сбор информации и повторяющиеся операции</p></article><article><h3>Менеджер</h3><p>Когда возникает нарушение со стороны контрагента, я хочу передать информацию юристам и отслеживать результат рассмотрения, чтобы контролировать ситуацию без дополнительных звонков и запросов</p></article><article><h3>Руководитель</h3><p>Когда поступают новые заявки, я хочу видеть текущую нагрузку сотрудников и распределять задачи, чтобы обеспечить своевременную обработку претензий</p></article></div>
     <p class="jtbd-conclusion"><strong>Вывод:</strong> основная работа в отделе — это подготовка, направление и контроль исполнения юридически обоснованной претензии с минимальными операционными затратами</p>
   </div>
 </section>
@@ -207,15 +222,14 @@
 <section class="cs-sec" id="s4">
   <div class="cs-side"><p class="cs-label">04. Продуктовая стратегия</p><h2>Продуктовая стратегия</h2></div>
   <div class="cs-body">
-    <h3>Карточка претензии</h3>
-    <dl class="mx-hyp"><div><dt>Карточка претензии</dt><dd>Спроектировала единый портал для претензионной работы юридического отдела</dd></div><div><dt>Запрос документов</dt><dd>Связала запрос документов с делом и дедлайном</dd></div><div><dt>Бухгалтерия</dt><dd>Предусмотрела статусы по каждому делу и контроль задач</dd></div></dl>
-    <div class="mx-cmp"><div><i>Задача</i><p>Спроектировала единый портал для претензионной работы юридического отдела</p></div><div><i>Сценарий</i><p>Связала запрос документов с делом и дедлайном</p></div></div>
-    <h3>Запрос документов</h3>
-    <p>Предусмотрела статусы по каждому делу и контроль задач</p>
-    <ul class="cs-cards mx-c4"><li><b>Открыть претензию</b><span>Карточка претензии</span></li><li><b>Запросить документы</b><span>Запрос документов</span></li><li><b>Указать срок ответа</b><span>Бухгалтерия</span></li><li><b>Проверить статус</b><span>Закупки и эксплуатация</span></li></ul>
-    <div class="mx-limit"><div><i>Решение</i><p>Добавила шаблоны документов для подготовки материалов по претензии</p></div><span class="mx-arr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div class="mx-req-to"><i>Проверка</i><p>Разобрала работу юридического отдела розничной сети и путь получения первичных документов</p></div></div>
-    <h3>Бухгалтерия</h3>
-    <ul class="cs-opts cs-3"><li class=""><i>Задача</i><b>Подготовить документ</b><span>Статусы дел</span></li><li class=""><i>Сценарий</i><b>Отследить задачу</b><span>Шаблоны документов</span></li><li class="yes"><i>Решение</i><b>Открыть претензию</b><span>Открыть претензию</span></li></ul>
+    <p>Продуктовая стратегия строится вокруг сокращения операционной нагрузки без изменения профессиональной логики юридической работы</p>
+    <h3>Стратегические направления</h3>
+    <div class="strategy-grid"><article><h4>Централизация</h4><p>Объединение документов, задач, истории и коммуникации в едином рабочем пространстве.</p></article><article><h4>Стандартизация</h4><p>Единая структура заявок и библиотека переиспользуемых юридических шаблонов.</p></article><article><h4>Автоматизация</h4><p>Подстановка реквизитов, расчёт штрафов, формирование и отправка документов.</p></article><article><h4>Контроль</h4><p>Управление сроками, статусами, полномочиями и историей изменений.</p></article></div>
+    <h3>Продуктовая гипотеза</h3>
+    <p>Если стандартизировать входящие заявки, централизовать документы и автоматизировать подготовку типовых претензий, юридический отдел сможет обрабатывать больший объём задач без увеличения численности сотрудников</p>
+    <h3>MVP</h3>
+    <div class="strategy-table"><table><thead><tr><th scope="col">MVP</th><th scope="col">Последующие итерации</th></tr></thead><tbody><tr><td>Создание и распределение заявок</td><td>AI-анализ документов</td></tr><tr><td>Единая карточка претензии</td><td>Расширенная аналитика руководителя</td></tr><tr><td>Автозаполнение документов</td><td>Автоматическое распознавание договоров</td></tr><tr><td>Расчёт штрафных санкций</td><td>Уведомления о новых шаблонах</td></tr><tr><td>Библиотека шаблонов</td><td>Интеграция с документооборотом</td></tr><tr><td>Электронная отправка</td><td>Делегирование бумажных отправлений</td></tr><tr><td>Контроль сроков</td><td>Автоматическое отслеживание бумажной корреспонденции</td></tr><tr><td>Ролевой доступ</td><td></td></tr><tr><td>Базовые показатели нагрузки</td><td></td></tr><tr><td>История изменений</td><td></td></tr></tbody></table></div>
+    <p>Приоритет получили функции, непосредственно влияющие на продолжительность обработки претензии, качество документов и операционные расходы</p>
   </div>
 </section>
 
