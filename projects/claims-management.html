@@ -130,6 +130,20 @@
 #s4 .strategy-table + p{margin-top:24px}
 @media(max-width:700px){#s4 .cs-body > h3{margin-top:32px}#s4 .strategy-grid{grid-template-columns:1fr}#s4 .strategy-grid article{padding:20px;border-radius:22px}#s4 .strategy-grid p{font-size:16px}#s4 .strategy-table table{font-size:14px;min-width:360px}#s4 .strategy-table :is(th,td){padding:10px}#s4 .strategy-table{border-radius:16px}}
 </style>
+<style id="claims-user-flow">
+#s5 .cs-body > h3{margin-top:48px}
+#s5 .cs-body > h3.flow-intro{margin-top:0}
+#s5 .flow-figure{margin:24px 0 0}
+#s5 .flow-figure .claims-placeholder{aspect-ratio:16/9;background:#656565;border-radius:20px}
+#s5 .flow-comparison{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:24px}
+#s5 .flow-comparison article{min-width:0;background:var(--shell);border-radius:28px;padding:24px}
+#s5 .flow-comparison h4{font-size:20px;font-weight:600;line-height:1.25;letter-spacing:-.03em;margin:0}
+#s5 .flow-comparison h4 strong{display:block;font-size:clamp(36px,4vw,56px);font-weight:600;line-height:1.1;letter-spacing:-.05em;color:#ba9cff;margin-bottom:8px}
+#s5 .flow-comparison ol{list-style:decimal outside;padding-left:1.5em;margin:20px 0 0;font-size:18px;line-height:1.45;color:#f0edf7}
+#s5 .flow-comparison li + li{margin-top:12px}
+#s5 .cs-body > .flow-conclusion{margin-top:24px}
+@media(max-width:700px){#s5 .cs-body > h3{margin-top:32px}#s5 .flow-comparison{grid-template-columns:1fr}#s5 .flow-comparison article{padding:20px;border-radius:22px}#s5 .flow-comparison ol{font-size:16px}}
+</style>
 </head>
 <body>
 <nav class="dock" aria-label="Навигация">
@@ -236,11 +250,15 @@
 <section class="cs-sec" id="s5">
   <div class="cs-side"><p class="cs-label">05. User Flow</p><h2>User Flow</h2></div>
   <div class="cs-body">
-    <p>Спроектировала единый портал для претензионной работы юридического отдела</p>
-    <h3>Карточка претензии</h3>
-    <div class="mx-cmp"><div><i>Задача</i><p>Связала запрос документов с делом и дедлайном</p></div><div><i>Сценарий</i><p>Предусмотрела статусы по каждому делу и контроль задач</p></div></div>
+    <h3 class="flow-intro">Проектировала полный жизненный цикл претензии</h3>
+    <h3>Основной бизнес-процесс (AS-IS)</h3>
+    <figure class="flow-figure"><div class="claims-placeholder" role="img" aria-label="Заглушка схемы основного бизнес-процесса AS-IS"></div></figure>
+    <div class="flow-comparison">
+      <article><h4><strong>5–6</strong> операций (AS-IS)</h4><ol><li>Запрос документов</li><li>Изучение материалов</li><li>Поиск шаблона</li><li>Ручное редактирование</li><li>Подготовка письма и&nbsp;вложений</li><li>Отправка и&nbsp;сохранение отчёта</li></ol></article>
+      <article><h4><strong>3–4</strong> операции (TO-BE)</h4><ol><li>Принятие заявки с&nbsp;документами</li><li>Изучение материалов</li><li>Формирование и&nbsp;проверка претензии</li><li>Отправка из&nbsp;системы</li></ol></article>
+    </div>
+    <p class="flow-conclusion"><strong>Вывод:</strong> сокращение сценария достигается за&nbsp;счёт исключения повторных запросов, ручного переноса данных и&nbsp;переключения между независимыми инструментами. При&nbsp;этом правовой анализ и&nbsp;проверка документа остаются обязательными этапами</p>
   </div>
-  <figure class="mx-board cs-wide"><figcaption class="mx-board-cap"><span>Иллюстрация сценария: карточка претензии</span><span class="mx-legend"><i class="l-new"></i><i class="l-q"></i></span></figcaption><div class="mx-canvas"><ol class="mx-flow" style="--cols:4"><li class="mx-n mx-step"><em>01</em><b>Открыть претензию</b></li><li class="mx-n mx-new"><em>02</em><b>Запросить документы</b></li><li class="mx-n mx-new"><em>03</em><b>Указать срок ответа</b><small>Проверить данные</small></li><li class="mx-n mx-new"><em>04</em><b>Проверить статус</b><small>Продолжить работу</small></li><li class="mx-n mx-new"><em>05</em><b>Подготовить документ</b><small>Открыть карточку</small></li><li class="mx-n mx-q"><em>06</em><b>Отследить задачу</b><small>Вернуться к списку</small></li><li class="mx-n mx-end"><em>07</em><b>Открыть претензию</b></li></ol></div></figure>
 </section>
 
 <section class="cs-sec" id="s6">
