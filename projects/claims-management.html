@@ -241,6 +241,13 @@ html body .case-m span{line-height:var(--leading-copy)}
 <style id="legal-section-headings">
 html body .cs-side h2.legal-section-title{color:#ba9cff;margin-top:0}
 </style>
+<style id="claims-before-after">
+#s2 .research-before-after{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;width:100%;min-width:0}
+#s2 .research-note-placeholder{aspect-ratio:16/9;background:#656565;border-radius:20px;display:grid;place-items:center;padding:16px;text-align:center;color:#ff3030;font-size:clamp(16px,2vw,24px);font-weight:700}
+#s2 .problem-continuation{grid-column:2;min-width:0}
+@media(max-width:1100px){#s2 .problem-continuation{grid-column:1/-1}}
+@media(max-width:700px){#s2 .research-before-after{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 <nav class="dock" aria-label="Навигация">
@@ -307,7 +314,9 @@ html body .cs-side h2.legal-section-title{color:#ba9cff;margin-top:0}
   <div class="cs-body">
     <h3 class="problem-intro">Рост операционной нагрузки без соответствующей оптимизации процессов</h3>
     <p>До появления концепции продукта претензионная работа осуществлялась с использованием нескольких независимых инструментов</p>
-    <figure class="problem-figure"><figcaption>AS-IS</figcaption><div class="claims-placeholder" style="aspect-ratio:16/9" role="img" aria-label="Заглушка схемы AS-IS"></div></figure>
+    </div>
+  <div class="research-before-after"><div class="research-note-placeholder"><span>До (Excel / папки / скриншоты папок)</span></div><div class="research-note-placeholder"><span>После (что стало после)</span></div></div>
+  <div class="cs-body problem-continuation">
     <h3>Основные проблемные точки</h3>
     <div class="problem-table"><table><thead><tr><th scope="col">Проблема</th><th scope="col">Влияние на&nbsp;бизнес</th></tr></thead><tbody><tr><th scope="row">Неполные заявки от менеджеров</th><td>Дополнительные коммуникационные издержки</td></tr><tr><th scope="row">Разрозненное хранение документов</th><td>Увеличение времени обработки</td></tr><tr><th scope="row">Ручное заполнение шаблонов</th><td>Риск ошибок в юридических документах</td></tr><tr><th scope="row">Отсутствие единой библиотеки</th><td>Недостаточная стандартизация</td></tr><tr><th scope="row">Ручной контроль сроков</th><td>Дополнительная операционная нагрузка</td></tr><tr><th scope="row">Бумажная корреспонденция</th><td>Финансовые и временные затраты</td></tr><tr><th scope="row">Отсутствие прозрачных статусов</th><td>Повторные запросы между подразделениями</td></tr></tbody></table></div>
     <h3>Baseline — исходные показатели</h3>
