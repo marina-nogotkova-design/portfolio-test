@@ -208,7 +208,7 @@ html body .cs-side h2.legal-section-title{color:#ba9cff;margin-top:0}
 .personal-placeholder-note{position:absolute;inset:0;display:grid;place-items:center;color:#ff3030;font-size:clamp(20px,3vw,32px);font-weight:700;pointer-events:none}
 </style>
 <style id="research-before-after">
-#context .research-before-after{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+#context .research-before-after{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr);gap:24px;width:100%;min-width:0}
 #context .research-note-placeholder{aspect-ratio:16/9;background:#656565;border-radius:20px;display:grid;place-items:center;padding:16px;text-align:center;color:#ff3030;font-size:clamp(16px,2vw,24px);font-weight:700}
 @media(max-width:700px){#context .research-before-after{grid-template-columns:1fr}}
 </style>
@@ -250,19 +250,14 @@ html body .cs-side h2.legal-section-title{color:#ba9cff;margin-top:0}
     <h3>Анализ текущего процесса (As-Is)</h3>
     <h4>Текущий пользовательский сценарий</h4>
     <ol><li><strong>Получение задачи:</strong> задача поступает из внутреннего ПО или по электронной почте</li><li><strong>Поиск документов:</strong> юрист ищет папку с материалами, в 1С открывает договор и приложения, восстанавливает историю претензионной работы</li><li><strong>Подготовка и подача иска:</strong> собирает необходимые документы и информацию, составляет иск, передает задачу на отправку сторонам, ждет и отслеживает сроки самостоятельно, дополнительно собирает документы и направляет их в суд.</li><li><strong>Контроль движения дела:</strong> самостоятельно проверяет сайт суда, фиксирует даты и обновляет информацию, выполняет поручения и самостоятельно отслеживает дальнейшее движение и сбор документов</li><li><strong>Организация работы:</strong> дублирует информацию в собственной таблице учета дел и таблицах, календаре и заметках</li><li><strong>Передача дел:</strong> отправляет коллеге ссылки на папки и номер дела, описывает задачу в письме</li></ol>
-    <div class="research-before-after"><div class="research-note-placeholder"><span>До (Excel / папки / скриншоты папок)</span></div><div class="research-note-placeholder"><span>После (что стало после)</span></div></div>
   </div>
+  <div class="research-before-after"><div class="research-note-placeholder"><span>До (Excel / папки / скриншоты папок)</span></div><div class="research-note-placeholder"><span>После (что стало после)</span></div></div>
 </section>
 
 <section class="cs-sec" id="audit">
   <div class="cs-side"><h2 class="legal-section-title">02.&nbsp;Проблемы</h2></div>
   <div class="cs-body">
-    <h3>Продуктовая проблема</h3>
-    <p>У юридического отдела отсутствует единый инструмент управления судебными делами. Информация распределена между разными источниками, а организация работы зависит от индивидуальных привычек каждого юриста. В результате значительная часть рабочего времени уходит на административные действия вместо непосредственной юридической работы</p>
-    <h3>Уровни продуктовой проблемы:</h3>
-    <p><strong>Операционный уровень:</strong> поиск документов, проверка актуальности информации и ручное ведение сроков увеличивают время работы с каждым делом</p>
-    <p><strong>Командный уровень:</strong> передача дел не стандартизирована. Сотрудники теряют контекст, повторно ищут информацию и могут дублировать работу</p>
-    <p><strong>Управленческий уровень:</strong> руководитель не имеет единого представления о количестве дел, их статусах и распределении нагрузки</p>
+    <p>Юрист искал документы по&nbsp;делу в&nbsp;4+ источниках, а&nbsp;при&nbsp;передаче дела коллеге терялся контекст и&nbsp;был риск пропустить срок</p>
     <h3>Исходные показатели</h3>
     <p>На основе интервью и собственных подсчетов выявлены средние показатели временных затрат</p>
     <div class="problem-table"><table><thead><tr><th scope="col">Операция</th><th scope="col">Исходная оценка</th></tr></thead><tbody><tr><td>Ознакомление с одним делом</td><td>~20 минут</td></tr><tr><td>Передача одного дела</td><td>10–15 минут</td></tr><tr><td>Подготовка еженедельной отчётности руководителем</td><td>~1 час</td></tr><tr><td>Количество дел у одного юриста</td><td>50–150</td></tr></tbody></table></div>
