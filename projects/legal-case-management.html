@@ -217,11 +217,10 @@ html body .cs-side h2.legal-section-title{color:#ba9cff;margin-top:0}
 #audit > .legal-full-width-figure img{display:block;width:100%;height:auto;aspect-ratio:1440/800}
 </style>
 <style id="system-wide-schema">
-#logic .cs-body{display:contents}
-#logic .system-grid{display:contents}
-#logic .system-card{grid-column:2}
-#logic .system-wide-schema{grid-column:1/-1;width:100%;max-width:none;min-height:0;height:auto;aspect-ratio:1440/800;background:#656565;display:grid;place-items:center;color:#ff3030;font-size:clamp(20px,3vw,32px);font-weight:700;border-radius:20px;margin:0}
-@media(max-width:760px){#logic .system-card{grid-column:1/-1}}
+#logic .system-grid{align-items:stretch}
+#logic .system-card{display:flex;flex-direction:column;align-self:stretch;background:var(--shell)}
+#logic .system-card:first-child .system-wide-schema{flex:1 0 auto;min-height:180px;aspect-ratio:auto;width:100%;display:grid;place-items:center;color:#ff3030;font-size:clamp(20px,3vw,32px);font-weight:700}
+@media(max-width:760px){#logic .system-card:first-child .system-wide-schema{flex:none;aspect-ratio:16/9}}
 </style>
 </head>
 <body>
@@ -353,8 +352,8 @@ html body .cs-side h2.legal-section-title{color:#ba9cff;margin-top:0}
       <article class="system-card">
         <h3>Единая модель данных</h3>
         <p>Центральным объектом системы становится судебное дело. Каждое дело имеет собственную карточку, ответственного и историю действий. Это позволяет стандартизировать работу сотрудников и обеспечить единый формат хранения информации</p>
-        </article>
-      <div class="system-placeholder system-wide-schema" role="img" aria-label="Заглушка схемы модели данных"><span>Схема</span></div>
+        <div class="system-placeholder system-wide-schema" role="img" aria-label="Заглушка схемы модели данных"><span>Схема</span></div>
+      </article>
       <article class="system-card">
         <h3>Ролевая модель</h3>
         <p>Предусмотрены две основные роли:</p>
