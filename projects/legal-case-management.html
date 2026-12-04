@@ -216,6 +216,13 @@ html body .cs-side h2.legal-section-title{color:#ba9cff;margin-top:0}
 #audit > .legal-full-width-figure{grid-column:1/-1;display:block;width:100%;max-width:none;margin:0}
 #audit > .legal-full-width-figure img{display:block;width:100%;height:auto;aspect-ratio:1440/800}
 </style>
+<style id="system-wide-schema">
+#logic .cs-body{display:contents}
+#logic .system-grid{display:contents}
+#logic .system-card{grid-column:2}
+#logic .system-wide-schema{grid-column:1/-1;width:100%;max-width:none;min-height:0;height:auto;aspect-ratio:1440/800;background:#656565;display:grid;place-items:center;color:#ff3030;font-size:clamp(20px,3vw,32px);font-weight:700;border-radius:20px;margin:0}
+@media(max-width:760px){#logic .system-card{grid-column:1/-1}}
+</style>
 </head>
 <body>
 <nav class="dock" aria-label="Навигация">
@@ -308,7 +315,6 @@ html body .cs-side h2.legal-section-title{color:#ba9cff;margin-top:0}
 <section class="cs-sec" id="options">
   <div class="cs-side"><h2 class="legal-section-title">05.&nbsp;User Flow</h2></div>
   <div class="cs-body">
-    <p>На основании исследования выделила два приоритетных сценария, которые непосредственно влияют на ежедневную работу юриста</p>
     <div class="flow-scenarios">
       <article class="flow-scenario">
         <h3>Сценарий 1. Создание и ведение судебного дела</h3>
@@ -329,7 +335,6 @@ html body .cs-side h2.legal-section-title{color:#ba9cff;margin-top:0}
 <section class="cs-sec" id="hypotheses">
   <div class="cs-side"><h2 class="legal-section-title">06.&nbsp;UX/UI решения</h2></div>
   <div class="cs-body">
-    <p>При проектировании интерфейса основной акцент сделала на информационной архитектуре и скорости выполнения повседневных задач</p>
     <div class="ux-solutions">
       <article class="ux-solution"><h3>6.1&nbsp;Единая карточка судебного дела</h3><p>Карточка становится центральной точкой работы юриста. Я разделила информацию на логические группы:</p><div class="ux-table"><table><thead><tr><th scope="col">Блок</th><th scope="col">Содержание</th></tr></thead><tbody><tr><th scope="row">Идентификация</th><td>Номер дела, суд, стороны, категория спора</td></tr><tr><th scope="row">Финансы</th><td>Сумма требований, основной долг, неустойка, госпошлина</td></tr><tr><th scope="row">Процесс</th><td>Стадия, инстанция, текущий статус</td></tr><tr><th scope="row">Ответственность</th><td>Текущий юрист</td></tr><tr><th scope="row">Сроки</th><td>Судебные заседания, задачи, календарь</td></tr><tr><th scope="row">Документы</th><td>Вложения, договоры, процессуальные документы</td></tr><tr><th scope="row">История</th><td>Движение дела и изменения</td></tr><tr><th scope="row">Коммуникация</th><td>Комментарии и пометки</td></tr></tbody></table></div><p><strong>UX-решение:</strong> объединить ключевую информацию в одной карточке, чтобы юрист мог быстро оценить состояние дела без переходов между разными папками и таблицами</p><p>Дополнительно предусмотрены действия:</p><ul><li>передать дело</li><li>обновить статус</li><li>зафиксировать результат рассмотрения</li><li>добавить комментарий</li><li>выгрузить или распечатать информацию</li></ul><div class="ux-placeholder" role="img" aria-label="Заглушка: Единая карточка судебного дела"></div></article>
       <article class="ux-solution"><h3>6.2&nbsp;Передача дела между юристами</h3><p>Вместо передачи ссылок через электронную почту предусмотрен отдельный сценарий внутри карточки</p><p><strong>Ключевые решения:</strong></p><ul><li>выбор нового ответственного из списка сотрудников</li><li>возможность добавить комментарий</li><li>подтверждение передачи новым юристом</li><li>автоматическое изменение ответственного после принятия</li><li>сохранение истории предыдущих ответственных</li></ul><div class="ux-placeholder" role="img" aria-label="Заглушка: Передача дела между юристами"></div></article>
@@ -344,13 +349,12 @@ html body .cs-side h2.legal-section-title{color:#ba9cff;margin-top:0}
 <section class="cs-sec" id="logic">
   <div class="cs-side"><h2 class="legal-section-title">07.&nbsp;Системный подход</h2></div>
   <div class="cs-body">
-    <p>Важно было в интерфейсе создать единую структуру управления судебными делами</p>
     <div class="system-grid">
       <article class="system-card">
         <h3>Единая модель данных</h3>
         <p>Центральным объектом системы становится судебное дело. Каждое дело имеет собственную карточку, ответственного и историю действий. Это позволяет стандартизировать работу сотрудников и обеспечить единый формат хранения информации</p>
-        <div class="system-placeholder" role="img" aria-label="Заглушка схемы модели данных"></div>
-      </article>
+        </article>
+      <div class="system-placeholder system-wide-schema" role="img" aria-label="Заглушка схемы модели данных"><span>Схема</span></div>
       <article class="system-card">
         <h3>Ролевая модель</h3>
         <p>Предусмотрены две основные роли:</p>
