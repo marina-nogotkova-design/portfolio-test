@@ -207,6 +207,11 @@ html body .cs-side h2.legal-section-title{color:#ba9cff;margin-top:0}
 .cs-hero .cs-fig:has(>.personal-placeholder-note){position:relative}
 .personal-placeholder-note{position:absolute;inset:0;display:grid;place-items:center;color:#ff3030;font-size:clamp(20px,3vw,32px);font-weight:700;pointer-events:none}
 </style>
+<style id="research-before-after">
+#context .research-before-after{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+#context .research-note-placeholder{aspect-ratio:16/9;background:#656565;border-radius:20px;display:grid;place-items:center;padding:16px;text-align:center;color:#ff3030;font-size:clamp(16px,2vw,24px);font-weight:700}
+@media(max-width:700px){#context .research-before-after{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 <nav class="dock" aria-label="Навигация">
@@ -235,7 +240,7 @@ html body .cs-side h2.legal-section-title{color:#ba9cff;margin-top:0}
 <section class="cs-sec" id="context">
   <div class="cs-side"><h2 class="legal-section-title">01.&nbsp;Исследование</h2></div>
   <div class="cs-body">
-    <p>До проектирования я сама работала юристом в лизинговой компании и вела судебные дела, поэтому проблема была знакома мне не только со стороны пользователей, но и из собственного практического опыта. Я инициировала проект, чтобы исследовать возможность создания единого инструмента для управления судебными делами</p>
+    <p>Опираясь на&nbsp;собственный опыт ведения судебных дел в&nbsp;лизинговой компании, я&nbsp;инициировала проект по&nbsp;созданию единого инструмента для&nbsp;управления судебной работой</p>
     <h3>Исследование пользователей</h3>
     <p>Провела анкетирование и интервью с пятью юристами отдела исходящих исков. Респонденты имели разный профессиональный опыт и работали с несколькими категориями лизинговых споров:</p>
     <ul><li>взыскание задолженности и неустойки</li><li>взыскание сальдо по договорам лизинга</li><li>изъятие имущества</li></ul>
@@ -245,6 +250,7 @@ html body .cs-side h2.legal-section-title{color:#ba9cff;margin-top:0}
     <h3>Анализ текущего процесса (As-Is)</h3>
     <h4>Текущий пользовательский сценарий</h4>
     <ol><li><strong>Получение задачи:</strong> задача поступает из внутреннего ПО или по электронной почте</li><li><strong>Поиск документов:</strong> юрист ищет папку с материалами, в 1С открывает договор и приложения, восстанавливает историю претензионной работы</li><li><strong>Подготовка и подача иска:</strong> собирает необходимые документы и информацию, составляет иск, передает задачу на отправку сторонам, ждет и отслеживает сроки самостоятельно, дополнительно собирает документы и направляет их в суд.</li><li><strong>Контроль движения дела:</strong> самостоятельно проверяет сайт суда, фиксирует даты и обновляет информацию, выполняет поручения и самостоятельно отслеживает дальнейшее движение и сбор документов</li><li><strong>Организация работы:</strong> дублирует информацию в собственной таблице учета дел и таблицах, календаре и заметках</li><li><strong>Передача дел:</strong> отправляет коллеге ссылки на папки и номер дела, описывает задачу в письме</li></ol>
+    <div class="research-before-after"><div class="research-note-placeholder"><span>До (Excel / папки / скриншоты папок)</span></div><div class="research-note-placeholder"><span>После (что стало после)</span></div></div>
   </div>
 </section>
 
