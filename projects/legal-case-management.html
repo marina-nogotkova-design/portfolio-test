@@ -222,6 +222,12 @@ html body .cs-side h2.legal-section-title{color:#ba9cff;margin-top:0}
 #logic .system-card:first-child .system-wide-schema{flex:1 0 auto;min-height:180px;aspect-ratio:auto;width:100%;display:grid;place-items:center;color:#ff3030;font-size:clamp(20px,3vw,32px);font-weight:700}
 @media(max-width:760px){#logic .system-card:first-child .system-wide-schema{flex:none;aspect-ratio:16/9}}
 </style>
+<style id="flow-full-width">
+#options > .cs-body,#options .flow-scenarios{display:contents}
+#options .flow-scenario{grid-column:2;min-width:0}
+#options .flow-placeholder{grid-column:1/-1;width:100%;max-width:none;aspect-ratio:1440/800;margin:0;display:grid;place-items:center;color:#ff3030;font-size:clamp(20px,3vw,32px);font-weight:700}
+@media(max-width:760px){#options .flow-scenario{grid-column:1/-1}}
+</style>
 </head>
 <body>
 <nav class="dock" aria-label="Навигация">
@@ -319,14 +325,14 @@ html body .cs-side h2.legal-section-title{color:#ba9cff;margin-top:0}
         <h3>Сценарий 1. Создание и ведение судебного дела</h3>
         <p><strong>Цель:</strong> создать структурированную запись о деле и обеспечить быстрый доступ ко всей информации по нему</p>
         <p>В результате юрист получает единое пространство для работы с делом, вместо самостоятельного сбора информации из нескольких источников</p>
-        <div class="flow-placeholder" role="img" aria-label="Заглушка схемы создания и ведения судебного дела"></div>
-      </article>
+        </article>
+      <div class="flow-placeholder" role="img" aria-label="Заглушка схемы создания и ведения судебного дела"><span>Схема</span></div>
       <article class="flow-scenario">
         <h3>Сценарий 2. Передача судебного дела</h3>
         <p><strong>Цель:</strong> передать дело коллеге без потери информации и истории работы</p>
         <p>Предварительное согласование передачи с руководителем остаётся вне системы. Продукт отвечает за фиксацию самого процесса передачи и подтверждение принятия дела</p>
-        <div class="flow-placeholder" role="img" aria-label="Заглушка схемы передачи судебного дела"></div>
-      </article>
+        </article>
+      <div class="flow-placeholder" role="img" aria-label="Заглушка схемы передачи судебного дела"><span>Схема</span></div>
     </div>
   </div>
 </section>
@@ -352,7 +358,7 @@ html body .cs-side h2.legal-section-title{color:#ba9cff;margin-top:0}
       <article class="system-card">
         <h3>Единая модель данных</h3>
         <p>Центральным объектом системы становится судебное дело. Каждое дело имеет собственную карточку, ответственного и историю действий. Это позволяет стандартизировать работу сотрудников и обеспечить единый формат хранения информации</p>
-        <div class="system-placeholder system-wide-schema" role="img" aria-label="Заглушка схемы модели данных"><span>Схема</span></div>
+        <div class="system-placeholder system-wide-schema" role="img" aria-label="Заглушка схемы модели данных"></div>
       </article>
       <article class="system-card">
         <h3>Ролевая модель</h3>
@@ -380,9 +386,9 @@ html body .cs-side h2.legal-section-title{color:#ba9cff;margin-top:0}
   <div class="cs-side"><h2 class="legal-section-title">08.&nbsp;Команда</h2></div>
   <div class="cs-body">
     <p>Отвечала за:</p>
-    <ul><li>исследование пользователей</li><li>анализ текущих процессов</li><li>формирование персон и User Stories</li><li>User Story Mapping</li><li>определение состава MVP</li><li>проектирование пользовательских сценариев</li><li>разработку информационной архитектуры</li><li>Wireframes и UI-дизайн</li><li>подготовку макетов к передаче в разработку</li></ul>
+    <ul><li>исследование пользователей</li><li>анализ текущих процессов</li><li>формирование персон и User Stories</li><li>определение состава MVP</li><li>проектирование пользовательских сценариев</li><li>разработку информационной архитектуры</li><li>Wireframes и UI-дизайн</li><li>подготовку макетов к передаче в разработку</li></ul>
     <h3>Взаимодействие с пользователями</h3>
-    <p>В процессе исследования взаимодействовала с пятью юристами — представителями целевой аудитории. Полученные данные использовала для определения приоритетных пользовательских задач и формирования структуры продукта.</p>
+    <p>В процессе исследования взаимодействовала с пятью юристами — представителями целевой аудитории. Полученные данные использовала для определения приоритетных пользовательских задач и формирования структуры продукта</p>
     <h3>Подготовка к разработке</h3>
     <p>В рамках проектирования предусмотрена подготовка:</p>
     <ul><li>макетов экранов в Figma</li><li>UI-kit и библиотеки компонентов</li><li>состояний интерфейса</li><li>описаний пользовательских сценариев</li><li>спецификаций взаимодействий</li><li>сценариев ошибок и недоступности интеграций</li></ul>
