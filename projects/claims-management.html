@@ -232,6 +232,12 @@ html body .marina-project-result span{line-height:var(--leading-copy)}
 html body .case-m span{line-height:var(--leading-copy)}
 @media(max-width:760px){:root{--space-paragraph:12px;--space-related:12px;--space-component:20px;--space-topic:32px;--space-list:8px}}
 </style>
+<style id="discovery-conclusion-type">
+#s1 .discovery-conclusion{font-size:18px}
+#s1 .discovery-conclusion > i,#s1 .discovery-conclusion > p{font-size:inherit}
+#s1 .discovery-conclusion > p{font-weight:400}
+@media(max-width:760px){#s1 .discovery-conclusion{font-size:16px}}
+</style>
 </head>
 <body>
 <nav class="dock" aria-label="Навигация">
@@ -245,7 +251,6 @@ html body .case-m span{line-height:var(--leading-copy)}
   <h1>Legal Claims — система управления претензионной работой</h1>
   <p class="cs-lead">Автоматизация досудебной претензионной работы юридического отдела розничной компании. Единое рабочее пространство для обработки заявок, формирования юридических документов и контроля исполнения</p>
   <dl class="cs-meta"><div><dt>Компания</dt><dd>ООО «Килобайт»</dd></div><div><dt>Ниша</dt><dd>LegalTech, внутренний сервис</dd></div><div><dt>Роль</dt><dd>UX/UI Designer</dd></div></dl>
-  <p class="ya-status">Вся претензионная работа юристов в одной карточке со статусами и контролем</p>
   <ul class="cs-metrics ya-metrics">
     <li><b>2 клика</b><span>получение документов по претензии<br>вместо 4 запросов в отделы</span></li>
     <li><b>3 минуты</b><span>сбор и комплектация документов<br>вместо 10 минут</span></li>
@@ -280,8 +285,7 @@ html body .case-m span{line-height:var(--leading-copy)}
 <section class="cs-sec" id="s1">
   <div class="cs-side"><p class="cs-label">01. Discovery</p><h2>Discovery</h2></div>
   <div class="cs-body">
-    <p>Претензионная работа с контрагентами первоначально была распределена между коммерческим и юридическим подразделениями</p>
-    <p>Подготовка претензий менеджерами не обеспечивала необходимой эффективности досудебного урегулирования. Для повышения качества юридических документов весь процесс подготовки претензий передали юридическому отделу. Это увеличило операционную нагрузку на юристов, при этом существующая инфраструктура не была адаптирована к новому объёму задач</p>
+    <p>Претензионная работа была распределена между&nbsp;коммерческим и&nbsp;юридическим подразделениями, что не&nbsp;обеспечивало необходимой эффективности досудебного урегулирования. Передача всего функционала и&nbsp;процесса юристам увеличила операционную нагрузку, а&nbsp;существующая инфраструктура не&nbsp;была адаптирована к&nbsp;новому объёму задач</p>
     <h3>Масштаб</h3>
     <div class="discovery-metrics"><article><strong>8</strong><p>Юристов претензионного отдела</p></article><article><strong>10–15</strong><p>Типовых претензий на юриста в загруженный день</p></article><article><strong>70–80 ₽</strong><p>Стоимость одного почтового отправления</p></article><article><strong>70–80%</strong><p>Споров урегулировались добровольно</p></article></div>
     <h3>Моя роль</h3>
@@ -291,7 +295,7 @@ html body .case-m span{line-height:var(--leading-copy)}
     <div class="discovery-table"><table><thead><tr><th scope="col">Метод</th><th scope="col">Цель</th></tr></thead><tbody><tr><th scope="row">Domain Expertise</th><td>Изучение юридических требований и предметной области</td></tr><tr><th scope="row">Contextual Observation</th><td>Наблюдение за рабочими процессами коллег</td></tr><tr><th scope="row">User Interviews</th><td>Интервью с 2 юристами для проверки выявленных проблем</td></tr><tr><th scope="row">Stakeholder Interview</th><td>Изучение процесса распределения задач с заместителем руководителя</td></tr><tr><th scope="row">Process Mapping</th><td>Анализ существующего процесса AS-IS</td></tr><tr><th scope="row">Quantitative Estimation</th><td>Оценка временных и операционных затрат</td></tr><tr><th scope="row">Usability Testing</th><td>Предварительная проверка ключевого сценария</td></tr></tbody></table></div>
     <h3>Ключевые инсайты</h3>
     <div class="discovery-insights"><article><h4><span>01.</span> Основная нагрузка приходится на повторяющиеся операции</h4><p>Значительную часть работы составляют типовые претензии, не требующие сложного правового анализа</p></article><article><h4><span>02.</span> Проблема заключается не в поиске шаблона, а в его адаптации</h4><p>Юристы вручную заменяют реквизиты, даты, договорные условия и суммы требований</p></article><article><h4><span>03.</span> Фрагментация информации увеличивает время обработки</h4><p>Документы, переписка, договоры и шаблоны находятся в разных системах и папках</p></article><article><h4><span>04.</span> Ручной перенос данных создаёт юридические риски</h4><p>Повторное заполнение однотипных документов повышает вероятность опечаток и ошибок</p></article><article><h4><span>05.</span> Пользователи уже самостоятельно оптимизируют процессы</h4><p>Юристы используют электронную почту для сокращения расходов компании, но существующий процесс отправки требует дополнительных ручных действий</p></article></div>
-    <aside class="cs-call"><i>Вывод</i><p><strong>Автоматизировать операции, а не профессиональные решения.</strong> Юристам необходим инструмент, который сокращает рутинную работу, сохраняя самостоятельность в принятии юридически значимых решений</p></aside>
+    <aside class="cs-call discovery-conclusion"><i>Вывод</i><p>Автоматизировать операции через инструмент, который сокращает рутинную работу, сохраняя самостоятельность в&nbsp;принятии юридически значимых решений</p></aside>
   </div>
 </section>
 
