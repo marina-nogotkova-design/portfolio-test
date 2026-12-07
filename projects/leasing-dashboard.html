@@ -93,6 +93,7 @@ html body .case-m span{line-height:var(--leading-copy)}
 .case-material-phone > .case-image-placeholder{width:calc(100% - 2 * clamp(20px, 3vw, 36px));max-width:280px;margin:clamp(20px, 3vw, 36px) auto;border-radius:12px}
 .case-detail-viewport > .case-image-placeholder{width:100%;height:100%;aspect-ratio:auto!important}
 </style>
+<style id="legal-section-headings">html body .cs-side h2.legal-section-title{color:#ba9cff;margin-top:0}</style>
 </head>
 <body>
 <nav class="dock" aria-label="Навигация">
@@ -105,24 +106,30 @@ html body .case-m span{line-height:var(--leading-copy)}
 <header class="cs-hero">
   <h1>Leasing — мобильное приложение для&nbsp;лизингополучателей</h1>
   <p class="cs-lead">Мобильное приложение для&nbsp;самостоятельного управления финансовыми обязательствами по&nbsp;договорам лизинга. Позволяет предпринимателям контролировать начисления, совершать платежи и&nbsp;отслеживать их поступление без&nbsp;отрыва от&nbsp;операционной деятельности</p>
-  <p class="cs-lead"><strong></strong>Мой вклад — исследование задачи, проектирование сценариев и подготовка прототипа</p>
   <dl class="cs-meta"><div><dt>Платформа</dt><dd>Mobile App</dd></div><div><dt>Ниша</dt><dd>FinTech / Leasing / B2B</dd></div><div><dt>Роль</dt><dd>UX/UI Designer</dd></div></dl>
-  <p class="kino-status"><strong></strong>На UX-тесте с 3 участниками 2 из 3 нашли сумму и дату ближайшего платежа быстрее чем за 30 секунд. Акт сверки и счёт доступны в два клика</p>
   <div class="cs-fig"><div class="case-image-placeholder" style="aspect-ratio:1512 / 982" aria-hidden="true"></div></div>
 </header>
 
-<nav class="cs-nav" aria-label="Разделы кейса"><a href="#s1">Контекст</a><a href="#s2">Аудит</a><a href="#s2b">Исследование</a><a href="#s3">Проблема</a><a href="#s4">Гипотезы</a><a href="#s5">Подход</a><a href="#s6">Логика</a><a href="#s7">Решение</a><a href="#s8">Состояния</a><a href="#s9">Результаты</a></nav>
+<nav class="cs-nav" aria-label="Разделы кейса"><a href="#s1">01.&nbsp;Исследование</a><a href="#s2">02.&nbsp;Продуктовая проблема</a><a href="#s3">03.&nbsp;JTBD</a><a href="#s4">04.&nbsp;Продуктовая стратегия</a><a href="#s5">05.&nbsp;User Flow</a><a href="#s6">06.&nbsp;UX/UI-решения</a><a href="#s7">07.&nbsp;Системный подход</a><a href="#s8">08.&nbsp;Работа с командой</a><a href="#s9">09.&nbsp;Результаты</a></nav>
 
 <section class="cs-sec" id="s1">
-  <div class="cs-side"><p class="cs-label">01 · С чего началась задача</p><h2>С чего началась задача</h2></div>
+  <div class="cs-side"><h2 class="legal-section-title">01.&nbsp;Исследование</h2></div>
   <div class="cs-body">
     <p>Спроектировала кабинет клиента лизинга: ближайший платёж, статус договора, график, историю оплаты, документы и досрочный выкуп</p>
     <ul class="cs-cards"><li><b>Проверить ближайший платёж</b><span>Ближайший платёж</span></li><li><b>Открыть график платежей</b><span>Статус договора</span></li></ul>
+  <div class="mx-method"><div class="mx-method-n"><b>&lt;30 сек</b><span>Ближайший платёж</span></div><div class="mx-method-seg"><i>Задача</i><ul><li>Проверить ближайший платёж</li><li>Открыть график платежей</li><li>Получить счёт и акт</li></ul></div></div>
+    <h3>Что нужно было выяснить</h3>
+    <ul class="mx-asks"><li><em>Статус договора</em>Проверить историю оплаты</li><li><em>График платежей</em>Посмотреть статус договора</li><li><em>История оплаты</em>Запросить досрочный выкуп</li></ul>
+    <h3>Где возникали затруднения</h3>
+    <ul class="mx-dots"><li><span class="mx-dots-d"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span><b>2 клика</b><p>Как юрист лизинговой компании разобрала типовые обращения клиентов и причины просрочек</p></li><li><span class="mx-dots-d"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span><b>3</b><p>Провела 3 интервью с клиентами и собрала CJM от заключения договора до выкупа</p></li><li><span class="mx-dots-d"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span><b>В кабинете</b><p>Сфокусировалась на вопросах, из-за которых клиенту приходилось обращаться к менеджеру</p></li><li><span class="mx-dots-d"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><b>&lt;30 сек</b><p>Включила в сценарий сумму, дату платежа, остаток долга и получение документов</p></li></ul>
+    <h3>Путь пользователя</h3>
+    <ul class="cs-cards cs-3"><li><b>Проверить ближайший платёж</b><span>Документы</span></li><li><b>Открыть график платежей</b><span>Досрочный выкуп</span></li><li><b>Получить счёт и акт</b><span>Проверить ближайший платёж</span></li></ul>
+    <aside class="cs-call"><i>Сценарий</i><p>Клиент не находил график платежей, остаток долга и документы, обращался к менеджеру по каждому вопросу и узнавал о просрочке после начисления неустойки</p></aside>
   </div>
 </section>
 
 <section class="cs-sec" id="s2">
-  <div class="cs-side"><p class="cs-label">02 · Что мешало пользователю</p><h2>Что мешало пользователю</h2></div>
+  <div class="cs-side"><h2 class="legal-section-title">02.&nbsp;Продуктовая проблема</h2></div>
   <div class="cs-body">
     <p>Как юрист лизинговой компании разобрала типовые обращения клиентов и причины просрочек</p>
     <aside class="cs-call"><i>Задача</i><p>Провела 3 интервью с клиентами и собрала CJM от заключения договора до выкупа</p></aside>
@@ -134,22 +141,10 @@ html body .case-m span{line-height:var(--leading-copy)}
   <div class="kino-flow"><h3>Статус договора</h3><div class="kino-shots"><figure class="mx-slot" data-slot="kino-before-recs"><span>Макет для раздела «Ближайший платёж»</span></figure><figure class="mx-slot" data-slot="kino-before-search"><span>Макет для раздела «Статус договора»</span></figure><figure class="mx-slot" data-slot="kino-before-card"><span>Макет для раздела «График платежей»</span></figure></div></div>
 </section>
 
-<section class="cs-sec" id="s2b">
-  <div class="cs-side"><p class="cs-label">03 · Как изучила задачу</p><h2>Как изучила задачу</h2></div>
-  <div class="cs-body">
-    <div class="mx-method"><div class="mx-method-n"><b>&lt;30 сек</b><span>Ближайший платёж</span></div><div class="mx-method-seg"><i>Задача</i><ul><li>Проверить ближайший платёж</li><li>Открыть график платежей</li><li>Получить счёт и акт</li></ul></div></div>
-    <h3>Что нужно было выяснить</h3>
-    <ul class="mx-asks"><li><em>Статус договора</em>Проверить историю оплаты</li><li><em>График платежей</em>Посмотреть статус договора</li><li><em>История оплаты</em>Запросить досрочный выкуп</li></ul>
-    <h3>Где возникали затруднения</h3>
-    <ul class="mx-dots"><li><span class="mx-dots-d"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span><b>2 клика</b><p>Как юрист лизинговой компании разобрала типовые обращения клиентов и причины просрочек</p></li><li><span class="mx-dots-d"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span><b>3</b><p>Провела 3 интервью с клиентами и собрала CJM от заключения договора до выкупа</p></li><li><span class="mx-dots-d"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span><b>В кабинете</b><p>Сфокусировалась на вопросах, из-за которых клиенту приходилось обращаться к менеджеру</p></li><li><span class="mx-dots-d"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><b>&lt;30 сек</b><p>Включила в сценарий сумму, дату платежа, остаток долга и получение документов</p></li></ul>
-    <h3>Путь пользователя</h3>
-    <ul class="cs-cards cs-3"><li><b>Проверить ближайший платёж</b><span>Документы</span></li><li><b>Открыть график платежей</b><span>Досрочный выкуп</span></li><li><b>Получить счёт и акт</b><span>Проверить ближайший платёж</span></li></ul>
-    <aside class="cs-call"><i>Сценарий</i><p>Клиент не находил график платежей, остаток долга и документы, обращался к менеджеру по каждому вопросу и узнавал о просрочке после начисления неустойки</p></aside>
-  </div>
-</section>
+
 
 <section class="cs-sec" id="s3">
-  <div class="cs-side"><p class="cs-label">04 · Проблема и задача решения</p><h2>Проблема и задача решения</h2></div>
+  <div class="cs-side"><h2 class="legal-section-title">03.&nbsp;JTBD</h2></div>
   <div class="cs-body">
     <p>Клиент не находил график платежей, остаток долга и документы, обращался к менеджеру по каждому вопросу и узнавал о просрочке после начисления неустойки</p>
     <ol class="mx-chain mx-chain-4"><li><i>1</i><p>Спроектировала кабинет клиента лизинга: ближайший платёж, статус договора, график, историю оплаты, документы и досрочный выкуп</p></li><li><i>2</i><p>На главном экране разместила ближайший платёж и статус договора</p></li><li><i>3</i><p>Спроектировала график и историю платежей, напоминания о сроке оплаты</p></li><li class="mx-chain-warn"><i>Задача</i><p>Предусмотрела раздел документов со счётом и актом сверки</p></li></ol>
@@ -157,7 +152,7 @@ html body .case-m span{line-height:var(--leading-copy)}
 </section>
 
 <section class="cs-sec" id="s4">
-  <div class="cs-side"><p class="cs-label">05 · Что проверять в решении</p><h2>Что проверять в решении</h2></div>
+  <div class="cs-side"><h2 class="legal-section-title">04.&nbsp;Продуктовая стратегия</h2></div>
   <div class="cs-body">
     <aside class="cs-call"><i>Задача</i><p>На главном экране разместила ближайший платёж и статус договора</p></aside>
     <h3>Ближайший платёж</h3>
@@ -166,7 +161,7 @@ html body .case-m span{line-height:var(--leading-copy)}
 </section>
 
 <section class="cs-sec" id="s5">
-  <div class="cs-side"><p class="cs-label">06 · Как определила подход</p><h2>Как определила подход</h2></div>
+  <div class="cs-side"><h2 class="legal-section-title">05.&nbsp;User Flow</h2></div>
   <div class="cs-body">
     <h3>Ближайший платёж</h3>
     <dl class="mx-hyp"><div><dt>Ближайший платёж</dt><dd>На главном экране разместила ближайший платёж и статус договора</dd></div><div><dt>Статус договора</dt><dd>Спроектировала график и историю платежей, напоминания о сроке оплаты</dd></div><div><dt>График платежей</dt><dd>Предусмотрела раздел документов со счётом и актом сверки</dd></div></dl>
@@ -181,7 +176,7 @@ html body .case-m span{line-height:var(--leading-copy)}
 </section>
 
 <section class="cs-sec" id="s6">
-  <div class="cs-side"><p class="cs-label">07 · Как связаны данные и действия</p><h2>Как связаны данные и действия</h2></div>
+  <div class="cs-side"><h2 class="legal-section-title">06.&nbsp;UX/UI-решения</h2></div>
   <div class="cs-body">
     <p>На главном экране разместила ближайший платёж и статус договора</p>
     <ul class="cs-cards cs-3"><li><b>Проверить ближайший платёж</b><span>Ближайший платёж</span></li><li><b>Открыть график платежей</b><span>Статус договора</span></li><li><b>Получить счёт и акт</b><span>График платежей</span></li></ul>
@@ -190,7 +185,7 @@ html body .case-m span{line-height:var(--leading-copy)}
 </section>
 
 <section class="cs-sec" id="s7">
-  <div class="cs-side"><p class="cs-label">08 · Сценарии и интерфейс</p><h2>Сценарии и интерфейс</h2></div>
+  <div class="cs-side"><h2 class="legal-section-title">07.&nbsp;Системный подход</h2></div>
   <div class="cs-body">
     <div class="mx-dec"><div class="mx-dec-t"><em>01</em><h4>Проверить ближайший платёж</h4><p>На главном экране разместила ближайший платёж и статус договора</p></div><div class="mx-dec-s"><figure class="case-material case-material-phone"><div class="case-image-placeholder" style="aspect-ratio:390 / 844" aria-hidden="true"></div><figcaption>Иллюстрация сценария: ближайший платёж</figcaption></figure></div></div>
     <div class="mx-dec"><div class="mx-dec-t"><em>02</em><h4>Открыть график платежей</h4><p>Спроектировала график и историю платежей, напоминания о сроке оплаты</p><div class="mx-cmp"><div><i>Задача</i><p>Предусмотрела раздел документов со счётом и актом сверки</p></div><div><i>Сценарий</i><p>Добавила сценарий досрочного выкупа и проверку информации по договору</p></div></div></div><div class="mx-dec-s"><figure class="case-material case-material-phone"><div class="case-image-placeholder" style="aspect-ratio:390 / 844" aria-hidden="true"></div><figcaption>Иллюстрация сценария: статус договора</figcaption></figure></div></div>
@@ -200,7 +195,7 @@ html body .case-m span{line-height:var(--leading-copy)}
 </section>
 
 <section class="cs-sec" id="s8">
-  <div class="cs-side"><p class="cs-label">09 · Состояния и переходы</p><h2>Состояния и переходы</h2></div>
+  <div class="cs-side"><h2 class="legal-section-title">08.&nbsp;Работа с командой</h2></div>
   <div class="cs-body">
     <h3>Проверить ближайший платёж</h3>
     <p>На главном экране разместила ближайший платёж и статус договора</p>
@@ -216,7 +211,7 @@ html body .case-m span{line-height:var(--leading-copy)}
 <div class="case-gallery"><h3>Проверить историю оплаты</h3><div class="case-gallery-grid"><figure class="case-material case-material-phone"><div class="case-image-placeholder" style="aspect-ratio:390 / 844" aria-hidden="true"></div><figcaption>Иллюстрация сценария: история оплаты</figcaption></figure><figure class="case-material case-material-phone"><div class="case-image-placeholder" style="aspect-ratio:390 / 844" aria-hidden="true"></div><figcaption>Иллюстрация сценария: документы</figcaption></figure><figure class="case-material case-material-phone"><div class="case-image-placeholder" style="aspect-ratio:390 / 844" aria-hidden="true"></div><figcaption>Иллюстрация сценария: досрочный выкуп</figcaption></figure></div></div></section>
 
 <section class="cs-sec" id="s9">
-  <div class="cs-side"><p class="cs-label">10 · Результаты работы</p><h2>Результаты работы</h2></div>
+  <div class="cs-side"><h2 class="legal-section-title">09.&nbsp;Результаты</h2></div>
   <div class="cs-body">
     <p>На UX-тесте с 3 участниками 2 из 3 нашли сумму и дату ближайшего платежа быстрее чем за 30 секунд. Акт сверки и счёт доступны в два клика</p>
     <p class="kino-result-note">Результаты получены на UX-тесте с 3 участниками. Показатели промышленного запуска и изменения числа обращений к менеджеру не приведены</p>
