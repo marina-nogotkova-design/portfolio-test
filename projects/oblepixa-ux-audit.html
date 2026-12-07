@@ -107,6 +107,19 @@ html body .case-m span{line-height:var(--leading-copy)}
 @media(max-width:760px){.cs-hero .cs-metrics.legal-cover-metrics{grid-template-columns:1fr}}
 </style><style id="legal-section-headings">
 html body .cs-side h2.legal-section-title{color:#ba9cff;margin-top:0}
+</style><style id="audit-content-layout">
+.audit-placeholder{grid-column:1/-1;width:100%;aspect-ratio:1440/800;background:#656565;border-radius:20px;display:grid;place-items:center;text-align:center;padding:24px;color:#ff3030;font-size:clamp(16px,2.2vw,28px);font-weight:700;box-sizing:border-box}
+.audit-continuation{grid-column:2;min-width:0}
+.audit-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:16px 0}
+.audit-grid.audit-pair{grid-column:1/-1;width:100%;margin:0}.audit-pair .audit-placeholder{grid-column:auto}
+.audit-metrics{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.audit-card{background:var(--shell);border-radius:24px;padding:24px;min-width:0;margin:0 0 16px}
+.audit-grid .audit-card{margin:0}.audit-card h4{font-size:20px;margin:0 0 12px}.audit-metric b{font-size:clamp(24px,3vw,38px);color:#ba9cff;line-height:1.1;letter-spacing:-.04em}.audit-card p{margin:12px 0 0}
+.audit-table{border:1px solid #3d3b4a;border-radius:20px;overflow-x:auto;margin:16px 0}.audit-table table{border-collapse:collapse;width:100%;min-width:420px;font-size:16px;line-height:1.45}.audit-table th,.audit-table td{padding:14px;text-align:left;vertical-align:top;border-bottom:1px solid #3d3b4a}.audit-table th{background:rgba(255,255,255,.05)}.audit-table tr:last-child td{border-bottom:0}
+.cs-body .audit-list{list-style:none;padding:0}.audit-list li{position:relative;padding-left:1.5em}.audit-list li:before{content:"—";position:absolute;left:0}
+.cs-body .audit-conclusion i,.cs-body .audit-conclusion p{font-size:inherit;font-style:normal;font-weight:400}.cs-body .audit-conclusion i{font-weight:600}
+.audit-bars{display:grid;gap:16px;margin:24px 0}.audit-bars div{display:grid;grid-template-columns:1fr auto;gap:8px}.audit-bars i{grid-column:1/-1;display:block;height:12px;border-radius:8px;background:#ba9cff}.audit-bars b{color:#ba9cff}
+@media(max-width:1100px){.audit-continuation{grid-column:1/-1}}@media(max-width:760px){.audit-grid{grid-template-columns:1fr}.audit-placeholder{padding:16px;min-height:140px}.audit-card{padding:20px}.audit-table table{font-size:14px}}
 </style></head>
 <body>
 <nav class="dock" aria-label="Навигация">
@@ -129,97 +142,251 @@ html body .cs-side h2.legal-section-title{color:#ba9cff;margin-top:0}
 
 <nav class="cs-nav" aria-label="Разделы кейса"><a href="#audit1">01.&nbsp;Исследование</a><a href="#audit2">02.&nbsp;Анализ коммерческих данных</a><a href="#audit3">03.&nbsp;Продуктовая проблема</a><a href="#audit4">04.&nbsp;JTBD</a><a href="#audit5">05.&nbsp;UX аудит</a><a href="#audit6">06.&nbsp;Анализ конкурентов</a><a href="#audit7">07.&nbsp;Направления развития продукта</a><a href="#audit8">08.&nbsp;User Flow</a><a href="#audit9">09.&nbsp;UX/UI решения</a><a href="#audit10">10.&nbsp;Команда</a><a href="#audit11">11.&nbsp;Результаты</a></nav>
 
-<section class="cs-sec" id="audit1">
-  <div class="cs-side"><h2 class="legal-section-title">01.&nbsp;Исследование</h2></div>
-  <div class="cs-body">
-    <p>Разобрала продажи по источникам, нашла различия в среднем чеке и спроектировала допродажи в карточке товара и корзине</p>
-    <aside class="cs-call"><i>Задача</i><p>Постоянный покупатель приходит за одним товаром и не видит, какие ещё материалы нужны для творческой работы. Он дозаказывает отдельно или уходит в другой магазин</p></aside>
-  </div>
-</section>
-<section class="cs-sec" id="audit2">
-  <div class="cs-side"><h2 class="legal-section-title">02.&nbsp;Анализ коммерческих данных</h2></div>
-  <div class="cs-body">
-    <p>Разобрала продажи по источникам в Shop-Script за всё время работы магазина</p>
-    <div class="mx-loop"><ol class="cs-flow"><li>Проверить источник заказа</li><li>Сопоставить средний чек</li><li>Выделить точку допродажи</li><li>Подобрать материалы вместе</li><li>Показать набор</li><li>Проверить порог доставки</li></ol></div>
-    <aside class="cs-call"><i>Задача</i><p>Провела UX-аудит каталога, карточки товара и корзины</p></aside>
-  </div>
-  <figure class="mx-board cs-wide"><figcaption class="mx-board-cap"><span>Иллюстрация сценария: источники заказов</span><span class="mx-legend"><i class="l-pain"></i><i class="l-q"></i></span></figcaption><div class="mx-canvas"><ol class="mx-flow" style="--cols:4"><li class="mx-n mx-start"><em>01</em><b>Проверить источник заказа</b></li><li class="mx-n mx-step"><em>02</em><b>Сопоставить средний чек</b></li><li class="mx-n mx-step"><em>03</em><b>Выделить точку допродажи</b></li><li class="mx-n mx-pain"><em>04</em><b>Подобрать материалы вместе</b><small>Проверить данные</small></li><li class="mx-n mx-q"><em>05</em><b>Показать набор</b><small>Продолжить работу</small></li><li class="mx-n mx-step"><em>06</em><b>Проверить порог доставки</b></li><li class="mx-n mx-pain"><em>07</em><b>Проверить источник заказа</b><small>Открыть карточку</small></li><li class="mx-n mx-q"><em>08</em><b>Сопоставить средний чек</b><small>Вернуться к списку</small></li><li class="mx-n mx-step"><em>09</em><b>Выделить точку допродажи</b></li><li class="mx-n mx-step"><em>10</em><b>Подобрать материалы вместе</b></li><li class="mx-n mx-end"><em>11</em><b>Показать набор</b></li></ol></div></figure>
-  <div class="dodo-example"><h3>Источники заказов</h3><div class="dodo-shots"><figure class="mx-slot" data-slot="dodo-before-cart"><span>Макет для раздела «Источники заказов»</span></figure><figure class="mx-slot" data-slot="dodo-before-catalog"><span>Макет для раздела «Средний чек»</span></figure><figure class="mx-slot" data-slot="dodo-before-combo"><span>Макет для раздела «С этим покупают»</span></figure></div></div>
-</section>
-<section class="cs-sec" id="audit3">
-  <div class="cs-side"><h2 class="legal-section-title">03.&nbsp;Продуктовая проблема</h2></div>
-  <div class="cs-body">
-    <h3>Источники заказов</h3>
-    <div class="mx-cmp"><div><i>Задача</i><p>Постоянный покупатель приходит за одним товаром и не видит, какие ещё материалы нужны для творческой работы. Он дозаказывает отдельно или уходит в другой магазин</p></div><div><i>Сценарий</i><p>Разобрала продажи по источникам, нашла различия в среднем чеке и спроектировала допродажи в карточке товара и корзине</p></div></div>
-    <aside class="cs-call"><i>Решение</i><p>Сформулировала гипотезу блока «С этим покупают» в карточке товара</p></aside>
-    <ul class="mx-req"><li><div><i>Проверка</i><p>Предложила наборы материалов для одной творческой задачи</p></div><span class="mx-arr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div class="mx-req-to"><i>Задача</i><p>Спроектировала порог бесплатной доставки в корзине</p></div></li></ul>
-    <h3>Средний чек</h3>
-    <dl class="mx-hyp"><div><dt>Источники заказов</dt><dd>Сформулировала гипотезу блока «С этим покупают» в карточке товара</dd></div><div><dt>Средний чек</dt><dd>Предложила наборы материалов для одной творческой задачи</dd></div><div><dt>С этим покупают</dt><dd>Спроектировала порог бесплатной доставки в корзине</dd></div></dl>
-  </div>
-</section>
-<section class="cs-sec" id="audit4">
-  <div class="cs-side"><h2 class="legal-section-title">04.&nbsp;JTBD</h2></div>
-  <div class="cs-body">
-    <h3>Источники заказов</h3>
-    <ul class="cs-opts cs-3"><li class=""><i>Задача</i><b>Проверить источник заказа</b><span>Источники заказов</span></li><li class=""><i>Сценарий</i><b>Сопоставить средний чек</b><span>Средний чек</span></li><li class="yes"><i>Решение</i><b>Выделить точку допродажи</b><span>С этим покупают</span></li></ul>
-    <h3>Средний чек</h3>
-    <ul class="cs-cards mx-c4 dodo-rules"><li><b>Подобрать материалы вместе</b><span>Наборы материалов</span></li><li><b>Показать набор</b><span>Карточка товара</span></li><li><b>Проверить порог доставки</b><span>Порог бесплатной доставки</span></li><li><b>Проверить источник заказа</b><span>Проверить источник заказа</span></li></ul>
-    <p class="dodo-rule-result">Сформулировала гипотезу блока «С этим покупают» в карточке товара</p>
-    <div class="mx-limit"><div><i>Проверка</i><p>Предложила наборы материалов для одной творческой задачи</p></div><span class="mx-arr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div class="mx-req-to"><i>Задача</i><p>Спроектировала порог бесплатной доставки в корзине</p></div></div>
-    <h3>С этим покупают</h3>
-    <div class="mx-cmp"><div><i>Сценарий</i><p>Подготовила изменения карточки товара и корзины для проверки гипотез</p></div><div><i>Решение</i><p>Разобрала продажи по источникам в Shop-Script за всё время работы магазина</p></div></div>
-    <h3>Наборы материалов</h3>
-    <ol class="mx-chain"><li><i>Проверка</i><b>Сопоставить средний чек</b><p>Провела UX-аудит каталога, карточки товара и корзины</p></li><li><i>Задача</i><b>Выделить точку допродажи</b><p>Сопоставила прямые переходы с поиском и ВКонтакте по доле заказов и среднему чеку</p></li><li class="mx-chain-ok"><i>Сценарий</i><b>Подобрать материалы вместе</b><p>Выделила повторную покупку одного товара как сценарий для проверки допродаж</p></li></ol>
-  </div>
-  <div class="dodo-example"><h3>Карточка товара</h3><div class="dodo-shots dodo-shots-wide"><figure class="mx-slot" data-slot="dodo-option-catalog"><span>Макет для раздела «Источники заказов»</span></figure><figure class="mx-slot" data-slot="dodo-option-item"><span>Макет для раздела «Средний чек»</span></figure></div></div>
-</section>
-<section class="cs-sec" id="audit5">
-  <div class="cs-side"><h2 class="legal-section-title">05.&nbsp;UX аудит</h2></div>
-  <div class="cs-body">
-    <h3>Источники заказов</h3>
-    <ol class="mx-price"><li><i>Задача</i><b>23 600+</b><span>Источники заказов</span></li><li class="d"><i>Сценарий</i><b>85%</b><span>Средний чек</span></li><li class="u"><i>Решение</i><b>850 ₽</b><span>С этим покупают</span></li></ol>
-    <h3>Средний чек</h3>
-    <ul class="cs-cards"><li><b>Проверить источник заказа</b><span>Наборы материалов</span></li><li><b>Сопоставить средний чек</b><span>Карточка товара</span></li></ul>
-    <p>Сформулировала гипотезу блока «С этим покупают» в карточке товара</p>
-  </div>
-  <figure class="mx-board cs-wide"><figcaption class="mx-board-cap"><span>Иллюстрация сценария: источники заказов</span><span class="mx-legend"><i class="l-new"></i><i class="l-q"></i></span></figcaption><div class="mx-canvas"><ol class="mx-flow" style="--cols:4"><li class="mx-n mx-start"><em>01</em><b>Выделить точку допродажи</b></li><li class="mx-n mx-step"><em>02</em><b>Подобрать материалы вместе</b></li><li class="mx-n mx-step"><em>03</em><b>Показать набор</b></li><li class="mx-n mx-new"><em>04</em><b>Проверить порог доставки</b><small>Проверить данные</small></li><li class="mx-n mx-q"><em>05</em><b>Проверить источник заказа</b><small>Продолжить работу</small></li><li class="mx-n mx-new"><em>06</em><b>Сопоставить средний чек</b><small>Открыть карточку</small></li><li class="mx-n mx-q"><em>07</em><b>Выделить точку допродажи</b><small>Вернуться к списку</small></li><li class="mx-n mx-new"><em>08</em><b>Подобрать материалы вместе</b></li><li class="mx-n mx-new"><em>09</em><b>Показать набор</b><small>Проверить данные</small></li><li class="mx-n mx-q"><em>10</em><b>Проверить порог доставки</b><small>Продолжить работу</small></li><li class="mx-n mx-new"><em>11</em><b>Проверить источник заказа</b></li><li class="mx-n mx-end"><em>12</em><b>Сопоставить средний чек</b></li></ol></div></figure>
-  <div class="dodo-example"><h3>С этим покупают</h3><div class="dodo-shots"><figure class="mx-slot" data-slot="dodo-decline-swap"><span>Макет для раздела «Источники заказов»</span></figure><figure class="mx-slot" data-slot="dodo-decline-dessert"><span>Макет для раздела «Средний чек»</span></figure><figure class="mx-slot" data-slot="dodo-with-dessert"><span>Макет для раздела «С этим покупают»</span></figure></div></div>
-</section>
-<section class="cs-sec" id="audit6"><div class="cs-side"><h2 class="legal-section-title">06.&nbsp;Анализ конкурентов</h2></div><div class="cs-body"></div></section>
-<section class="cs-sec" id="audit7">
-  <div class="cs-side"><h2 class="legal-section-title">07.&nbsp;Направления развития продукта</h2></div>
-  <div class="cs-body">
-    <div class="mx-method"><div class="mx-method-n"><b>23 600+</b><span>Источники заказов</span></div><div class="mx-method-seg"><i>Задача</i><ul><li>Проверить источник заказа</li><li>Сопоставить средний чек</li><li>Выделить точку допродажи</li></ul></div></div>
-    <h3>Проверка основного сценария</h3>
-    <ul class="mx-req"><li><div><i>Сценарий</i><p>По аналитике 23 600+ заказов выявила: 85% заказов приходятся на прямые переходы со средним чеком 850 ₽, тогда как из поиска и ВКонтакте средний чек — 3 000 ₽</p></div><span class="mx-arr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div class="mx-req-to"><i>Решение</i><p>850 ₽ и 3 000 ₽ — средние чеки разных источников заказов, а не результат A/B-теста допродаж. Эффект предложенных изменений после внедрения не указан</p></div></li></ul>
-  </div>
-  <div class="dodo-example"><h3>Что показала проверка</h3><div class="dodo-shots dodo-shots-wide"><figure class="mx-slot" data-slot="dodo-ux-before"><span>Макет для раздела «Источники заказов»</span></figure><figure class="case-material case-material-phone"><div class="case-image-placeholder" style="aspect-ratio:390 / 920" aria-hidden="true"></div><figcaption>Иллюстрация сценария: источники заказов</figcaption></figure></div></div>
-</section>
-<section class="cs-sec" id="audit8">
-  <div class="cs-side"><h2 class="legal-section-title">08.&nbsp;User Flow</h2></div>
-  <div class="cs-body">
-    <div class="mx-split"><div class="mx-split-all"><b>Проверить источник заказа</b><span>Источники заказов</span></div><div class="mx-split-g"><div><i>Задача</i><p>Сформулировала гипотезу блока «С этим покупают» в карточке товара</p></div><div class="mx-split-test"><i>Сценарий</i><p>Предложила наборы материалов для одной творческой задачи</p></div></div></div>
-    <h3>Источники заказов</h3>
-    <div class="mx-table mx-kt" role="table"><div class="mx-tr mx-th" role="row"><span>Средний чек</span><span>С этим покупают</span><span>Наборы материалов</span></div><div class="mx-tr mx-kt-on" role="row"><b>Сопоставить средний чек</b><span>Карточка товара</span><span>Порог бесплатной доставки</span></div><div class="mx-tr" role="row"><b>Выделить точку допродажи</b><span>Проверить источник заказа</span><span>Сопоставить средний чек</span></div><div class="mx-tr" role="row"><b>Подобрать материалы вместе</b><span>Выделить точку допродажи</span><span>Подобрать материалы вместе</span></div><div class="mx-tr" role="row"><b>Показать набор</b><span>Показать набор</span><span>Проверить порог доставки</span></div><div class="mx-tr" role="row"><b>Проверить порог доставки</b><span>Источники заказов</span><span>Средний чек</span></div></div>
-    <p class="dodo-note">Спроектировала порог бесплатной доставки в корзине</p>
-  </div>
-<p class="case-measurement">Подготовила изменения карточки товара и корзины для проверки гипотез</p></section>
-<section class="cs-sec" id="audit9">
-  <div class="cs-side"><h2 class="legal-section-title">09.&nbsp;UX/UI решения</h2></div>
-  <div class="cs-body">
-    <div class="mx-dec"><div class="mx-dec-t"><em>01</em><h4>Проверить источник заказа</h4><p>Сформулировала гипотезу блока «С этим покупают» в карточке товара</p></div><div class="mx-dec-s"><figure class="case-material case-material-phone"><div class="case-image-placeholder" style="aspect-ratio:390 / 844" aria-hidden="true"></div><figcaption>Иллюстрация сценария: источники заказов</figcaption></figure></div></div>
-    <div class="mx-dec"><div class="mx-dec-t"><em>02</em><h4>Сопоставить средний чек</h4><p>Предложила наборы материалов для одной творческой задачи</p><p class="mx-chips"><span class="mx-chip mx-chip-on">Спроектировала порог бесплатной доставки в корзине</span><span class="mx-chip"></span></p></div><div class="mx-dec-s"><figure class="case-material case-material-phone"><div class="case-image-placeholder" style="aspect-ratio:390 / 844" aria-hidden="true"></div><figcaption>Иллюстрация сценария: средний чек</figcaption></figure></div></div>
-    <div class="mx-dec"><div class="mx-dec-t"><em>03</em><h4>Выделить точку допродажи</h4><p>Подготовила изменения карточки товара и корзины для проверки гипотез</p></div><div class="mx-dec-s"><figure class="case-material case-material-phone"><div class="case-image-placeholder" style="aspect-ratio:390 / 920" aria-hidden="true"></div><figcaption>Иллюстрация сценария: с этим покупают</figcaption></figure></div></div>
-  </div>
-</section>
-<section class="cs-sec" id="audit10"><div class="cs-side"><h2 class="legal-section-title">10.&nbsp;Команда</h2></div><div class="cs-body"></div></section>
-<section class="cs-sec" id="audit11">
-  <div class="cs-side"><h2 class="legal-section-title">11.&nbsp;Результаты</h2></div>
-  <div class="cs-body">
-    <ul class="mx-res"><li><b>23 600+</b><div><p class="mx-res-m">заказов в аналитике магазина</p><p class="mx-res-w">По аналитике 23 600+ заказов выявила: 85% заказов приходятся на прямые переходы со средним чеком 850 ₽, тогда как из поиска и ВКонтакте средний чек — 3 000 ₽</p><p class="mx-res-i">Сформулировала гипотезу блока «С этим покупают» в карточке товара</p></div></li><li><b>85%</b><div><p class="mx-res-m">заказов из прямых переходов</p><p class="mx-res-w">850 ₽ и 3 000 ₽ — средние чеки разных источников заказов, а не результат A/B-теста допродаж. Эффект предложенных изменений после внедрения не указан</p><p class="mx-res-i">Предложила наборы материалов для одной творческой задачи</p></div></li><li><b>850 ₽</b><div><p class="mx-res-m">средний чек прямых переходов</p><p class="mx-res-w">По аналитике 23 600+ заказов выявила: 85% заказов приходятся на прямые переходы со средним чеком 850 ₽, тогда как из поиска и ВКонтакте средний чек — 3 000 ₽</p><p class="mx-res-i">Спроектировала порог бесплатной доставки в корзине</p></div></li><li><b>3 000 ₽</b><div><p class="mx-res-m">средний чек поиска и ВКонтакте</p><p class="mx-res-w">850 ₽ и 3 000 ₽ — средние чеки разных источников заказов, а не результат A/B-теста допродаж. Эффект предложенных изменений после внедрения не указан</p><p class="mx-res-i">Подготовила изменения карточки товара и корзины для проверки гипотез</p></div></li></ul>
-    <p class="dodo-note">По аналитике 23 600+ заказов выявила: 85% заказов приходятся на прямые переходы со средним чеком 850 ₽, тогда как из поиска и ВКонтакте средний чек — 3 000 ₽</p>
-  </div>
-</section>
+<section class="cs-sec" id="audit1"><div class="cs-side"><h2 class="legal-section-title">01.&nbsp;Исследование</h2></div><div class="cs-body"><p>Oblepixa Store — специализированный интернет-магазин материалов и&nbsp;инструментов для&nbsp;лепки. Ранее ассортимент насчитывал около 2&nbsp;000 товарных позиций. После&nbsp;изменения бизнес-стратегии магазин сфокусировался на&nbsp;более маржинальных категориях, сохранив структуру сайта от&nbsp;предыдущей бизнес-модели</p>
+<h3>Бизнес-контекст</h3>
+<p>Покупатели всё чаще выбирают маркетплейсы благодаря привычным сценариям покупки, удобной доставке и&nbsp;регулярным акциям. Основным каналом реализации продукции стали маркетплейсы, а&nbsp;собственный интернет-магазин теряет коммерческую значимость</p>
+<p>Дополнительными проблемами стали отсутствие SEO-оптимизации после&nbsp;смены домена в&nbsp;2022 году и&nbsp;технические ограничения сервисов доставки, препятствующие завершению покупки</p>
+<div class="audit-grid audit-metrics"><article class="audit-card audit-metric"><b>−69,3%</b><p>Среднемесячный оборот собственных витрин</p></article><article class="audit-card audit-metric"><b>−63,6%</b><p>Среднемесячное количество заказов</p></article><article class="audit-card audit-metric"><b>−15,7%</b><p>Средний чек</p></article></div>
+<p>Сравнение 2025 года и&nbsp;января — ноября 2026 года</p>
+<p>Стратегическая задача бизнеса — вернуть покупателей в&nbsp;собственный интернет-магазин и&nbsp;снизить зависимость от&nbsp;маркетплейсов</p>
+<h3>Ограничения</h3>
+<ul class="audit-list"><li>сокращённый ассортимент</li><li>ограниченные операционные ресурсы — бизнесом управляет один человек</li><li>отсутствие выделенной продуктовой команды</li><li>ограниченный доступ к&nbsp;поведенческой аналитике</li><li>возможности существующей платформы Shop-Script</li></ul>
+<h3>Моя роль</h3>
+<p>Проанализировала коммерческие показатели, провела UX-аудит и&nbsp;конкурентный анализ, сформировала продуктовые гипотезы и&nbsp;спроектировала изменения покупательского сценария</p>
+</div><div class="audit-placeholder"><span>Вставить скриншот действующего магазина Главная страница сайта до&nbsp;изменений.На этом этапе без&nbsp;аннотаций и&nbsp;указания ошибок — знакомство с&nbsp;продуктом</span></div></section>
+<section class="cs-sec" id="audit2"><div class="cs-side"><h2 class="legal-section-title">02.&nbsp;Анализ коммерческих данных</h2></div><div class="cs-body"><h3>Поиск точек роста</h3>
+<p>Проанализировала отчёты Shop-Script за&nbsp;весь доступный период работы магазина, разделяя совокупные показатели бизнеса и&nbsp;показатели собственных витрин</p>
+<div class="audit-grid audit-metrics"><article class="audit-card audit-metric"><b>23&nbsp;854</b><p>Заказа</p></article><article class="audit-card audit-metric"><b>27,82 млн ₽</b><p>Объём продаж</p></article><article class="audit-card audit-metric"><b>1&nbsp;166&nbsp;₽</b><p>Средний чек</p></article></div>
+<p>Актуализированная аналитика по&nbsp;всем каналам продаж, ноябрь 2026 года</p>
+</div><div class="audit-placeholder"><span>Вставить скриншот Shop-Script Продажи по&nbsp;источникам за&nbsp;всё время работы магазинаАктуализированный отчёт с&nbsp;23&nbsp;854 заказами</span></div><div class="cs-body audit-continuation">
+<h3>Динамика продаж по&nbsp;всем каналам</h3>
+<div class="audit-table"><table><thead><tr><th scope="col">Показатель</th><th scope="col">2025</th><th scope="col">2026 (11 мес.)</th></tr></thead><tbody><tr><td>Количество заказов</td><td>10&nbsp;693</td><td>6&nbsp;613</td></tr><tr><td>Объём продаж</td><td>8&nbsp;330&nbsp;138&nbsp;₽</td><td>5&nbsp;448&nbsp;007&nbsp;₽</td></tr><tr><td>Средний чек</td><td>779&nbsp;₽</td><td>824&nbsp;₽</td></tr><tr><td>Заказов в&nbsp;месяц</td><td>891</td><td>601</td></tr><tr><td>Оборот в&nbsp;месяц</td><td>694&nbsp;178&nbsp;₽</td><td>495&nbsp;273&nbsp;₽</td></tr></tbody></table></div>
+<div class="audit-grid audit-metrics"><article class="audit-card audit-metric"><b>−28,7%</b><p>Среднемесячный оборот</p></article><article class="audit-card audit-metric"><b>−32,5%</b><p>Заказов в&nbsp;месяц</p></article><article class="audit-card audit-metric"><b>+5,8%</b><p>Средний чек</p></article></div>
+<h3>Аналитика собственного интернет-магазина</h3>
+<div class="audit-grid audit-metrics"><article class="audit-card audit-metric"><b>1&nbsp;812</b><p>Заказов за&nbsp;всё время</p></article><article class="audit-card audit-metric"><b>4,83 млн ₽</b><p>Общий оборот</p></article><article class="audit-card audit-metric"><b>2&nbsp;666&nbsp;₽</b><p>Средний чек</p></article></div>
+<h3>Динамика среднемесячного оборота</h3>
+</div><div class="audit-grid audit-pair"><div class="audit-placeholder"><span>все каналы продаж график</span></div><div class="audit-placeholder"><span>круговая диаграмма по&nbsp;периодам</span></div></div><div class="cs-body audit-continuation">
+<aside class="cs-call audit-conclusion"><i>Вывод</i><p>Среднемесячный оборот собственных витрин сократился на&nbsp;69,3% — значительно сильнее совокупного оборота бизнеса. В&nbsp;2026 году на&nbsp;витрины Oblepixa приходится всего 1,81% продаж</p><p>Приоритет развития продукта — восстановление собственного канала продаж и&nbsp;повышение привлекательности покупки непосредственно на&nbsp;сайте</p></aside>
+</div><div class="audit-placeholder"><span>Отчёт по&nbsp;витринамЗа всё время</span></div><div class="cs-body audit-continuation">
+<p>Отчёт по&nbsp;витринам2025 годОтчёт по&nbsp;витринам2026 год</p>
+<h3>Анализ источников заказов</h3>
+<div class="audit-table"><table><thead><tr><th scope="col">Источник</th><th scope="col">Заказы</th><th scope="col">Средний чек</th></tr></thead><tbody><tr><td>Прямые переходы</td><td>20&nbsp;042</td><td>847&nbsp;₽</td></tr><tr><td>ВКонтакте</td><td>1&nbsp;541</td><td>2&nbsp;970&nbsp;₽</td></tr><tr><td>Яндекс</td><td>766</td><td>2&nbsp;703&nbsp;₽</td></tr><tr><td>Google</td><td>504</td><td>3&nbsp;338&nbsp;₽</td></tr><tr><td>Мобильный ВКонтакте</td><td>82</td><td>3&nbsp;128&nbsp;₽</td></tr></tbody></table></div>
+<p>Первоначальный аналитический срез — 23&nbsp;629 заказов</p>
+<h3>Средний чек по&nbsp;источникам заказов</h3>
+<div class="audit-bars"><div><span>Прямые переходы</span><b>847&nbsp;₽</b><i style="width:25.37447573397244%"></i></div><div><span>ВКонтакте</span><b>2&nbsp;970&nbsp;₽</b><i style="width:88.97543439185141%"></i></div><div><span>Яндекс</span><b>2&nbsp;703&nbsp;₽</b><i style="width:80.97663271420012%"></i></div><div><span>Google</span><b>3&nbsp;338&nbsp;₽</b><i style="width:100%"></i></div><div><span>Мобильный ВКонтакте</span><b>3&nbsp;128&nbsp;₽</b><i style="width:93.70880766926302%"></i></div></div>
+<div class="audit-grid audit-metrics"><article class="audit-card audit-metric"><b>85%</b><p>Заказов отнесены к&nbsp;прямым переходам</p></article></div>
+<p>850&nbsp;₽ / 3&nbsp;000&nbsp;₽</p>
+<p>Средний чек прямых переходов против поиска и&nbsp;ВКонтакте</p>
+<p>Разница в&nbsp;среднем чеке стала отправной точкой для&nbsp;исследования покупательского сценария и&nbsp;механик допродаж</p>
+<p>Высокий исторический средний чек заказов из&nbsp;поисковых систем дополнительно обосновывает необходимость SEO-оптимизации сайта</p>
+</div><div class="audit-placeholder"><span>Вставить первоначальный отчёт Shop-Script 23&nbsp;629 заказов с&nbsp;выделением строк прямых переходов, ВКонтакте, Яндекса и&nbsp;Google</span></div><div class="cs-body audit-continuation">
+<h3>Структура товарных продаж</h3>
+<p>Дополнительно исследовала распределение продаж по&nbsp;товарным категориям, чтобы определить направления развития существующего ассортимента</p>
+<h3>Распределение по&nbsp;товарным категориям</h3>
+<p>За&nbsp;всё время</p>
+<p>54,2%</p>
+<p>30,7%</p>
+<p>13,3%</p>
+<p>2025</p>
+<p>55,8%</p>
+<p>32,8%</p>
+<p>10,9%</p>
+<p>2026</p>
+<p>63,1%</p>
+<div class="audit-grid audit-metrics"><article class="audit-card audit-metric"><b>34,4%</b><p>Молды</p></article></div>
+<p>Вайнеры</p>
+<p>Каттеры</p>
+<p>Остальное</p>
+</div><div class="audit-placeholder"><span>Вставить скриншоты отчётов по&nbsp;товарам Круговые диаграммы товарных категорий за&nbsp;всё время, 2025 и&nbsp;2026 годы</span></div><div class="cs-body audit-continuation">
+<h3>Ограничения аналитики</h3>
+<p>Отчёты не&nbsp;позволяют полностью разделить заказы сайта и&nbsp;маркетплейсов, определить причины различий в&nbsp;среднем чеке и&nbsp;подтвердить конверсию отдельных этапов покупки</p>
+<p>Для&nbsp;анализа собственных продаж использовала три идентифицируемые витрины Oblepixa, исключив marketclay.ru и&nbsp;неопределённые заказы. Для&nbsp;сравнения периодов использовала среднемесячные показатели</p></div></section>
+<section class="cs-sec" id="audit3"><div class="cs-side"><h2 class="legal-section-title">03.&nbsp;Продуктовая проблема</h2></div><div class="cs-body"><p>Интернет-магазин ориентирован на&nbsp;покупку отдельных товаров и&nbsp;недостаточно поддерживает комплексный выбор инструментов. Отсутствие SEO-оптимизации ограничивает потенциал привлечения аудитории, а&nbsp;технические проблемы доставки создают барьеры при&nbsp;оформлении заказа</p>
+<h3>Пользовательская проблема</h3>
+<p>Покупатель самостоятельно ищет совместимые инструменты, сравнивает характеристики и&nbsp;оценивает условия доставки. В&nbsp;результате может ограничиться одним товаром, оформить дополнительные заказы или&nbsp;приобрести недостающие инструменты у&nbsp;других продавцов</p>
+<h3>Цель проекта</h3>
+<article class="audit-card"><h4>Бизнес-цель</h4><p>Возвращение покупателей на&nbsp;собственный сайт</p></article><article class="audit-card"><h4>Привлечение</h4><p>SEO и&nbsp;поисковая доступность</p></article><article class="audit-card"><h4>Выбор</h4><p>Комплексные покупки и&nbsp;допродажи</p></article><article class="audit-card"><h4>Покупка</h4><p>Стабильное оформление заказа</p></article><article class="audit-card"><h4>Целевые бизнес-показатели</h4><p>Количество заказов · CR · AOV · UPT</p></article>
+</div><div class="audit-placeholder"><span>схема</span></div></section>
+<section class="cs-sec" id="audit4"><div class="cs-side"><h2 class="legal-section-title">04.&nbsp;JTBD</h2></div><div class="cs-body"><h3>Сегменты аудитории</h3>
+<article class="audit-card"><h4>Начинающие мастера</h4><p>Помощь в&nbsp;выборе, подробные характеристики, готовые наборы</p></article><article class="audit-card"><h4>Опытные мастера</h4><p>Точные параметры, детализация и&nbsp;совместимость инструментов</p></article><article class="audit-card"><h4>Мастера, работающие на&nbsp;продажу</h4><p>Оптимизация расходов и&nbsp;ускорение производства</p></article><article class="audit-card"><h4>Мастера, занимающиеся творчеством для&nbsp;себя</h4><p>Вдохновение, новые инструменты и&nbsp;творческие решения</p></article>
+<p>Иллюстративные фотографии сегментов аудитории, не&nbsp;фотографии участников исследования</p>
+<h3>Особенности покупательского поведения</h3>
+<ul class="audit-list"><li>целенаправленный поиск конкретного инструмента</li><li>подбор сопутствующих товаров под&nbsp;изделие или&nbsp;коллекцию</li><li>сравнение стоимости товаров и&nbsp;доставки на&nbsp;разных площадках</li><li>дополнительные покупки при&nbsp;обнаружении полезных предложений</li><li>интерес к&nbsp;новинкам и&nbsp;примерам готовых изделий</li></ul>
+<p>Покупателю важен не&nbsp;сам инструмент, а&nbsp;возможность реализовать с&nbsp;его помощью творческую идею. Экспертность специализированного магазина может стать конкурентным преимуществом перед&nbsp;маркетплейсами</p>
+<h3>География покупателей</h3>
+<p>Регион определён у&nbsp;4&nbsp;305 заказов за&nbsp;весь доступный период</p>
+<h3>Регионы с&nbsp;наибольшим количеством заказов</h3>
+<p>Санкт-Петербург</p>
+<div class="audit-grid audit-metrics"><article class="audit-card audit-metric"><b>839</b><p>Москва</p></article><article class="audit-card audit-metric"><b>496</b><p>Московская область</p></article><article class="audit-card audit-metric"><b>343</b><p>Краснодарский край</p></article><article class="audit-card audit-metric"><b>171</b><p>Нижегородская область</p></article></div>
+<p>Территориально распределённая аудитория усиливает значимость стоимости доставки и&nbsp;возможности объединения нескольких товаров в&nbsp;один заказ</p>
+<p>Ограничение исследования — у&nbsp;82% заказов регион не&nbsp;определён</p>
+</div><div class="audit-placeholder"><span>Вставить отчёт по&nbsp;регионам География заказов за&nbsp;всё время работы магазина</span></div><div class="cs-body audit-continuation">
+<h3>Jobs to be Done</h3>
+<p>Когда я выбираю инструмент для&nbsp;создания изделия, я хочу сразу найти подходящие сопутствующие инструменты, чтобы реализовать свою идею без&nbsp;дополнительных поисков, отдельных заказов и&nbsp;лишних расходов на&nbsp;доставку</p>
+<article class="audit-card"><h4>Функциональная потребность</h4><p>Подобрать совместимые инструменты с&nbsp;нужными характеристиками</p></article><article class="audit-card"><h4>Экономическая потребность</h4><p>Оптимизировать стоимость покупки и&nbsp;доставки</p></article><article class="audit-card"><h4>Эмоциональная потребность</h4><p>Получить вдохновение и&nbsp;уверенность в&nbsp;правильности выбора</p></article></div></section>
+<section class="cs-sec" id="audit5"><div class="cs-side"><h2 class="legal-section-title">05.&nbsp;UX аудит</h2></div><div class="cs-body"><p>Провела экспертный UX-аудит покупательского сценария с&nbsp;использованием эвристик Якоба Нильсена. Оценила информационную архитектуру, визуальную иерархию, когнитивную нагрузку, доступность информации и&nbsp;барьеры оформления заказа</p>
+<p>Дополнительно провела повторную проверку содержимого действующих страниц сайта для&nbsp;подтверждения выявленных проблем</p>
+<h3>5.1. Главная страница и&nbsp;навигация</h3>
+</div><div class="audit-placeholder"><span>Вставить скриншот главной страницы Маркерами 01–05 обозначить проблемные области, Хедер, логотип, баннер, навигация, товарные категории</span></div><div class="cs-body audit-continuation">
+<div class="audit-table"><table><thead><tr><th scope="col">№</th><th scope="col">Наблюдение</th><th scope="col">Рекомендация</th><th scope="col">Статус</th></tr></thead><tbody><tr><td>01</td><td>Перегруженный хедер</td><td>Пересмотреть информационную иерархию</td></tr><tr><td>02</td><td>Баннер без&nbsp;целевого действия</td><td>Добавить CTA</td></tr><tr><td>03</td><td>Недостаточная презентация ассортимента</td><td>Добавить тематические подборки</td></tr><tr><td>04</td><td>Второстепенные элементы навигации</td><td>Пересмотреть необходимость выбора языка и&nbsp;валюты</td></tr><tr><td>05</td><td>Длительная загрузка desktop-версии</td><td>Провести техническую диагностику</td></tr></tbody></table></div>
+<aside class="cs-call audit-conclusion"><i>Вывод</i><p>Главная страница недостаточно акцентирует внимание на&nbsp;актуальном ассортименте и&nbsp;основных точках входа в&nbsp;покупательский сценарий. Наличие второстепенных элементов подтверждено, их влияние на&nbsp;удобство навигации требует дополнительной оценки</p></aside>
+<h3>5.2. Каталог и&nbsp;информационная архитектура</h3>
+</div><div class="audit-placeholder"><span>Вставить скриншот раскрытого каталога Отметить вложенность категорий, хештеги и&nbsp;разделение инструментов</span></div><div class="cs-body audit-continuation">
+<div class="audit-table"><table><thead><tr><th scope="col">№</th><th scope="col">Наблюдение</th><th scope="col">Рекомендация</th><th scope="col">Статус</th></tr></thead><tbody><tr><td>01</td><td>Структура каталога не&nbsp;соответствует актуальному ассортименту</td><td>Актуализировать категории</td></tr><tr><td>02</td><td>Наличие пустых разделов</td><td>Скрывать неактуальные категории</td></tr><tr><td>03</td><td>Вайнеры и&nbsp;каттеры находятся в&nbsp;разных разделах</td><td>Обеспечить перекрёстную навигацию</td></tr><tr><td>04</td><td>Многоуровневая структура каталога</td><td>Оптимизировать вложенность</td></tr><tr><td>05</td><td>Хештеги в&nbsp;названиях категорий</td><td>Стандартизировать наименования</td></tr></tbody></table></div>
+<aside class="cs-call audit-conclusion"><i>Вывод</i><p>Информационная архитектура организована преимущественно по&nbsp;типам инструментов, а&nbsp;не&nbsp;по&nbsp;творческим задачам покупателя, что создаёт предпосылки для&nbsp;дополнительных поисковых действий при&nbsp;формировании комплексного заказа</p></aside>
+<h3>5.3. Карточка товара</h3>
+<p>Для&nbsp;детального анализа выбрала три основные товарные категории и&nbsp;сравнила расположение характеристик, полноту информации и&nbsp;доступность сопутствующих инструментов</p>
+<p>Молд «Чупа-чупс»</p>
+<p>Вайнер «Гинкго билоба»</p>
+<p>Каттеры «Лист вишни»</p>
+</div><div class="audit-placeholder"><span>Вставить три имеющихся оригинальных скриншота товарных карточек</span></div><div class="cs-body audit-continuation">
+<div class="audit-table"><table><thead><tr><th scope="col">№</th><th scope="col">Наблюдение</th><th scope="col">Рекомендация</th><th scope="col">Статус</th></tr></thead><tbody><tr><td>01</td><td>Значимые характеристики скрыты в&nbsp;описании</td><td>Вынести параметры в&nbsp;основной товарный блок</td></tr><tr><td>02</td><td>Отсутствие единого стандарта характеристик</td><td>Стандартизировать структуру по&nbsp;категориям</td></tr><tr><td>03</td><td>Не&nbsp;выделена функциональная совместимость инструментов</td><td>Добавить отдельный блок</td></tr><tr><td>04</td><td>Разные размеры представлены отдельными карточками</td><td>Объединить варианты товара</td></tr><tr><td>05</td><td>Недостаточная информация о&nbsp;доставке рядом с&nbsp;основным действием</td><td>Отображать условия покупки</td></tr></tbody></table></div>
+<h3>Пример выявленной проблемы</h3>
+</div><div class="audit-placeholder"><span>Основной товарный блок Доступные характеристики Бренд Габариты — 40 × 30 × 10 мм Вес — 30 г</span></div><div class="audit-placeholder"><span>Раздел «Обзор» Значимые для&nbsp;выбора характеристики Размер элементов — 20–27 мм Материал Вставить скриншот карточки каттеров. Выделить расположение характеристик в&nbsp;основном блоке и&nbsp;описании</span></div><div class="cs-body audit-continuation">
+<aside class="cs-call audit-conclusion"><i>Вывод</i><p>Текущая информационная иерархия не&nbsp;учитывает специфику выбора инструментов для&nbsp;творчества — значимые для&nbsp;принятия решения параметры не&nbsp;имеют достаточного визуального приоритета</p></aside>
+<h3>5.4. Товарные рекомендации</h3>
+<p>Исследовала состав существующего блока «С&nbsp;этим товаром покупают» на&nbsp;предмет функциональной совместимости и&nbsp;доступности рекомендуемых товаров</p>
+<h3>Результаты проверки</h3>
+</div><div class="audit-placeholder"><span>Вставить оригинальный скриншот рекомендаций</span></div><div class="cs-body audit-continuation">
+<aside class="cs-call audit-conclusion"><i>Вывод</i><p>Существующие рекомендации поддерживают исследование ассортимента, но&nbsp;не&nbsp;выделяют функционально совместимые инструменты и&nbsp;включают недоступные для&nbsp;покупки товары</p></aside>
+<h3>5.5. Корзина и&nbsp;оформление заказа</h3>
+<p>Оценила возможности увеличения суммы заказа, информационную нагрузку формы оформления и&nbsp;доступность способов доставки</p>
+</div><div class="audit-placeholder"><span>Корзина</span></div><div class="audit-placeholder"><span>Товарные позиции и&nbsp;рекомендации</span></div><div class="audit-placeholder"><span>Оформление заказа</span></div><div class="cs-body audit-continuation">
+<p>Поля формы и&nbsp;способы доставки</p>
+<div class="audit-table"><table><thead><tr><th scope="col">№</th><th scope="col">Наблюдение</th><th scope="col">Рекомендация</th><th scope="col">Статус</th></tr></thead><tbody><tr><td>01</td><td>Ограниченное количество рекомендаций</td><td>Учитывать содержимое корзины</td></tr><tr><td>02</td><td>Высокая стоимость отдельных рекомендаций</td><td>Предлагать доступные сопутствующие товары</td></tr><tr><td>03</td><td>Отсутствие выраженной мотивации увеличения заказа</td><td>Рассмотреть порог бесплатной доставки</td></tr><tr><td>04</td><td>Второстепенные поля оформления</td><td>Оптимизировать форму</td></tr><tr><td>05</td><td>Ручной ввод адреса пункта выдачи Ozon</td><td>Автоматизировать выбор ПВЗ</td></tr><tr><td>06</td><td>Отдельная оплата Ozon Доставки</td><td>Интегрировать расчёт в&nbsp;оформление заказа</td></tr></tbody></table></div>
+<h3>Критические барьеры доставки</h3>
+<h3>1. Ozon Доставка</h3>
+<p>P1</p>
+</div><div class="audit-placeholder"><span>Вставить скриншот оформления доставки</span></div><div class="audit-placeholder"><span>Дополнительно — скриншот страницы «Доставка»</span></div><div class="cs-body audit-continuation">
+<p>Проблема: стоимость доставки оплачивается отдельно после&nbsp;оформления, а&nbsp;адрес пункта выдачи необходимо указать в&nbsp;комментариях к&nbsp;заказу</p>
+<p>Рекомендация: автоматизировать расчёт стоимости доставки и&nbsp;выбор пункта выдачи, отображать итоговую сумму до&nbsp;подтверждения заказа</p>
+<p>Результат: клиент оформил покупку плагина и&nbsp;внедрил изменения. Восстановить работоспособность интеграции и&nbsp;предусмотреть альтернативный сценарий при&nbsp;недоступности сервиса</p>
+</div><div class="audit-placeholder"><span>как стало после!</span></div><div class="cs-body audit-continuation">
+<aside class="cs-call audit-conclusion"><i>Вывод</i><p>Помимо ограниченных механик допродаж, выявлены барьеры на&nbsp;этапе завершения покупки. Восстановление работоспособности доставки и&nbsp;прозрачность итоговой стоимости заказа являются приоритетными задачами развития продукта</p></aside>
+<h3>5.6. Программа лояльности</h3>
+<p>Проанализировала действующие механики стимулирования повторных покупок</p>
+<div class="audit-grid audit-metrics"><article class="audit-card audit-metric"><b>10&nbsp;000&nbsp;₽</b><p>Порог получения накопительной скидки</p></article><article class="audit-card audit-metric"><b>5–20%</b><p>Накопительная скидка</p></article><article class="audit-card audit-metric"><b>1%</b><p>Начисление бонусов</p></article><article class="audit-card audit-metric"><b>3 месяца</b><p>Срок действия бонусов</p></article><article class="audit-card audit-metric"><b>50%</b><p>Максимальная оплата бонусами</p></article><article class="audit-card audit-metric"><b>4–5%</b><p>Скидка за&nbsp;отзыв</p></article></div>
+</div><div class="audit-placeholder"><span>Вставить скриншот программы лояльности</span></div><div class="audit-placeholder"><span>Условия накопления скидок и&nbsp;начисления бонусов</span></div><div class="cs-body audit-continuation">
+<aside class="cs-call audit-conclusion"><i>Вывод</i><p>При&nbsp;низкой частоте покупок накопительная программа может терять привлекательность для&nbsp;клиента из-за&nbsp;длительного достижения порога скидки и&nbsp;ограниченного срока действия бонусов</p></aside>
+<p>Рекомендация: исследовать механики моментальной выгоды, включая порог бесплатной доставки</p>
+<p>Эффективность действующей программы требует подтверждения данными об&nbsp;использовании бонусов и&nbsp;повторных покупках</p>
+<h3>Что важно сохранить</h3>
+<ul class="audit-list"><li>быстрый доступ к&nbsp;каталогу и&nbsp;поиску</li><li>добавление товара из&nbsp;каталога</li><li>предварительный просмотр товара</li><li>избранное и&nbsp;сравнение</li><li>ненавязчивое уведомление о&nbsp;добавлении</li><li>возможность продолжить покупки из&nbsp;корзины</li></ul>
+<h3>Дополнительные находки исследования</h3>
+<p>В&nbsp;ходе обсуждения с&nbsp;владельцем выяснилось, что после&nbsp;смены домена в&nbsp;2022 году SEO-оптимизация сайта не&nbsp;проводилась. Проблема была обнаружена только в&nbsp;2026 году во&nbsp;время проведения аудита</p>
+<p>SEO-аудит и&nbsp;восстановление поисковой видимости выделены в&nbsp;отдельное направление развития продукта</p>
+<h3>Итоги UX-аудита</h3>
+<p>Информационная архитектура</p>
+<p>Актуализация структуры каталога и&nbsp;навигации</p>
+<p>Выбор товара</p>
+<p>Информативность карточки и&nbsp;функциональная совместимость инструментов</p>
+<p>Ценность заказа</p>
+<p>Комплекты, контекстные рекомендации и&nbsp;моментальная выгода</p>
+<p>Завершение покупки</p>
+<p>Прозрачная стоимость и&nbsp;работоспособность доставки</p>
+<p>Привлечение покупателей</p>
+<p>SEO-оптимизация и&nbsp;восстановление поисковой доступности</p>
+<p>Для&nbsp;дальнейшего UX/UI-проектирования выбрала карточку товара и&nbsp;корзину как ключевые точки принятия решения о&nbsp;покупке и&nbsp;формирования суммы заказа</p></div></section>
+<section class="cs-sec" id="audit6"><div class="cs-side"><h2 class="legal-section-title">06.&nbsp;Анализ конкурентов</h2></div><div class="cs-body"><p>Проанализировала 6 специализированных интернет-магазинов. Исследовала информационную архитектуру, товарные характеристики, вариативность, комплексные предложения и&nbsp;механики стимулирования покупок</p>
+<h3>Ключевые находки</h3>
+<article class="audit-card"><h4>Polimer Art Market</h4><p>Категоризация инструментов по&nbsp;видам создаваемых изделий</p></article><article class="audit-card"><h4>Lulu Art</h4><p>Объединение вайнеров и&nbsp;каттеров в&nbsp;одном разделе</p></article>
+<p>Анемон серединки</p>
+<article class="audit-card"><h4>Kima for Art</h4><p>Комплексные наборы по&nbsp;направлениям творчества</p></article><article class="audit-card"><h4>Fitomold</h4><p>Комплекты функционально связанных инструментов</p></article><article class="audit-card"><h4>Flower Portrait</h4><p>Порог бесплатной доставки</p></article><article class="audit-card"><h4>Школа лепки «Татьянка»</h4><p>Выбор размеров и&nbsp;конфигураций внутри карточки</p></article>
+</div><div class="audit-placeholder"><span>скриншотв конкретных интерфейсных решений конкурентов</span></div><div class="audit-placeholder"><span>Вставить сравнительную матрицу конкурентов 6 магазинов × критерии исследованияКаталог, характеристики, совместимость, наборы, вариативность, доставка</span></div><div class="cs-body audit-continuation">
+<aside class="cs-call audit-conclusion"><i>Вывод</i><p>В&nbsp;условиях ограниченных ресурсов конкурировать с&nbsp;маркетплейсами по&nbsp;широте ассортимента, скидкам и&nbsp;логистике затруднительно. В&nbsp;качестве направления продуктовой дифференциации выбрала экспертный подбор инструментов и&nbsp;комплексные предложения</p></aside></div></section>
+<section class="cs-sec" id="audit7"><div class="cs-side"><h2 class="legal-section-title">07.&nbsp;Направления развития продукта</h2></div><div class="cs-body"><h3>01. Привлечение</h3>
+<p>SEO-оптимизация и&nbsp;восстановление поисковой видимости сайта</p>
+<h3>02. Ценность покупки</h3>
+<p>Совместимые инструменты, комплекты и&nbsp;товарные рекомендации</p>
+<h3>03. Завершение покупки</h3>
+<p>Прозрачная стоимость и&nbsp;стабильная работа сервисов доставки</p>
+<h3>04. Редизайн сайта и&nbsp;проработка пути пользователя</h3>
+<h3>Продуктовые гипотезы</h3>
+<div class="audit-table"><table><thead><tr><th scope="col">Гипотеза</th><th scope="col">Ожидаемый эффект</th><th scope="col">Метрики</th></tr></thead><tbody><tr><td>H1. Функциональная совместимость</td><td>Упрощение подбора инструментов</td><td>Attach Rate, время подбора</td></tr><tr><td>H2. Виртуальные комплекты</td><td>Увеличение количества товаров</td><td>UPT, AOV</td></tr><tr><td>H3. Рекомендации после&nbsp;добавления</td><td>Дополнительные покупки</td><td>Attach Rate</td></tr><tr><td>H4. Допродажи в&nbsp;корзине</td><td>Увеличение суммы заказа</td><td>AOV, UPT</td></tr><tr><td>H5. Бесплатная доставка</td><td>Мотивация увеличения заказа</td><td>AOV, CR, маржинальный доход</td></tr><tr><td>H6. Информационная иерархия</td><td>Упрощение выбора</td><td>Task Success Rate, Add-to-Cart Rate</td></tr><tr><td>H7. Вариативность товара</td><td>Упрощение сравнения размеров</td><td>Время и&nbsp;успешность выбора</td></tr><tr><td>H8. Вдохновляющий контент</td><td>Повышение интереса к&nbsp;товару</td><td>CTR, Add-to-Cart Rate</td></tr></tbody></table></div>
+<p>В&nbsp;рамках UX/UI-проектирования сфокусировалась на&nbsp;карточке товара и&nbsp;корзине. SEO и&nbsp;интеграции доставки выделены в&nbsp;отдельные направления развития, требующие привлечения профильных специалистов</p></div><div class="audit-placeholder"><span>Схема направлений развития продукта</span></div></section>
+<section class="cs-sec" id="audit8"><div class="cs-side"><h2 class="legal-section-title">08.&nbsp;User Flow</h2></div><div class="cs-body"><h3>AS-IS</h3>
+<ul class="audit-list"><li>поиск инструмента</li><li>изучение карточки товара</li><li>самостоятельный поиск сопутствующих инструментов</li><li>проверка характеристик и&nbsp;совместимости</li><li>добавление товаров в&nbsp;корзину</li><li>расчёт и&nbsp;выбор доставки</li><li>оформление заказа</li></ul>
+</div><div class="audit-placeholder"><span>Схема</span></div><div class="cs-body audit-continuation">
+<h3>TO-BE</h3>
+<ul class="audit-list"><li>поиск инструмента</li><li>информативная карточка товара</li><li>выбор совместимых товаров или&nbsp;комплекта</li><li>добавление в&nbsp;корзину</li><li>контекстные рекомендации</li><li>автоматический расчёт доставки</li><li>оформление заказа</li></ul>
+</div><div class="audit-placeholder"><span>Схема</span></div></section>
+<section class="cs-sec" id="audit9"><div class="cs-side"><h2 class="legal-section-title">09.&nbsp;UX/UI решения</h2></div><div class="cs-body"><h3>Решение 01. Информационная иерархия карточки товара</h3>
+<p>Вынесла значимые характеристики в&nbsp;основной товарный блок. Набор параметров адаптируется под&nbsp;товарную категорию, подробное описание сохраняется для&nbsp;инструкций и&nbsp;дополнительной информации</p>
+<p>Цель: упростить принятие решения о&nbsp;покупке</p>
+<p>До</p>
+<p>Исходная карточка товара</p>
+</div><div class="audit-placeholder"><span>Схема</span></div><div class="cs-body audit-continuation">
+<p>После</p>
+<p>Обновлённая карточка</p>
+</div><div class="audit-placeholder"><span>Выделить изменение расположения размеров, материала, назначения, наличия и&nbsp;условий доставки</span></div><div class="cs-body audit-continuation">
+<h3>Решение 02. Совместимые инструменты</h3>
+<p>Предусмотрела отдельный блок функционально совместимых товаров после&nbsp;основной информации о&nbsp;товаре, перед&nbsp;подробным описанием. Рекомендации учитывают назначение, размеры и&nbsp;другие значимые параметры</p>
+<p>Цель: сократить самостоятельный поиск сопутствующих инструментов</p>
+</div><div class="audit-placeholder"><span>Пример функциональной совместимости товаров</span></div><div class="cs-body audit-continuation">
+<p>Заменить демонстрационный блок фрагментом собственного интерфейса из&nbsp;Figma</p>
+<h3>Решение 03. Комплекты</h3>
+<p>Объединила существующие товарные позиции в&nbsp;виртуальные комплекты без&nbsp;создания дополнительных физических наборов. Покупатель может приобрести отдельные инструменты или&nbsp;весь комплект одним действием</p>
+<p>Цель: увеличить количество товаров в&nbsp;заказе без&nbsp;расширения ассортимента</p>
+</div><div class="audit-placeholder"><span>Интерактивная демонстрация изменения состава комплекта</span></div><div class="audit-placeholder"><span>вставить макет и&nbsp;короткую анимацию выбора товаров с&nbsp;пересчётом стоимости</span></div><div class="cs-body audit-continuation">
+<h3>Решение 04. Разделение товарных рекомендаций</h3>
+<p>Разделила рекомендации по&nbsp;назначению, чтобы поддержать целенаправленные и&nbsp;импульсные покупки</p>
+<div class="audit-table"><table><thead><tr><th scope="col">Блок</th><th scope="col">Назначение</th></tr></thead><tbody><tr><td>Совместимые инструменты</td><td>Подбор товаров под&nbsp;конкретную творческую задачу</td></tr><tr><td>Вам также может понравиться</td><td>Исследование ассортимента и&nbsp;поиск вдохновения</td></tr><tr><td>Дополните заказ</td><td>Предложения с&nbsp;учётом содержимого корзины</td></tr></tbody></table></div>
+</div><div class="audit-placeholder"><span>- Вставить три компонента рекомендаций</span></div><div class="cs-body audit-continuation">
+<h3>Решение 05. Оптимизация корзины</h3>
+<p>Предусмотрела рекомендации доступных по&nbsp;стоимости товаров, дополняющих уже выбранные инструменты. Добавление дополнительных позиций не&nbsp;прерывает оформление заказа</p>
+<p>Цель: создать дополнительную точку роста среднего чека</p>
+<p>До</p>
+<p>Существующая корзина</p>
+</div><div class="audit-placeholder"><span>Схема</span></div><div class="cs-body audit-continuation">
+<p>После</p>
+<p>Корзина с&nbsp;допродажами</p>
+</div><div class="audit-placeholder"><span>Схема</span></div><div class="cs-body audit-continuation">
+<h3>Решение 06. Порог бесплатной доставки</h3>
+<p>Предложила индикатор суммы, необходимой для&nbsp;получения бесплатной доставки, как дополнительное экономическое преимущество покупки через&nbsp;собственный сайт</p>
+<p>В&nbsp;интерфейсной концепции использовала порог 5&nbsp;000&nbsp;₽. на&nbsp;основе анализа конкурентов. Рекомендовано внедрить сразу на&nbsp;сайт</p>
+<p>Цель: мотивировать покупателя объединять несколько товаров в&nbsp;один заказ</p>
+</div><div class="audit-placeholder"><span>Сумма заказа 3&nbsp;500&nbsp;₽ До&nbsp;бесплатной доставки осталось 1&nbsp;500&nbsp;₽</span></div><div class="cs-body audit-continuation">
+<p>0&nbsp;₽ 5&nbsp;000&nbsp;₽ Демонстрация изменения суммы заказа. вставить собственный компонент из&nbsp;Figma в&nbsp;двух состояниях: до&nbsp;достижения порога и&nbsp;после</p>
+<h3>Решение 07. Непрерывность покупательского сценария</h3>
+<p>Сохранила ненавязчивое уведомление о&nbsp;добавлении товара вместо обязательного открытия боковой панели корзины. Пользователь самостоятельно выбирает момент перехода к&nbsp;оформлению</p>
+<p>Цель: исключить лишние прерывания при&nbsp;последовательном добавлении товаров</p>
+</div><div class="audit-placeholder"><span>Вставить макет уведомления, Состояние интерфейса после&nbsp;добавления товара в&nbsp;корзину</span></div><div class="cs-body audit-continuation">
+<h3>Дополнительные рекомендации по&nbsp;развитию продукта</h3>
+<p>Помимо интерфейсных изменений сформировала требования к&nbsp;техническому развитию интернет-магазина</p>
+<div class="audit-table"><table><thead><tr><th scope="col">Направление</th><th scope="col">Предлагаемое решение</th></tr></thead><tbody><tr><td>Ozon Доставка</td><td>Автоматический расчёт стоимости и&nbsp;отображение итоговой суммы до&nbsp;подтверждения заказа</td></tr><tr><td>Почта России</td><td>Исправление интеграции, проверка сценариев доставки и&nbsp;обработка ошибок</td></tr><tr><td>SEO</td><td>Технический аудит, проверка индексации, перенаправлений со&nbsp;старых доменов, оптимизация метаданных и&nbsp;структуры каталога</td></tr></tbody></table></div>
+<p>Рекомендации передаются профильным специалистам и&nbsp;не&nbsp;являются реализованными техническими решениями с&nbsp;моей стороны</p></div></section>
+<section class="cs-sec" id="audit10"><div class="cs-side"><h2 class="legal-section-title">10.&nbsp;Команда</h2></div><div class="cs-body"><p>Работала непосредственно с&nbsp;владельцем интернет-магазина. Совместно обсуждали бизнес-модель, ассортимент, коммерческие показатели, обратную связь покупателей и&nbsp;технические ограничения</p>
+<article class="audit-card"><h4>Владелец продукта</h4><p>Коммерческие данные, бизнес-процессы, обратная связь клиентов и&nbsp;операционные ограничения</p></article><article class="audit-card"><h4>UX/UI Designer</h4><p>Исследование, выявление проблем, продуктовые гипотезы, приоритизация и&nbsp;проектирование</p></article>
+</div><div class="audit-placeholder"><span>Вставить материалы взаимодействия, Фрагменты переписки с&nbsp;владельцем, исследовательские вопросы или&nbsp;рабочие материалы При&nbsp;наличии и&nbsp;с&nbsp;соблюдением конфиденциальности</span></div></section>
+<section class="cs-sec" id="audit11"><div class="cs-side"><h2 class="legal-section-title">11.&nbsp;Результаты</h2></div><div class="cs-body"><h3>Результаты исследования</h3>
+<div class="audit-grid audit-metrics"><article class="audit-card audit-metric"><b>23&nbsp;854</b><p>Заказа в&nbsp;расширенной аналитике</p></article><article class="audit-card audit-metric"><b>6</b><p>Исследованных конкурентов</p></article><article class="audit-card audit-metric"><b>8</b><p>Продуктовых гипотез</p></article><article class="audit-card audit-metric"><b>7</b><p>Интерфейсных решений</p></article></div>
+<h3>Ключевые результаты проекта</h3>
+<p>Коммерческая аналитика</p>
+<p>850&nbsp;₽ против 3&nbsp;000&nbsp;₽</p>
+<p>Выявила разницу в&nbsp;среднем чеке между&nbsp;прямыми переходами, поиском и&nbsp;ВКонтакте</p>
+<p>Бизнес-исследование</p>
+<div class="audit-grid audit-metrics"><article class="audit-card audit-metric"><b>−69,3%</b><p>Определила масштаб сокращения среднемесячного оборота собственных витрин</p></article></div>
+<p>Технические барьеры</p>
+<p>2 Выявила проблемные сценарии доставки, препятствующие оформлению заказа</p>
+<p>Поисковая доступность</p>
+<p>С&nbsp;2022 года выявила отсутствие SEO-оптимизации после&nbsp;смены домена</p>
+<h3>Ожидаемый продуктовый эффект</h3>
+<div class="audit-table"><table><thead><tr><th scope="col">Решение</th><th scope="col">Пользовательский эффект</th><th scope="col">Бизнес-метрика</th></tr></thead><tbody><tr><td>Информативная карточка</td><td>Упрощение выбора</td><td>Add-to-Cart Rate</td></tr><tr><td>Совместимые инструменты</td><td>Сокращение поиска</td><td>Attach Rate</td></tr><tr><td>Виртуальные комплекты</td><td>Комплексная покупка</td><td>UPT, AOV</td></tr><tr><td>Рекомендации в&nbsp;корзине</td><td>Обнаружение полезных товаров</td><td>AOV</td></tr><tr><td>Бесплатная доставка</td><td>Оптимизация расходов</td><td>AOV, CR</td></tr><tr><td>Исправление интеграций</td><td>Успешное оформление заказа</td><td>Checkout Completion Rate</td></tr><tr><td>SEO-оптимизация</td><td>Доступность сайта в&nbsp;поиске</td><td>Organic Traffic</td></tr></tbody></table></div>
+<h3>Моделирование бизнес-эффекта</h3>
+<p>Для&nbsp;оценки потенциала допродаж сформировала сценарную модель на&nbsp;основе первоначальной аналитики</p>
+<div class="audit-grid audit-metrics"><article class="audit-card audit-metric"><b>850&nbsp;₽</b><p>Исходный средний чек группы прямых переходов</p></article><article class="audit-card audit-metric"><b>350&nbsp;₽</b><p>Стоимость дополнительного инструмента</p></article></div>
+<div class="audit-table"><table><thead><tr><th scope="col">Дополнительная доля заказов с&nbsp;допродажей</th><th scope="col">Расчётный средний чек</th><th scope="col">Рост</th></tr></thead><tbody><tr><td>10%</td><td>885&nbsp;₽</td><td>+4,1%</td></tr><tr><td>20%</td><td>920&nbsp;₽</td><td>+8,2%</td></tr><tr><td>30%</td><td>955&nbsp;₽</td><td>+12,4%</td></tr></tbody></table></div>
+<h3>Потенциал роста среднего чека</h3>
+<p>Исходный показатель</p>
+<div class="audit-grid audit-metrics"><article class="audit-card audit-metric"><b>850&nbsp;₽</b><p>10% заказов с&nbsp;допродажей</p></article></div>
+<p>885&nbsp;₽</p>
+<div class="audit-grid audit-metrics"><article class="audit-card audit-metric"><b>+4,1%</b><p>20% заказов с&nbsp;допродажей</p></article></div>
+<p>920&nbsp;₽</p>
+<div class="audit-grid audit-metrics"><article class="audit-card audit-metric"><b>+8,2%</b><p>30% заказов с&nbsp;допродажей</p></article></div>
+<p>955&nbsp;₽</p>
+<div class="audit-grid audit-metrics"><article class="audit-card audit-metric"><b>+12,4%</b><p>Сценарная модель при&nbsp;неизменном количестве заказов, без&nbsp;учёта себестоимости, скидок и&nbsp;доставки. Не&nbsp;является подтверждённым результатом внедрения или&nbsp;прогнозом исключительно для&nbsp;собственного сайта</p></article></div>
+<h3>Метрики для&nbsp;дальнейшей оценки</h3>
+<div class="audit-table"><table><thead><tr><th scope="col">Метрика</th><th scope="col">Показатель</th><th scope="col">Цель</th></tr></thead><tbody><tr><td>Website Revenue</td><td>Оборот собственного сайта</td><td>Восстановление собственного канала продаж</td></tr><tr><td>AOV</td><td>Средний чек</td><td>Оценка эффективности механик допродаж</td></tr><tr><td>Add-to-Cart Rate</td><td>Конверсия из&nbsp;карточки товара в&nbsp;корзину</td><td>Оценка эффективности изменений карточки товара</td></tr><tr><td>Conversion Rate</td><td>Конверсия в&nbsp;покупку</td><td>Оценка эффективности покупательского сценария</td></tr></tbody></table></div></div><div class="audit-placeholder"><span>Иллюстрация результатов</span></div></section>
 
 <footer class="badge badge-contact" id="contact">
   <div class="badge-in">
