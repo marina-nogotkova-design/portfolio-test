@@ -100,7 +100,14 @@ html body .case-m span{line-height:var(--leading-copy)}
 .case-material-phone > .case-image-placeholder{width:calc(100% - 2 * clamp(20px, 3vw, 36px));max-width:280px;margin:clamp(20px, 3vw, 36px) auto;border-radius:12px}
 .case-detail-viewport > .case-image-placeholder{width:100%;height:100%;aspect-ratio:auto!important}
 </style>
-</head>
+<style id="legal-cover-metrics">
+.cs-hero .cs-metrics.legal-cover-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;width:100%;max-width:none;padding:0;list-style:none}
+.cs-hero .legal-cover-metrics li{min-width:0;background:var(--shell)}
+.cs-hero .legal-cover-metrics li b{color:#ba9cff}
+@media(max-width:760px){.cs-hero .cs-metrics.legal-cover-metrics{grid-template-columns:1fr}}
+</style><style id="legal-section-headings">
+html body .cs-side h2.legal-section-title{color:#ba9cff;margin-top:0}
+</style></head>
 <body>
 <nav class="dock" aria-label="Навигация">
   <a class="dock-home" href="../index.html" aria-label="На главную"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 10.5 12 4l8.5 6.5M5.5 9.5V20h13V9.5M10 20v-5.5h4V20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
@@ -110,50 +117,27 @@ html body .case-m span{line-height:var(--leading-copy)}
 <a class="back" href="../index.html"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></i><span>Назад</span></a>
 <main class="project cs">
 <header class="cs-hero">
-  <h1>Oblepixa Store — UX-аудит интернет-магазина и&nbsp;развитие механик допродаж</h1>
+  <h1>Oblepixa Store —<br>UX-аудит интернет-магазина и&nbsp;развитие механик допродаж</h1>
   <p class="cs-lead">Повышение конкурентоспособности собственного интернет-магазина на&nbsp;фоне перехода покупателей на&nbsp;маркетплейсы через&nbsp;оптимизацию покупательского сценария и&nbsp;развитие механик комплексной покупки</p>
-  <dl class="cs-meta"><div><dt>Компания</dt><dd>Облепиха Store</dd></div><div><dt>Ниша</dt><dd>E-commerce, B2C</dd></div><div><dt>Роль</dt><dd>UX/UI-дизайнер</dd></div></dl>
-  <ul class="cs-metrics dodo-metrics">
-    <li><b>23 600+</b><span>заказов в аналитике магазина</span></li>
-    <li><b>85%</b><span>заказов из прямых переходов</span></li>
-  </ul>
-  <p class="dodo-status"><strong></strong>По аналитике 23 600+ заказов выявила: 85% заказов приходятся на прямые переходы со средним чеком 850 ₽, тогда как из поиска и ВКонтакте средний чек — 3 000 ₽</p>
+  <dl class="cs-meta"><div><dt>Компания</dt><dd>Облепиха Store</dd></div><div><dt>Ниша</dt><dd>E-commerce, B2C</dd></div><div><dt>Роль</dt><dd>UX/UI Designer</dd></div></dl>
+  <ul class="cs-metrics centi-hero-metrics legal-cover-metrics"><li><b>6</b><span>исследованных конкурентов</span></li><li><b>8</b><span>продуктовых гипотез</span></li><li><b>7</b><span>интерфейсных решений</span></li></ul>
+  
   <div class="cs-fig"><div class="case-image-placeholder" style="aspect-ratio:1512 / 982" aria-hidden="true"></div></div>
 </header>
 
-<section class="dodo-overview" id="dodo-overview" aria-labelledby="dodo-overview-title">
-  <h2 id="dodo-overview-title">Как устроен сценарий</h2>
-  <div class="dodo-steps">
-    <article class="dodo-step">
-      <h3>Проверить источник заказа</h3>
-      <p>Сформулировала гипотезу блока «С этим покупают» в карточке товара</p>
-      <div class="case-image-placeholder" style="aspect-ratio:454 / 272" aria-hidden="true"></div>
-    </article>
-    <article class="dodo-step">
-      <h3>Сопоставить средний чек</h3>
-      <p>Предложила наборы материалов для одной творческой задачи</p>
-      <div class="case-image-placeholder" style="aspect-ratio:436 / 268" aria-hidden="true"></div>
-    </article>
-    <article class="dodo-step">
-      <h3>Выделить точку допродажи</h3>
-      <p>Спроектировала порог бесплатной доставки в корзине</p>
-      <div class="case-image-placeholder" style="aspect-ratio:440 / 182" aria-hidden="true"></div>
-    </article>
-  </div>
-</section>
 
-<nav class="cs-nav" aria-label="Разделы кейса"><a href="#dodo-overview">Сценарий</a><a href="#s1">Контекст</a><a href="#s2">Аудит</a><a href="#s3">Проблема</a><a href="#s4">Подход</a><a href="#s5">Логика</a><a href="#s6">Решение</a><a href="#s7">Проверка</a><a href="#s8">Гипотезы</a><a href="#s9">Результаты</a></nav>
 
-<section class="cs-sec" id="s1">
-  <div class="cs-side"><p class="cs-label">01 · С чего началась задача</p><h2>С чего началась задача</h2></div>
+<nav class="cs-nav" aria-label="Разделы кейса"><a href="#audit1">01.&nbsp;Исследование</a><a href="#audit2">02.&nbsp;Анализ коммерческих данных</a><a href="#audit3">03.&nbsp;Продуктовая проблема</a><a href="#audit4">04.&nbsp;JTBD</a><a href="#audit5">05.&nbsp;UX аудит</a><a href="#audit6">06.&nbsp;Анализ конкурентов</a><a href="#audit7">07.&nbsp;Направления развития продукта</a><a href="#audit8">08.&nbsp;User Flow</a><a href="#audit9">09.&nbsp;UX/UI решения</a><a href="#audit10">10.&nbsp;Команда</a><a href="#audit11">11.&nbsp;Результаты</a></nav>
+
+<section class="cs-sec" id="audit1">
+  <div class="cs-side"><h2 class="legal-section-title">01.&nbsp;Исследование</h2></div>
   <div class="cs-body">
     <p>Разобрала продажи по источникам, нашла различия в среднем чеке и спроектировала допродажи в карточке товара и корзине</p>
     <aside class="cs-call"><i>Задача</i><p>Постоянный покупатель приходит за одним товаром и не видит, какие ещё материалы нужны для творческой работы. Он дозаказывает отдельно или уходит в другой магазин</p></aside>
   </div>
 </section>
-
-<section class="cs-sec" id="s2">
-  <div class="cs-side"><p class="cs-label">02 · Что мешало пользователю</p><h2>Что мешало пользователю</h2></div>
+<section class="cs-sec" id="audit2">
+  <div class="cs-side"><h2 class="legal-section-title">02.&nbsp;Анализ коммерческих данных</h2></div>
   <div class="cs-body">
     <p>Разобрала продажи по источникам в Shop-Script за всё время работы магазина</p>
     <div class="mx-loop"><ol class="cs-flow"><li>Проверить источник заказа</li><li>Сопоставить средний чек</li><li>Выделить точку допродажи</li><li>Подобрать материалы вместе</li><li>Показать набор</li><li>Проверить порог доставки</li></ol></div>
@@ -162,9 +146,8 @@ html body .case-m span{line-height:var(--leading-copy)}
   <figure class="mx-board cs-wide"><figcaption class="mx-board-cap"><span>Иллюстрация сценария: источники заказов</span><span class="mx-legend"><i class="l-pain"></i><i class="l-q"></i></span></figcaption><div class="mx-canvas"><ol class="mx-flow" style="--cols:4"><li class="mx-n mx-start"><em>01</em><b>Проверить источник заказа</b></li><li class="mx-n mx-step"><em>02</em><b>Сопоставить средний чек</b></li><li class="mx-n mx-step"><em>03</em><b>Выделить точку допродажи</b></li><li class="mx-n mx-pain"><em>04</em><b>Подобрать материалы вместе</b><small>Проверить данные</small></li><li class="mx-n mx-q"><em>05</em><b>Показать набор</b><small>Продолжить работу</small></li><li class="mx-n mx-step"><em>06</em><b>Проверить порог доставки</b></li><li class="mx-n mx-pain"><em>07</em><b>Проверить источник заказа</b><small>Открыть карточку</small></li><li class="mx-n mx-q"><em>08</em><b>Сопоставить средний чек</b><small>Вернуться к списку</small></li><li class="mx-n mx-step"><em>09</em><b>Выделить точку допродажи</b></li><li class="mx-n mx-step"><em>10</em><b>Подобрать материалы вместе</b></li><li class="mx-n mx-end"><em>11</em><b>Показать набор</b></li></ol></div></figure>
   <div class="dodo-example"><h3>Источники заказов</h3><div class="dodo-shots"><figure class="mx-slot" data-slot="dodo-before-cart"><span>Макет для раздела «Источники заказов»</span></figure><figure class="mx-slot" data-slot="dodo-before-catalog"><span>Макет для раздела «Средний чек»</span></figure><figure class="mx-slot" data-slot="dodo-before-combo"><span>Макет для раздела «С этим покупают»</span></figure></div></div>
 </section>
-
-<section class="cs-sec" id="s3">
-  <div class="cs-side"><p class="cs-label">03 · Проблема и задача решения</p><h2>Проблема и задача решения</h2></div>
+<section class="cs-sec" id="audit3">
+  <div class="cs-side"><h2 class="legal-section-title">03.&nbsp;Продуктовая проблема</h2></div>
   <div class="cs-body">
     <h3>Источники заказов</h3>
     <div class="mx-cmp"><div><i>Задача</i><p>Постоянный покупатель приходит за одним товаром и не видит, какие ещё материалы нужны для творческой работы. Он дозаказывает отдельно или уходит в другой магазин</p></div><div><i>Сценарий</i><p>Разобрала продажи по источникам, нашла различия в среднем чеке и спроектировала допродажи в карточке товара и корзине</p></div></div>
@@ -174,9 +157,8 @@ html body .case-m span{line-height:var(--leading-copy)}
     <dl class="mx-hyp"><div><dt>Источники заказов</dt><dd>Сформулировала гипотезу блока «С этим покупают» в карточке товара</dd></div><div><dt>Средний чек</dt><dd>Предложила наборы материалов для одной творческой задачи</dd></div><div><dt>С этим покупают</dt><dd>Спроектировала порог бесплатной доставки в корзине</dd></div></dl>
   </div>
 </section>
-
-<section class="cs-sec" id="s4">
-  <div class="cs-side"><p class="cs-label">04 · Как определила подход</p><h2>Как определила подход</h2></div>
+<section class="cs-sec" id="audit4">
+  <div class="cs-side"><h2 class="legal-section-title">04.&nbsp;JTBD</h2></div>
   <div class="cs-body">
     <h3>Источники заказов</h3>
     <ul class="cs-opts cs-3"><li class=""><i>Задача</i><b>Проверить источник заказа</b><span>Источники заказов</span></li><li class=""><i>Сценарий</i><b>Сопоставить средний чек</b><span>Средний чек</span></li><li class="yes"><i>Решение</i><b>Выделить точку допродажи</b><span>С этим покупают</span></li></ul>
@@ -191,9 +173,8 @@ html body .case-m span{line-height:var(--leading-copy)}
   </div>
   <div class="dodo-example"><h3>Карточка товара</h3><div class="dodo-shots dodo-shots-wide"><figure class="mx-slot" data-slot="dodo-option-catalog"><span>Макет для раздела «Источники заказов»</span></figure><figure class="mx-slot" data-slot="dodo-option-item"><span>Макет для раздела «Средний чек»</span></figure></div></div>
 </section>
-
-<section class="cs-sec" id="s5">
-  <div class="cs-side"><p class="cs-label">05 · Как связаны данные и действия</p><h2>Как связаны данные и действия</h2></div>
+<section class="cs-sec" id="audit5">
+  <div class="cs-side"><h2 class="legal-section-title">05.&nbsp;UX аудит</h2></div>
   <div class="cs-body">
     <h3>Источники заказов</h3>
     <ol class="mx-price"><li><i>Задача</i><b>23 600+</b><span>Источники заказов</span></li><li class="d"><i>Сценарий</i><b>85%</b><span>Средний чек</span></li><li class="u"><i>Решение</i><b>850 ₽</b><span>С этим покупают</span></li></ol>
@@ -204,18 +185,9 @@ html body .case-m span{line-height:var(--leading-copy)}
   <figure class="mx-board cs-wide"><figcaption class="mx-board-cap"><span>Иллюстрация сценария: источники заказов</span><span class="mx-legend"><i class="l-new"></i><i class="l-q"></i></span></figcaption><div class="mx-canvas"><ol class="mx-flow" style="--cols:4"><li class="mx-n mx-start"><em>01</em><b>Выделить точку допродажи</b></li><li class="mx-n mx-step"><em>02</em><b>Подобрать материалы вместе</b></li><li class="mx-n mx-step"><em>03</em><b>Показать набор</b></li><li class="mx-n mx-new"><em>04</em><b>Проверить порог доставки</b><small>Проверить данные</small></li><li class="mx-n mx-q"><em>05</em><b>Проверить источник заказа</b><small>Продолжить работу</small></li><li class="mx-n mx-new"><em>06</em><b>Сопоставить средний чек</b><small>Открыть карточку</small></li><li class="mx-n mx-q"><em>07</em><b>Выделить точку допродажи</b><small>Вернуться к списку</small></li><li class="mx-n mx-new"><em>08</em><b>Подобрать материалы вместе</b></li><li class="mx-n mx-new"><em>09</em><b>Показать набор</b><small>Проверить данные</small></li><li class="mx-n mx-q"><em>10</em><b>Проверить порог доставки</b><small>Продолжить работу</small></li><li class="mx-n mx-new"><em>11</em><b>Проверить источник заказа</b></li><li class="mx-n mx-end"><em>12</em><b>Сопоставить средний чек</b></li></ol></div></figure>
   <div class="dodo-example"><h3>С этим покупают</h3><div class="dodo-shots"><figure class="mx-slot" data-slot="dodo-decline-swap"><span>Макет для раздела «Источники заказов»</span></figure><figure class="mx-slot" data-slot="dodo-decline-dessert"><span>Макет для раздела «Средний чек»</span></figure><figure class="mx-slot" data-slot="dodo-with-dessert"><span>Макет для раздела «С этим покупают»</span></figure></div></div>
 </section>
-
-<section class="cs-sec" id="s6">
-  <div class="cs-side"><p class="cs-label">06 · Сценарии и интерфейс</p><h2>Сценарии и интерфейс</h2></div>
-  <div class="cs-body">
-    <div class="mx-dec"><div class="mx-dec-t"><em>01</em><h4>Проверить источник заказа</h4><p>Сформулировала гипотезу блока «С этим покупают» в карточке товара</p></div><div class="mx-dec-s"><figure class="case-material case-material-phone"><div class="case-image-placeholder" style="aspect-ratio:390 / 844" aria-hidden="true"></div><figcaption>Иллюстрация сценария: источники заказов</figcaption></figure></div></div>
-    <div class="mx-dec"><div class="mx-dec-t"><em>02</em><h4>Сопоставить средний чек</h4><p>Предложила наборы материалов для одной творческой задачи</p><p class="mx-chips"><span class="mx-chip mx-chip-on">Спроектировала порог бесплатной доставки в корзине</span><span class="mx-chip"></span></p></div><div class="mx-dec-s"><figure class="case-material case-material-phone"><div class="case-image-placeholder" style="aspect-ratio:390 / 844" aria-hidden="true"></div><figcaption>Иллюстрация сценария: средний чек</figcaption></figure></div></div>
-    <div class="mx-dec"><div class="mx-dec-t"><em>03</em><h4>Выделить точку допродажи</h4><p>Подготовила изменения карточки товара и корзины для проверки гипотез</p></div><div class="mx-dec-s"><figure class="case-material case-material-phone"><div class="case-image-placeholder" style="aspect-ratio:390 / 920" aria-hidden="true"></div><figcaption>Иллюстрация сценария: с этим покупают</figcaption></figure></div></div>
-  </div>
-</section>
-
-<section class="cs-sec" id="s7">
-  <div class="cs-side"><p class="cs-label">07 · Что удалось проверить</p><h2>Что удалось проверить</h2></div>
+<section class="cs-sec" id="audit6"><div class="cs-side"><h2 class="legal-section-title">06.&nbsp;Анализ конкурентов</h2></div><div class="cs-body"></div></section>
+<section class="cs-sec" id="audit7">
+  <div class="cs-side"><h2 class="legal-section-title">07.&nbsp;Направления развития продукта</h2></div>
   <div class="cs-body">
     <div class="mx-method"><div class="mx-method-n"><b>23 600+</b><span>Источники заказов</span></div><div class="mx-method-seg"><i>Задача</i><ul><li>Проверить источник заказа</li><li>Сопоставить средний чек</li><li>Выделить точку допродажи</li></ul></div></div>
     <h3>Проверка основного сценария</h3>
@@ -223,9 +195,8 @@ html body .case-m span{line-height:var(--leading-copy)}
   </div>
   <div class="dodo-example"><h3>Что показала проверка</h3><div class="dodo-shots dodo-shots-wide"><figure class="mx-slot" data-slot="dodo-ux-before"><span>Макет для раздела «Источники заказов»</span></figure><figure class="case-material case-material-phone"><div class="case-image-placeholder" style="aspect-ratio:390 / 920" aria-hidden="true"></div><figcaption>Иллюстрация сценария: источники заказов</figcaption></figure></div></div>
 </section>
-
-<section class="cs-sec" id="s8">
-  <div class="cs-side"><p class="cs-label">08 · Что проверять в решении</p><h2>Что проверять в решении</h2></div>
+<section class="cs-sec" id="audit8">
+  <div class="cs-side"><h2 class="legal-section-title">08.&nbsp;User Flow</h2></div>
   <div class="cs-body">
     <div class="mx-split"><div class="mx-split-all"><b>Проверить источник заказа</b><span>Источники заказов</span></div><div class="mx-split-g"><div><i>Задача</i><p>Сформулировала гипотезу блока «С этим покупают» в карточке товара</p></div><div class="mx-split-test"><i>Сценарий</i><p>Предложила наборы материалов для одной творческой задачи</p></div></div></div>
     <h3>Источники заказов</h3>
@@ -233,9 +204,17 @@ html body .case-m span{line-height:var(--leading-copy)}
     <p class="dodo-note">Спроектировала порог бесплатной доставки в корзине</p>
   </div>
 <p class="case-measurement">Подготовила изменения карточки товара и корзины для проверки гипотез</p></section>
-
-<section class="cs-sec" id="s9">
-  <div class="cs-side"><p class="cs-label">09 · Результаты работы</p><h2>Результаты работы</h2></div>
+<section class="cs-sec" id="audit9">
+  <div class="cs-side"><h2 class="legal-section-title">09.&nbsp;UX/UI решения</h2></div>
+  <div class="cs-body">
+    <div class="mx-dec"><div class="mx-dec-t"><em>01</em><h4>Проверить источник заказа</h4><p>Сформулировала гипотезу блока «С этим покупают» в карточке товара</p></div><div class="mx-dec-s"><figure class="case-material case-material-phone"><div class="case-image-placeholder" style="aspect-ratio:390 / 844" aria-hidden="true"></div><figcaption>Иллюстрация сценария: источники заказов</figcaption></figure></div></div>
+    <div class="mx-dec"><div class="mx-dec-t"><em>02</em><h4>Сопоставить средний чек</h4><p>Предложила наборы материалов для одной творческой задачи</p><p class="mx-chips"><span class="mx-chip mx-chip-on">Спроектировала порог бесплатной доставки в корзине</span><span class="mx-chip"></span></p></div><div class="mx-dec-s"><figure class="case-material case-material-phone"><div class="case-image-placeholder" style="aspect-ratio:390 / 844" aria-hidden="true"></div><figcaption>Иллюстрация сценария: средний чек</figcaption></figure></div></div>
+    <div class="mx-dec"><div class="mx-dec-t"><em>03</em><h4>Выделить точку допродажи</h4><p>Подготовила изменения карточки товара и корзины для проверки гипотез</p></div><div class="mx-dec-s"><figure class="case-material case-material-phone"><div class="case-image-placeholder" style="aspect-ratio:390 / 920" aria-hidden="true"></div><figcaption>Иллюстрация сценария: с этим покупают</figcaption></figure></div></div>
+  </div>
+</section>
+<section class="cs-sec" id="audit10"><div class="cs-side"><h2 class="legal-section-title">10.&nbsp;Команда</h2></div><div class="cs-body"></div></section>
+<section class="cs-sec" id="audit11">
+  <div class="cs-side"><h2 class="legal-section-title">11.&nbsp;Результаты</h2></div>
   <div class="cs-body">
     <ul class="mx-res"><li><b>23 600+</b><div><p class="mx-res-m">заказов в аналитике магазина</p><p class="mx-res-w">По аналитике 23 600+ заказов выявила: 85% заказов приходятся на прямые переходы со средним чеком 850 ₽, тогда как из поиска и ВКонтакте средний чек — 3 000 ₽</p><p class="mx-res-i">Сформулировала гипотезу блока «С этим покупают» в карточке товара</p></div></li><li><b>85%</b><div><p class="mx-res-m">заказов из прямых переходов</p><p class="mx-res-w">850 ₽ и 3 000 ₽ — средние чеки разных источников заказов, а не результат A/B-теста допродаж. Эффект предложенных изменений после внедрения не указан</p><p class="mx-res-i">Предложила наборы материалов для одной творческой задачи</p></div></li><li><b>850 ₽</b><div><p class="mx-res-m">средний чек прямых переходов</p><p class="mx-res-w">По аналитике 23 600+ заказов выявила: 85% заказов приходятся на прямые переходы со средним чеком 850 ₽, тогда как из поиска и ВКонтакте средний чек — 3 000 ₽</p><p class="mx-res-i">Спроектировала порог бесплатной доставки в корзине</p></div></li><li><b>3 000 ₽</b><div><p class="mx-res-m">средний чек поиска и ВКонтакте</p><p class="mx-res-w">850 ₽ и 3 000 ₽ — средние чеки разных источников заказов, а не результат A/B-теста допродаж. Эффект предложенных изменений после внедрения не указан</p><p class="mx-res-i">Подготовила изменения карточки товара и корзины для проверки гипотез</p></div></li></ul>
     <p class="dodo-note">По аналитике 23 600+ заказов выявила: 85% заказов приходятся на прямые переходы со средним чеком 850 ₽, тогда как из поиска и ВКонтакте средний чек — 3 000 ₽</p>
