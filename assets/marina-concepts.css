@@ -40,3 +40,6 @@
  .project-concepts .gal-item.concept-video-full, .project-concepts .gal-item.concept-video-full video { border-radius:24px; }
  .project-concepts .gal-item.concept-video-full { clip-path:inset(0 round 24px); }
 }
+
+/* Temporary concept placeholders */
+.marina-concept-reel .concept-placeholder, .project-concepts .gal-item.concept-video-full.concept-placeholder { background:#34333b; box-shadow:none; }
