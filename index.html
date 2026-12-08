@@ -54,7 +54,17 @@ html body .case-m span{line-height:var(--leading-copy)}
 @media(max-width:760px){:root{--space-paragraph:12px;--space-related:12px;--space-component:20px;--space-topic:32px;--space-list:8px}}
 </style>
 
-</head>
+<style id="case-metric-spacing">
+.cases[data-v="3"] .case-info{min-width:0;padding-inline:32px}
+.cases[data-v="3"] .case-ms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px 20px;width:100%;min-width:0}
+.cases[data-v="3"] .case-ms:has(>.case-m:nth-child(2):last-child){grid-template-columns:repeat(2,minmax(0,1fr))}
+.cases[data-v="3"] .case-m{min-width:0}
+.cases[data-v="3"] .case-m b{white-space:normal;overflow-wrap:normal}
+.cases[data-v="3"] .case-m span{overflow-wrap:break-word}
+@media(min-width:761px) and (max-width:1100px){.cases[data-v="3"] .case-info{padding-inline:18px}.cases[data-v="3"] .case-ms{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 20px}.cases[data-v="3"] .case-m b{font-size:clamp(18px,2.1vw,24px)}}
+@media(max-width:760px){.cases[data-v="3"] .case-info{padding-inline:24px}.cases[data-v="3"] .case-ms{gap:16px 12px}.cases[data-v="3"] .case-m b{font-size:20px}}
+@media(max-width:360px){.cases[data-v="3"] .case-ms{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style></head>
 <body>
 <nav class="dock" aria-label="Навигация">
   <a class="dock-home" href="index.html" aria-label="На главную"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 10.5 12 4l8.5 6.5M5.5 9.5V20h13V9.5M10 20v-5.5h4V20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
@@ -162,13 +172,13 @@ html body .case-m span{line-height:var(--leading-copy)}
   <img class="case-cover" data-original-src="assets/img/HrlV5AbRluSxcYXrBDTuwTt4glc-b.webp" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1400' height='909'%3E%3Crect width='100%25' height='100%25' fill='%23656565'/%3E%3C/svg%3E" width="1400" height="909" alt="Заглушка изображения кейса" loading="lazy">
   <span class="case-pill">
     <span class="case-logo case-number">05</span>
-    <span class="case-text"><span class="case-title">Облепиха Store — редизайн интернет-магазина</span><span class="case-sub">4&nbsp;из&nbsp;5 покупателей оформили заказ без&nbsp;подсказок. 3&nbsp;этапа в&nbsp;оформлении заказа. 8,6%&nbsp;→&nbsp;10,9% — конверсия из&nbsp;карточки товара в&nbsp;корзину</span></span>
+    <span class="case-text"><span class="case-title">Облепиха Store — редизайн интернет-магазина</span><span class="case-sub">4&nbsp;из&nbsp;5 покупателей оформили заказ без&nbsp;подсказок. 3&nbsp;этапа в&nbsp;оформлении заказа. 10,9% — конверсия из&nbsp;карточки товара в&nbsp;корзину</span></span>
     <span class="case-arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
   </span>
   <span class="case-info">
     <span class="case-logo case-number">05</span>
     <span class="case-h">Облепиха Store — редизайн интернет-магазина</span>
-    <span class="case-ms"><span class="case-m"><b>4&nbsp;из&nbsp;5</b><span>покупателей оформили заказ без&nbsp;подсказок</span></span><span class="case-m"><b>3&nbsp;этапа</b><span>в&nbsp;оформлении заказа</span></span><span class="case-m"><b>8,6%&nbsp;→&nbsp;10,9%</b><span>конверсия из&nbsp;карточки товара в&nbsp;корзину</span></span></span>
+    <span class="case-ms"><span class="case-m"><b>4&nbsp;из&nbsp;5</b><span>покупателей оформили заказ без&nbsp;подсказок</span></span><span class="case-m"><b>3&nbsp;этапа</b><span>в&nbsp;оформлении заказа</span></span><span class="case-m"><b>10,9%</b><span>конверсия из&nbsp;карточки товара в&nbsp;корзину</span></span></span>
     <span class="case-go">Смотреть кейс<i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></i></span>
   </span>
 </a>
